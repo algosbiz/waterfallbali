@@ -555,3 +555,13 @@ html[data-theme="night"] .nearby-card { background: rgba(255, 255, 255, .04); }
   .prose th, .prose td { padding: 8px 6px; }
 }
 .prose th { font-family: var(--font-display); font-size: .85rem; letter-spacing: .02em; }
+
+/* 18. Breadcrumb bar under page heroes */
+.crumbs { border-bottom: 1px solid var(--line); background: var(--surface); }
+.crumbs ol { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 auto; padding-top: 12px; padding-bottom: 12px; font-family: var(--font-display); font-size: .84rem; }
+.crumbs li { display: flex; align-items: center; gap: 6px; color: var(--muted); min-width: 0; }
+.crumbs li + li::before { content: "\203A"; color: var(--muted); font-size: 1.25em; line-height: 1; position: relative; top: -1px; }
+.crumbs a { color: var(--lagoon); text-decoration: none; font-weight: 500; }
+.crumbs a:hover { text-decoration: underline; }
+.crumbs [aria-current] { color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+html[data-theme="night"] .crumbs { background: transparent; }

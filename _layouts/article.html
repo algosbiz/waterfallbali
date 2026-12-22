@@ -10,15 +10,20 @@ overlay_header: true
   <div class="page-hero-shade" aria-hidden="true"></div>
   {% include sky.html %}
   <div class="wrap page-hero-inner">
-    <nav class="breadcrumb hero-anim" aria-label="Breadcrumb">
-      <a href="{{ '/' | relative_url }}">Home</a>
-      {% if sec %}<span>/</span><a href="{{ sec.url | relative_url }}">{{ sec.title }}</a>{% endif %}
-    </nav>
     {% if page.region and page.region != "" %}<span class="chip chip-light hero-anim" style="--d:60ms">{{ page.region }}, Bali</span>{% endif %}
     <h1 class="hero-anim" style="--d:120ms">{{ page.title }}</h1>
     {% if sec %}<p class="hero-anim" style="--d:220ms">{{ page.description }}</p>{% endif %}
   </div>
 </header>
+
+{% assign crumb_name = page.breadcrumb | default: page.attraction.name | default: page.title %}
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol class="wrap">
+    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+    {% if sec %}<li><a href="{{ sec.url | relative_url }}">{{ sec.name }}</a></li>{% endif %}
+    <li aria-current="page">{{ crumb_name }}</li>
+  </ol>
+</nav>
 
 <div class="wrap article-layout">
   <article class="prose">
@@ -32,10 +37,10 @@ overlay_header: true
   {% assign siblings = site.pages | where: "section", sec.key | sort: "order" %}
   <aside class="sidebar">
     <div class="side-box">
-      <h2 class="side-head">At a Glance</h2>
+      <h2 class="side-head">Overview</h2>
       <dl class="facts">
         {% if page.region and page.region != "" %}<div><dt>Region</dt><dd>{{ page.region }}</dd></div>{% endif %}
-        <div><dt>Topic</dt><dd><a href="{{ sec.url | relative_url }}">{{ sec.title }}</a></dd></div>
+        <div><dt>Topic</dt><dd>{{ sec.name }}</dd></div>
         {% if page.ticket %}<div><dt>Entrance fee</dt><dd>{{ page.ticket }}</dd></div>{% endif %}
         {% if page.hours %}<div><dt>Opening hours</dt><dd>{{ page.hours }}</dd></div>{% endif %}
         {% if page.difficulty %}<div><dt>Walk</dt><dd>{{ page.difficulty }}</dd></div>{% endif %}
@@ -71,8 +76,8 @@ overlay_header: true
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}}{% if sec %},
-    {"@type": "ListItem", "position": 2, "name": {{ sec.title | jsonify }}, "item": {{ sec.url | absolute_url | jsonify }}}{% endif %},
-    {"@type": "ListItem", "position": {% if sec %}3{% else %}2{% endif %}, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }}}
+    {"@type": "ListItem", "position": 2, "name": {{ sec.name | jsonify }}, "item": {{ sec.url | absolute_url | jsonify }}}{% endif %},
+    {"@type": "ListItem", "position": {% if sec %}3{% else %}2{% endif %}, "name": {{ crumb_name | jsonify }}, "item": {{ page.url | absolute_url | jsonify }}}
   ]
 }
 </script>
