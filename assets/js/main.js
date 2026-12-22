@@ -67,6 +67,16 @@
     if (initial && bar.querySelector('[data-filter="' + initial + '"]')) apply(initial);
   }
 
+  // Hero video: smaller file on phones, none for reduced motion or data saver
+  var heroVideo = document.querySelector('[data-hero-video]');
+  var saveData = navigator.connection && navigator.connection.saveData;
+  if (heroVideo && !reduce && !saveData) {
+    heroVideo.src = window.innerWidth <= 860 ? heroVideo.dataset.srcSm : heroVideo.dataset.srcLg;
+    heroVideo.addEventListener('playing', function () { heroVideo.classList.add('is-playing'); });
+    var tryPlay = heroVideo.play();
+    if (tryPlay && tryPlay.catch) tryPlay.catch(function () {});
+  }
+
   // Day / night switch
   var root = document.documentElement;
   var themeBtn = document.querySelector('[data-theme-toggle]');

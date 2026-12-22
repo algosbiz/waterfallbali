@@ -470,3 +470,9 @@ html[data-theme="night"] .theme-toggle:hover .tt-knob { box-shadow: 0 0 16px rgb
 @media (prefers-reduced-motion: reduce) {
   .sun, .moon, .sky-night, .sky-stars, .tt-knob, .tt-track { transition: none !important; }
 }
+
+/* 15. Hero video ---------------------------------------------------------------
+   The photo shows first; main.js loads the video and fades it in once it plays. */
+.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.4s ease, filter 1.8s ease; }
+.hero-video.is-playing { opacity: 1; }
+html[data-theme="night"] .hero-video { filter: brightness(.55) saturate(.75) hue-rotate(10deg); }

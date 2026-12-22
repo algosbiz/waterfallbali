@@ -18,3 +18,16 @@ permalink: /photo-credits
   </li>
   {% endfor %}
 </ul>
+<h2>Video</h2>
+<ul class="credit-grid">
+  {% for item in site.data.videos %}{% assign v = item[1] %}
+  <li>
+    <img src="{{ '/assets/img/photos/sekumpul-waterfall-sm.jpg' | relative_url }}" alt="" loading="lazy" width="640" height="400">
+    <div>
+      <strong>{{ v.title }}</strong>
+      <span>By <a href="{{ v.source }}" rel="nofollow noopener" target="_blank">{{ v.author }}</a> on {{ v.site }}</span>
+      <span>Licence <a href="{{ v.license_url }}" rel="nofollow noopener license" target="_blank">{{ v.license }}</a></span>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
