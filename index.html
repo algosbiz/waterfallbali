@@ -11,7 +11,6 @@ description: "Guides to the waterfalls of Bali, with locations, access, entrance
 {% assign foods = site.pages | where: "section", "food-and-drink" | sort: "order" %}
 {% assign stays = site.pages | where: "section", "accommodation" | sort: "order" %}
 {% assign by_region = falls | group_by: "region" | sort: "size" | reverse %}
-{% assign guide_total = site.pages | where_exp: "p", "p.section" %}
 
 <section class="hero">
   {% assign hero_img = '/assets/img/photos/sekumpul-waterfall.jpg' %}
@@ -31,11 +30,6 @@ description: "Guides to the waterfalls of Bali, with locations, access, entrance
       <a class="btn btn-primary" href="{{ '/waterfalls' | relative_url }}">Explore Waterfalls</a>
       <a class="btn btn-ghost" href="{{ '/tips-and-guide' | relative_url }}">Planning Tips</a>
     </div>
-  </div>
-  <div class="wrap hero-stats hero-anim" style="--d:480ms">
-    <div><strong data-count="{{ falls.size }}">{{ falls.size }}</strong><span>Waterfalls</span></div>
-    <div><strong data-count="{{ by_region.size }}">{{ by_region.size }}</strong><span>Regions</span></div>
-    <div><strong data-count="{{ guide_total.size }}">{{ guide_total.size }}</strong><span>Guides</span></div>
   </div>
   <a href="#start" class="scroll-cue" aria-label="Scroll to content"><span></span></a>
 </section>
