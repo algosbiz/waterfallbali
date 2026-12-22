@@ -1,7 +1,7 @@
 ---
-title: 'Sekumpul Waterfall Bali Guide to Tickets, the Trek and Getting There'
-seo_title: 'Sekumpul Waterfall Bali 2026 Guide | Tickets, Trek and Map'
-description: 'Plan your Sekumpul Waterfall trip with 2026 ticket prices, the trek to Fiji and Hidden falls, drive times from Ubud and how to avoid fake checkpoints.'
+title: 'All About Sekumpul Waterfall You Have to Know Before Go'
+seo_title: 'Sekumpul Waterfall Guide - Tickets and How to Get There'
+description: 'Plan your Sekumpul Waterfall trip with ticket prices, the trek to Fiji and Hidden falls, drive times from Ubud and how to avoid fake checkpoints.'
 focus_keyword: 'Sekumpul Waterfall'
 permalink: /sekumpul-waterfall-in-singaraja
 section: waterfalls
@@ -12,7 +12,6 @@ order: 10
 alternate_url: /sekumpul-waterfall-singaraja-guide
 draft: false
 sitemap: true
-last_checked: 'December 2026'
 ticket: 'From IDR 20,000'
 hours: 'About 8am to 5pm'
 difficulty: 'Steep stairs, moderate to hard'
@@ -38,7 +37,7 @@ facts:
   - label: Drive from Ubud
     value: 'About 2.5 hours (around 67 km)'
   - label: Best time
-    value: 'April to October, arriving around 8am'
+    value: 'April to October'
   - label: Swimming
     value: 'In the Hidden Waterfall pool when the river is calm'
 gallery_video:
@@ -82,7 +81,7 @@ nearby:
     distance: 'Approx. 1 hour by road'
     text: 'Cool highland falls in clove and coffee country above the twin lakes. Munduk is a good base for a night in the north.'
   - name: Lovina Beach
-    distance: 'About 1 hour by road (27 km)'
+    distance: 'About 1 hour by road'
     text: 'Black-sand beach town on the north coast with sunrise dolphin boats and the most hotels and guesthouses near Sekumpul.'
 faq:
   - q: Where is Sekumpul Waterfall?
@@ -103,8 +102,6 @@ faq:
     a: 'You can swim in the pool at the base of Hidden Waterfall when the river is low and clear. At the foot of Sekumpul itself the spray and current are strong, so most people stay at the edge. There are no lifeguards, and nobody should swim after heavy rain.'
   - q: Is Sekumpul Waterfall open in the rainy season?
     a: 'It stays open most days from November to March, and the falls are at their fullest then. Trails get muddy and slippery, and guides can stop treks into the valley after heavy rain because of flash-flood risk.'
-  - q: Which is the most beautiful waterfall in Bali?
-    a: 'Sekumpul is the answer most often given, because of its height and the number of falls in one valley. For something easier to reach, see our guide to [the best waterfall to visit in Bali](/what-is-the-best-waterfall-to-visit-in-bali).'
 ---
 
 Sekumpul Waterfall is a group of tall twin falls dropping into a jungle valley at Sekumpul village in Buleleng, North Bali. The main falls are often quoted at about 80 metres high, and the village sells three tickets, from IDR 20,000 for the viewpoint to IDR 250,000 for a guided trek that also takes in Hidden and Fiji waterfalls.
@@ -132,11 +129,11 @@ The valley lies in clove and coffee country in the hills between the central mou
 
 Most visitors come as a day trip from the south of the island, so the drive shapes the whole day. Here is how long it takes from each area and how to choose between a scooter and a driver.
 
-### Sekumpul Waterfall From Ubud
+### From Ubud
 
 The drive from Ubud is about 67 km and takes around 2.5 hours via Bedugul and the Bedugul to Singaraja road. Leaving Ubud at 6am gets you to the ticket centre by about 8:30am, ahead of most tour groups. Stops at Ulun Danu Beratan temple or the Wanagiri viewpoints fit on the way back.
 
-### Sekumpul Waterfall From Seminyak and Canggu
+### From Seminyak and Canggu
 
 Allow 2.5 to 3 hours each way from Seminyak, Canggu or Kuta, depending on traffic out of the south. That is at least 5 hours in the car, so many people combine Sekumpul with Gitgit or the Bedugul lakes rather than going there and back.
 
@@ -144,9 +141,7 @@ Allow 2.5 to 3 hours each way from Seminyak, Canggu or Kuta, depending on traffi
 
 The north coast is the easy option. Lovina is about an hour away (27 km), Singaraja about 45 minutes and Munduk about an hour. Staying one night in Lovina or Munduk means you can reach the falls at opening time without a 5am start.
 
-### Scooter or Private Driver
-
-Both work, and the choice comes down to confidence on steep mountain roads. Here is how they compare:
+## What Transportation Can Use?
 
 - **Private driver:** Full-day hire from the south starts at around IDR 700,000. Drivers know the official car park and are rarely stopped at fake checkpoints.
 - **Scooter:** Cheaper, but the road over the mountains is steep, wet and busy with trucks. Scooter riders are the main target of the fake registration posts.
@@ -154,7 +149,7 @@ Both work, and the choice comes down to confidence on steep mountain roads. Here
 
 Whichever you choose, set Google Maps to the official Sekumpul parking area rather than to the waterfall itself, as some pins lead to private car parks run by touts.
 
-## Sekumpul Waterfall Entrance Fee and Tickets in 2026
+## Sekumpul Waterfall Entrance Fee and Tickets in 2027
 
 The falls are run by BUMDes Sekar Bang Sekumpul, the village's own enterprise, and there are three tickets to choose from. Prices are per person:
 
@@ -174,10 +169,6 @@ For several years people at roadside tables have stopped visitors, mostly on sco
 - **Know the real ticket centre:** It is in Sekumpul village beside the official car park, where the village sells the three tickets above.
 - **Use a driver:** Car drivers who know the area are rarely stopped, which is one reason many travellers pay for one.
 
-### Sekumpul Entrance vs the Lemukih Side
-
-There are two ways into the valley. The main, official entrance is in Sekumpul village. The south side starts from Lemukih village near Warung Fiji, closer to Fiji Waterfall. The Lemukih side is sometimes suggested as a cheaper way in, but guides there often refuse to sell a viewpoint-only ticket. The Sekumpul village entrance is the safer choice for clear prices.
-
 ## The Sekumpul Waterfall Trek
 
 The walk starts at the car park in Sekumpul village and follows a narrow lane between houses, where families spread cloves and allspice out to dry. After about half an hour you reach the main viewpoint, where the whole valley opens up and the falls pour down the far wall. Take your photos here, as the view from above shows how many streams there are, something you cannot see from the bottom.
@@ -194,7 +185,6 @@ You can swim at the base of Hidden Waterfall, which is the best place to get in.
 
 - **No lifeguards:** Nobody is on duty, so swim only where your guide says it is safe.
 - **After rain:** Do not swim after heavy rain, when the water turns brown and levels can rise fast.
-- **Fiji Waterfall:** Swimming at Fiji is not recommended because of the rocks and the force of the water.
 
 For a wider look at the risks, see [is it safe to swim in a waterfall in Bali](/is-it-safe-to-swim-in-a-waterfall-in-bali).
 
@@ -254,7 +244,7 @@ Sekumpul sits in a part of Bali with more waterfalls than anywhere else on the i
 
 {% include nearby.html %}
 
-### One-Day North Bali Itinerary
+## One-Day North Bali Itinerary
 
 If you are coming from Ubud or the south, this plan covers Sekumpul and two more stops in a single day:
 
@@ -265,14 +255,15 @@ If you are coming from Ubud or the south, this plan covers Sekumpul and two more
 5. **3pm:** Stop at Ulun Danu Beratan temple or the Wanagiri viewpoints at Bedugul.
 6. **6pm:** Back in Ubud, later for the south.
 
-## Sekumpul Waterfall FAQs
+## Final Thoughts
+
+Sekumpul rewards an early start and a little planning. Buy your ticket at the village ticket centre, ignore roadside checkpoints, choose the medium or long trek, and wear shoes that can get wet. Visit between April and October for the easiest trail, or late in the rainy season for the fullest falls, and give yourself a whole day.
+
+<p class="source-note">Sources and checks. Ticket prices, inclusions and facilities come from the official Sekumpul village website run by BUMDes Sekar Bang Sekumpul, checked December 2026. Opening hours, trek times and checkpoint reports come from 2025 and 2026 visitor reports. Drive times to nearby places are estimates, so check Google Maps on the day. Photo credits are on our <a href="/photo-credits">photo credits page</a>.</p>
+
+## Learn More
 
 These are the questions travellers ask most often before visiting. Here are short answers:
 
 {% include faq.html %}
 
-## Final Thoughts on Sekumpul Waterfall
-
-Sekumpul rewards an early start and a little planning. Buy your ticket at the village ticket centre, ignore roadside checkpoints, choose the medium or long trek, and wear shoes that can get wet. Visit between April and October for the easiest trail, or late in the rainy season for the fullest falls, and give yourself a whole day.
-
-<p class="source-note">Sources and checks. Ticket prices, inclusions and facilities come from the official Sekumpul village website run by BUMDes Sekar Bang Sekumpul, checked December 2026. Opening hours, trek times and checkpoint reports come from 2025 and 2026 visitor reports. Drive times to nearby places are estimates, so check Google Maps on the day. Photo credits are on our <a href="/photo-credits">photo credits page</a>.</p>
