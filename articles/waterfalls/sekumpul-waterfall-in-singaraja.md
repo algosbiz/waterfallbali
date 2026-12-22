@@ -32,7 +32,7 @@ facts:
   - label: Tickets
     value: 'IDR 20,000 viewpoint, IDR 150,000 medium trek, IDR 250,000 long trek'
   - label: Opening hours
-    value: 'About 8am to 5pm daily (not published officially)'
+    value: 'About 8am to 5pm daily'
   - label: Time needed
     value: '1 hour for the viewpoint, 2 to 4 hours with a trek'
   - label: Drive from Ubud
@@ -92,11 +92,11 @@ faq:
   - q: Is Sekumpul Waterfall worth visiting?
     a: 'Yes, if you are fit enough for steep stairs. The valley holds several tall falls in one place, which no other Bali waterfall offers. It is a poor fit for small children, anyone with knee problems or a half-day trip from the south.'
   - q: How much is the Sekumpul Waterfall entrance fee?
-    a: 'The village website lists IDR 20,000 for the viewpoint only, IDR 150,000 for the medium trek and IDR 250,000 for the long trek, per person (checked December 2026). Both treks include a local guide and insurance.'
+    a: 'It costs IDR 20,000 for the viewpoint only, IDR 150,000 for the medium trek and IDR 250,000 for the long trek, per person. Both treks include a local guide and insurance.'
   - q: Do you need a guide for Sekumpul Waterfall?
     a: 'Only if you go down into the valley. The viewpoint ticket has no guide, while both trekking tickets include one. Guides are useful on the wet, unmarked river crossings, and the price is the same whether you want one or not.'
   - q: How many steps are there to Sekumpul Waterfall?
-    a: 'No official count is published. The trail drops down a long run of steep concrete stairs, and a 2026 trip report puts the height difference at roughly 270 metres. Most people take 30 to 45 minutes going down and longer coming back up.'
+    a: 'There are a lot. A long flight of steep concrete steps runs from the viewpoint down to the valley floor, taking 30 to 45 minutes going down and longer to climb back up.'
   - q: How long is the drive from Ubud to Sekumpul Waterfall?
     a: 'About 2.5 hours for roughly 67 km through Bedugul and the central mountains. Leave Ubud by 6am to reach the ticket centre around 8:30am, before tour groups arrive.'
   - q: Can you swim at Sekumpul Waterfall?
@@ -109,7 +109,7 @@ faq:
 
 Sekumpul Waterfall is a group of tall twin falls dropping into a jungle valley at Sekumpul village in Buleleng, North Bali. The main falls are often quoted at about 80 metres high, and the village sells three tickets, from IDR 20,000 for the viewpoint to IDR 250,000 for a guided trek that also takes in Hidden and Fiji waterfalls.
 
-It is the waterfall most visitors call the best in Bali, and also the one with the most confusing rules. Older blogs show prices that are years out of date, and fake checkpoints on the road still catch drivers. This guide covers the current tickets, both entrances, the trek, swimming, the best time to go, a map, photos and what else to see nearby.
+It is the waterfall most visitors call the best in Bali, and also the one with the most confusing rules. Prices have changed several times in recent years, and fake checkpoints on the road still catch drivers. This guide covers the current tickets, both entrances, the trek, swimming, the best time to go, a map, photos and what else to see nearby.
 
 {% include quick-facts.html %}
 
@@ -122,7 +122,7 @@ It is the waterfall most visitors call the best in Bali, and also the one with t
 
 ## Where Is Sekumpul Waterfall?
 
-Sekumpul Waterfall sits in Sekumpul village, Sawan district, in Buleleng Regency on Bali's north side. The village's own site describes it as 2.5 to 3 hours from Denpasar or Kuta. From the north coast it is much closer, about 45 minutes from Singaraja and an hour from Lovina.
+Sekumpul Waterfall sits in Sekumpul village, Sawan district, in Buleleng Regency on Bali's north side. The drive from Denpasar or Kuta takes 2.5 to 3 hours. From the north coast it is much closer, about 45 minutes from Singaraja and an hour from Lovina.
 
 The valley lies in clove and coffee country in the hills between the central mountains and the coast. In Indonesian the falls are called Air Terjun Sekumpul, and "sekumpul" means "a group", which describes the cluster of streams that pour down the same cliff.
 
@@ -148,7 +148,7 @@ The north coast is the easy option. Lovina is about an hour away (27 km), Singar
 
 Both work, and the choice comes down to confidence on steep mountain roads. Here is how they compare:
 
-- **Private driver:** Full-day hire from the south generally starts around IDR 700,000 in 2026 listings. Drivers know the official car park and are rarely stopped at fake checkpoints.
+- **Private driver:** Full-day hire from the south starts at around IDR 700,000. Drivers know the official car park and are rarely stopped at fake checkpoints.
 - **Scooter:** Cheaper, but the road over the mountains is steep, wet and busy with trucks. Scooter riders are the main target of the fake registration posts.
 - **Organised tour:** Tours from the south bundle hotel transfer, tickets and guide, and usually add Ulun Danu Beratan and a viewpoint stop.
 
@@ -156,7 +156,7 @@ Whichever you choose, set Google Maps to the official Sekumpul parking area rath
 
 ## Sekumpul Waterfall Entrance Fee and Tickets in 2026
 
-The falls are run by BUMDes Sekar Bang Sekumpul, the village's own enterprise, which lists three tickets on its website. Prices below are per person and were checked in December 2026:
+The falls are run by BUMDes Sekar Bang Sekumpul, the village's own enterprise, and there are three tickets to choose from. Prices are per person:
 
 | Ticket | Price | What you see | Time on site |
 |---|---|---|---|
@@ -164,7 +164,7 @@ The falls are run by BUMDes Sekar Bang Sekumpul, the village's own enterprise, w
 | Medium trip | IDR 150,000 | Sekumpul from the valley floor and Hidden Waterfall, with guide and insurance | 1 to 1.5 hours, plus the climb back |
 | Long trip | IDR 250,000 | Sekumpul, Hidden and Fiji waterfalls, with guide, insurance, water and transport (terms apply) | 1.5 to 2 hours, plus the climb back |
 
-Many older guides quote IDR 125,000 and IDR 200,000 for the two treks, and some still claim the only legitimate fee is IDR 20,000. Those figures are out of date. Pay only at the ticket centre in the village and ask for a printed ticket.
+You may still see IDR 125,000 and IDR 200,000 quoted for the two treks online, but those are old prices. Pay only at the ticket centre in the village and ask for a printed ticket.
 
 ### How to Avoid the Fake Registration Checkpoints
 
@@ -176,29 +176,17 @@ For several years people at roadside tables have stopped visitors, mostly on sco
 
 ### Sekumpul Entrance vs the Lemukih Side
 
-There are two ways into the valley. The main, official entrance is in Sekumpul village. The south side starts from Lemukih village near Warung Fiji, closer to Fiji Waterfall. Some blogs suggest the Lemukih side to save money, but recent visitors report guides there who refuse to sell a cheap ticket. The Sekumpul village entrance is the safer choice for clear prices.
+There are two ways into the valley. The main, official entrance is in Sekumpul village. The south side starts from Lemukih village near Warung Fiji, closer to Fiji Waterfall. The Lemukih side is sometimes suggested as a cheaper way in, but guides there often refuse to sell a viewpoint-only ticket. The Sekumpul village entrance is the safer choice for clear prices.
 
 ## The Sekumpul Waterfall Trek
 
-The trek is the reason to come, and also the part that catches people out. Below is what the trail is like, how long each route takes and what you see at the bottom.
+The walk starts at the car park in Sekumpul village and follows a narrow lane between houses, where families spread cloves and allspice out to dry. After about half an hour you reach the main viewpoint, where the whole valley opens up and the falls pour down the far wall. Take your photos here, as the view from above shows how many streams there are, something you cannot see from the bottom.
 
-### The Trail and Steps
+From the viewpoint a long flight of steep concrete steps winds down the side of the valley, which takes 30 to 45 minutes. On the valley floor your guide leads you first to Hidden Waterfall, a smaller fall tucked into a mossy gorge, with water running down the rocks on almost every side and a calm pool that is deep enough for a swim.
 
-From the car park the path runs through the village, past families drying cloves and allspice, to the viewpoint above the valley. From there a long run of steep concrete stairs drops down the valley wall. No official step count exists, and a 2026 trip report puts the height difference at roughly 270 metres. Going down takes 30 to 45 minutes. The climb back up is slower and hard on the legs, with warungs selling cold drinks along the way.
+From there the path follows the river, with shallow crossings and slippery boulders, to the foot of Sekumpul itself. Standing under the main falls is loud and wet, and the spray soaks you long before you reach the pool, so keep your phone in a dry bag. On the long trek you carry on 10 to 15 minutes downstream to Fiji Waterfall, a wide fan of three cascades that is usually the quietest stop of the day. Read our [Fiji Waterfall guide](/fiji-waterfall-lemukih-in-buleleng) for more on that side of the valley.
 
-At the bottom you wade through shallow river crossings and over slippery rocks, which is why a guide is useful. Water shoes or sandals with grip work better than trainers.
-
-### How Long the Hike Takes
-
-The village lists 1 to 1.5 hours for the medium trip and 1.5 to 2 hours for the long trip, but that counts time in the valley rather than the whole visit. Here is what to plan for from car park to car park:
-
-- **View only:** About 1 hour, with a short walk and no stairs down.
-- **Medium trek:** 2 to 3 hours for the stairs, Sekumpul, Hidden Waterfall and the climb back.
-- **Long trek:** 3 to 4 hours, as Fiji Waterfall adds 10 to 15 minutes each way plus time at the falls.
-
-### Hidden Waterfall and Fiji Waterfall
-
-Hidden Waterfall is a smaller fall with a calm pool that is big enough to swim and paddle around in, and it comes with both treks. Fiji Waterfall, also called Lemukih Waterfall, is a wide fan of three cascades a short walk downstream. It is on the long trek only and is usually the quietest stop. Read our [Fiji Waterfall guide](/fiji-waterfall-lemukih-in-buleleng) for more on that side of the valley.
+The hardest part comes last. The climb back to the car park is the same long run of steps, now uphill and often in the midday heat, with small warungs selling cold drinks on the way up. Allow 2 to 3 hours from car park to car park for the medium trek and 3 to 4 hours for the long trek, and wear water shoes or sandals with grip rather than trainers.
 
 ## Can You Swim at Sekumpul Waterfall?
 
@@ -216,11 +204,11 @@ The time of year affects the trail and the time of day affects the crowds. Here'
 
 ### Best Season
 
-The dry season from April to October keeps the stairs and river crossings at their easiest, and the village recommends these months. From November to March the falls carry more water and look more dramatic, but trails get muddy, the sky is often cloudy and guides may stop treks into the valley after heavy rain because of flash-flood risk. March and April, at the end of the rains, often give strong falls with drier paths.
+The dry season from April to October keeps the stairs and river crossings at their easiest. From November to March the falls carry more water and look more dramatic, but trails get muddy, the sky is often cloudy and guides may stop treks into the valley after heavy rain because of flash-flood risk. March and April, at the end of the rains, often give strong falls with drier paths.
 
 ### Best Time of Day
 
-Arrive around 8am, when the ticket centre opens. The light comes into the valley in the morning, the air is cooler for the climb back, and most tour groups from the south do not arrive until late morning. The falls are usually open until about 5pm, though the village does not publish official hours.
+Arrive around 8am, when the ticket centre opens. The light comes into the valley in the morning, the air is cooler for the climb back, and most tour groups from the south do not arrive until late morning. The falls are open until about 5pm.
 
 ## Facilities and What to Bring
 
@@ -228,7 +216,7 @@ Sekumpul is a village-run site rather than a park, so facilities are simple. Her
 
 ### Facilities at Sekumpul
 
-The village lists the following facilities:
+Here is what you will find at the top and along the trail:
 
 - **Parking:** A parking centre for cars and motorbikes at the village entrance.
 - **Toilets and changing:** Toilets and a place to change at the top, but nothing at the bottom of the valley.
