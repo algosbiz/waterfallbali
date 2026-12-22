@@ -67,14 +67,32 @@
     if (initial && bar.querySelector('[data-filter="' + initial + '"]')) apply(initial);
   }
 
-  // Hero video: smaller file on phones, none for reduced motion or data saver
+  // Hero video: smaller file on phones. Phones only autoplay muted inline video, and
+  // some (iPhone Low Power Mode, data saver) block autoplay until the first touch,
+  // so we try again on the first tap or scroll. The photo stays underneath until it plays.
   var heroVideo = document.querySelector('[data-hero-video]');
-  var saveData = navigator.connection && navigator.connection.saveData;
-  if (heroVideo && !reduce && !saveData) {
+  if (heroVideo) {
+    heroVideo.muted = true;
+    heroVideo.defaultMuted = true;
+    heroVideo.setAttribute('muted', '');
+    heroVideo.setAttribute('playsinline', '');
+    heroVideo.setAttribute('webkit-playsinline', '');
+    heroVideo.preload = 'auto';
     heroVideo.src = window.innerWidth <= 860 ? heroVideo.dataset.srcSm : heroVideo.dataset.srcLg;
     heroVideo.addEventListener('playing', function () { heroVideo.classList.add('is-playing'); });
-    var tryPlay = heroVideo.play();
-    if (tryPlay && tryPlay.catch) tryPlay.catch(function () {});
+    var playHero = function () {
+      var p = heroVideo.play();
+      if (p && p.catch) p.catch(function () {});
+    };
+    heroVideo.load();
+    playHero();
+    heroVideo.addEventListener('canplay', playHero, { once: true });
+    var kick = function () {
+      if (heroVideo.paused) playHero();
+      ['touchstart', 'click', 'scroll'].forEach(function (ev) { window.removeEventListener(ev, kick); });
+    };
+    ['touchstart', 'click', 'scroll'].forEach(function (ev) { window.addEventListener(ev, kick, { passive: true }); });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden && heroVideo.paused) playHero(); });
   }
 
   // Day / night switch

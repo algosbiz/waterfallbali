@@ -18,7 +18,7 @@ description: "Guides to the waterfalls of Bali, with locations, access, entrance
   {% assign hero_vid = site.data.videos['sekumpul-drone'] %}
   <div class="hero-media" aria-hidden="true">
     <img src="{{ hero_img | relative_url }}" alt="" fetchpriority="high">
-    <video class="hero-video" muted loop playsinline preload="none" data-hero-video
+    <video class="hero-video" autoplay muted loop playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback data-hero-video
       data-src-lg="{{ '/assets/video/sekumpul-720.mp4' | relative_url }}"
       data-src-sm="{{ '/assets/video/sekumpul-540.mp4' | relative_url }}"></video>
   </div>
