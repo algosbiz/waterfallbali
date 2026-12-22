@@ -1,0 +1,28 @@
+---
+layout: default
+title: Waterfall Bali
+seo_title: "Waterfall Bali | Guides to Every Waterfall in Bali"
+description: "Guides to the waterfalls of Bali, with locations, access, entrance fees, safety tips and where to eat and stay nearby."
+---
+<section class="hero">
+  <h1>Waterfalls in Bali</h1>
+  <p>Honest, practical guides to Bali's waterfalls. Find where each one is, how to get there, what it costs and how to visit safely.</p>
+</section>
+
+{% for s in site.data.sections %}
+{% assign items = site.pages | where: "section", s.key | sort: "order" %}
+<section class="section" id="{{ s.key }}">
+  <h2>{{ s.name }}</h2>
+  <p class="section-intro">{{ s.intro }}</p>
+  <ul class="card-grid">
+    {% for p in items %}
+    <li class="card">
+      <a href="{{ p.url | relative_url }}">
+        <span class="card-title">{{ p.title }}</span>
+        {% if p.draft %}<span class="badge">Coming soon</span>{% endif %}
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

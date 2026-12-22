@@ -1,0 +1,31 @@
+# Site settings for waterfallbali.com (built by GitHub Pages with Jekyll)
+title: Waterfall Bali
+tagline: Honest guides to every waterfall in Bali
+description: >-
+  Guides to the waterfalls of Bali, with locations, access, entrance fees,
+  safety tips and where to eat and stay nearby.
+lang: en
+
+# Google AdSense publisher ID, e.g. "ca-pub-1234567890123456".
+# Leave empty until AdSense gives you one.
+adsense_client: ""
+
+# url and baseurl are filled in automatically by GitHub Pages.
+
+permalink: pretty
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: "articles"
+    values:
+      layout: article
+
+exclude:
+  - README.md
+  - PANDUAN.md
+  - Gemfile
+  - Gemfile.lock
+  - tools/

@@ -1,0 +1,10 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav class="nav" aria-label="Main">
+      {% for s in site.data.sections %}
+      <a href="{{ '/' | relative_url }}#{{ s.key }}">{{ s.name }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>

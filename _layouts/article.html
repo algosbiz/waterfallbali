@@ -1,0 +1,36 @@
+---
+layout: default
+---
+{% assign sec = site.data.sections | where: "key", page.section | first %}
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">Home</a>
+  {% if sec %}<span>/</span><a href="{{ '/' | relative_url }}#{{ sec.key }}">{{ sec.name }}</a>{% endif %}
+</nav>
+<article class="article">
+  <h1>{{ page.title }}</h1>
+  {% if page.draft %}<p class="draft-note">This guide is being written. Check back soon.</p>{% endif %}
+  <div class="article-body">
+{{ content }}
+  </div>
+</article>
+{% if sec %}
+{% assign siblings = site.pages | where: "section", sec.key | sort: "order" %}
+<aside class="more">
+  <h2>More in {{ sec.name }}</h2>
+  <ul class="link-list">
+    {% for p in siblings %}{% if p.url != page.url %}
+    <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+    {% endif %}{% endfor %}
+  </ul>
+</aside>
+{% endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+    {"@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }}}
+  ]
+}
+</script>
