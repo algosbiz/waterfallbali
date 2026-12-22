@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en' }}">
+<html lang="{{ site.lang | default: 'en' }}" id="top">
 <head>
 {% include head.html %}
 </head>
-<body>
-{% include header.html %}
-<main class="wrap main">
+<body class="{% if page.url == '/' %}is-home{% endif %}">
+<a class="skip-link" href="#main">Skip to content</a>
+{% include header.html overlay=true %}
+<main id="main">
 {{ content }}
 </main>
 {% include footer.html %}

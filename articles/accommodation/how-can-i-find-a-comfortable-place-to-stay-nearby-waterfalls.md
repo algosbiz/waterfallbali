@@ -5,6 +5,9 @@ description: 'Confused where to stay during your waterfall adventure in Bali? We
 focus_keyword: 'Accommodations nearby waterfalls'
 permalink: /how-can-i-find-a-comfortable-place-to-stay-nearby-waterfalls
 section: accommodation
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 50
 alternate_url: /places-to-stay-nearby-waterfall-locations
 draft: true            # change to false when the article is finished

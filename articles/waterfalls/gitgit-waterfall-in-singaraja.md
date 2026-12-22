@@ -5,6 +5,9 @@ description: 'Gitgit Waterfall is located in Singaraja.Read the essential inform
 focus_keyword: 'Gitgit Waterfall'
 permalink: /gitgit-waterfall-in-singaraja
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 8
 alternate_url: /gitgit-waterfall-singaraja-north-bali
 draft: true            # change to false when the article is finished

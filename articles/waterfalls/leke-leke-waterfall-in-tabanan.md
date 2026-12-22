@@ -5,6 +5,9 @@ description: 'Leke-leke Waterfall is one of the most charming waterfalls in Bali
 focus_keyword: 'Leke-Leke Waterfall'
 permalink: /leke-leke-waterfall-in-tabanan
 section: waterfalls
+region: 'Tabanan'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 22
 alternate_url: /hidden-leke-leke-waterfall-tabanan
 draft: true            # change to false when the article is finished

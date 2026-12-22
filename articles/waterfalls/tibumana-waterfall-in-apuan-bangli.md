@@ -5,6 +5,9 @@ description: 'Tibumana Waterfall is a stunning tourist attraction in Bangli, Bal
 focus_keyword: 'Tibumana Waterfall'
 permalink: /tibumana-waterfall-in-apuan-bangli
 section: waterfalls
+region: 'Bangli'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 18
 alternate_url: /tibumana-waterfall-bangli
 draft: true            # change to false when the article is finished

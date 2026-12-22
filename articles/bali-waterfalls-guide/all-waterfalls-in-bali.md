@@ -5,6 +5,9 @@ description: 'We''ve shared real information and essential tips about all waterf
 focus_keyword: 'Waterfall in Bali'
 permalink: /all-waterfalls-in-bali
 section: bali-waterfalls-guide
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 7
 alternate_url: /complete-waterfalls-guide
 draft: true            # change to false when the article is finished

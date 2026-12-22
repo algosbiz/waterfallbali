@@ -5,6 +5,9 @@ description: 'Have you ever explored Pengempu Waterfalls? if not, you should. Fo
 focus_keyword: 'Pengempu Waterfall'
 permalink: /pengempu-waterfall-in-tabanan
 section: waterfalls
+region: 'Tabanan'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 34
 alternate_url: /the-beauty-of-pengempu-waterfall
 draft: true            # change to false when the article is finished

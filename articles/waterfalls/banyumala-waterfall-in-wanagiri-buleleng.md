@@ -5,6 +5,9 @@ description: 'Planning to visit Banyumala Twins Waterfall? To make your adventur
 focus_keyword: 'Banyumala Waterfall'
 permalink: /banyumala-waterfall-in-wanagiri-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 12
 alternate_url: /banyumala-twins-waterfall
 draft: true            # change to false when the article is finished

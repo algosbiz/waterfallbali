@@ -5,6 +5,9 @@ description: 'Want to visit a waterfall in Bali with your family? Read carefully
 focus_keyword: 'Family waterfall trip in Bali'
 permalink: /tips-to-have-a-memorable-family-waterfall-trip-in-bali
 section: tips-and-guide
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 39
 alternate_url: /outdoor-waterfall-activities-with-family
 draft: true            # change to false when the article is finished

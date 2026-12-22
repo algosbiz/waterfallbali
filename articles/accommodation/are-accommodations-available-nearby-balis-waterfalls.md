@@ -5,6 +5,9 @@ description: 'is there any hotel, villa, or homestay near waterfalls in Bali? Yo
 focus_keyword: 'Accommodations nearby waterfalls'
 permalink: /are-accommodations-available-nearby-balis-waterfalls
 section: accommodation
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 49
 alternate_url: /accommodations-near-balis-waterfalls
 draft: true            # change to false when the article is finished

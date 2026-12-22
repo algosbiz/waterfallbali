@@ -5,6 +5,9 @@ description: 'Wanagiri Pucak Manik Waterfall is a stunning waterfall with captiv
 focus_keyword: 'Wanagiri pucak Manik Waterfall'
 permalink: /wanagiri-pucak-manik-waterfall-in-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 31
 alternate_url: /wanagiri-pucuk-manik-waterfall-things-to-know
 draft: true            # change to false when the article is finished

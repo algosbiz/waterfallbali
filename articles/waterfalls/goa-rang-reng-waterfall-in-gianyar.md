@@ -5,6 +5,9 @@ description: 'Want to Explore Goa Rang Reng Waterfall? This is the perfect place
 focus_keyword: 'Goa Rang Reng Waterfall'
 permalink: /goa-rang-reng-waterfall-in-gianyar
 section: waterfalls
+region: 'Gianyar'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 23
 alternate_url: /goa-reng-reng-waterfall-tourist-destination-bali
 draft: true            # change to false when the article is finished

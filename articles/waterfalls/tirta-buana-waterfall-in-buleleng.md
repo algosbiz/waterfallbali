@@ -5,6 +5,9 @@ description: 'Tirta Buana Waterfall is a popular waterfall in Bali plus natural 
 focus_keyword: 'Tirta Buana Waterfall'
 permalink: /tirta-buana-waterfall-in-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 27
 alternate_url: /tirta-buana-waterfall
 draft: true            # change to false when the article is finished

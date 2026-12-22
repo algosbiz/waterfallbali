@@ -5,6 +5,9 @@ description: 'Tegenungan waterfall is a must-visit destination in Bali, Indonesi
 focus_keyword: 'Tegenungan Waterfall'
 permalink: /tegenungan-waterfall-in-sukawati-gianyar
 section: waterfalls
+region: 'Gianyar'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 14
 alternate_url: /tegenungan-waterfall-location-and-price
 draft: true            # change to false when the article is finished

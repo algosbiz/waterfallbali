@@ -1,0 +1,44 @@
+---
+layout: default
+overlay_header: true
+---
+{% assign sec = site.data.sections | where: "key", page.section_key | first %}
+{% assign items = site.pages | where: "section", sec.key | sort: "order" %}
+<section class="page-hero">
+  <div class="page-hero-media" aria-hidden="true"><img src="{{ '/assets/img/waterfall.svg' | relative_url }}" alt=""></div>
+  <div class="page-hero-shade" aria-hidden="true"></div>
+  <div class="wrap page-hero-inner">
+    <nav class="breadcrumb hero-anim" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a><span>/</span><span aria-current="page">{{ sec.title }}</span></nav>
+    <h1 class="hero-anim" style="--d:100ms">{{ sec.title }}</h1>
+    <p class="hero-anim" style="--d:200ms">{{ sec.intro }}</p>
+    <p class="page-hero-count hero-anim" style="--d:300ms">{{ items.size }} guide{% if items.size != 1 %}s{% endif %}</p>
+  </div>
+</section>
+
+<section class="band band-tight">
+  <div class="wrap">
+    {% if sec.key == "waterfalls" %}
+    {% assign regions = items | group_by: "region" | sort: "name" %}
+    <div class="filters reveal" role="group" aria-label="Filter by region" data-filters>
+      <button type="button" class="filter is-active" data-filter="all">All <span>{{ items.size }}</span></button>
+      {% for g in regions %}<button type="button" class="filter" data-filter="{{ g.name | slugify }}">{{ g.name }} <span>{{ g.size }}</span></button>{% endfor %}
+    </div>
+    {% endif %}
+    {% include ad.html label="top of list" %}
+    <ul class="card-grid card-grid-3" data-filter-grid>
+      {% for p in items %}{% include card.html page=p i=forloop.index0 excerpt=true %}{% endfor %}
+    </ul>
+    <p class="filter-empty" hidden data-filter-empty>No waterfalls in this region yet.</p>
+  </div>
+</section>
+
+<section class="band band-tint band-tight">
+  <div class="wrap">
+    <h2 class="small-head reveal">Keep Exploring</h2>
+    <ul class="section-links">
+      {% for s in site.data.sections %}{% if s.key != sec.key %}
+      <li class="reveal" style="--d: {{ forloop.index0 | times: 60 }}ms"><a href="{{ s.url | relative_url }}"><strong>{{ s.title }}</strong><span>{{ s.intro | truncate: 80 }}</span></a></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </div>
+</section>

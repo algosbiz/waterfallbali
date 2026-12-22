@@ -1,28 +1,152 @@
 ---
 layout: default
 title: Waterfall Bali
+overlay_header: true
 seo_title: "Waterfall Bali | Guides to Every Waterfall in Bali"
 description: "Guides to the waterfalls of Bali, with locations, access, entrance fees, safety tips and where to eat and stay nearby."
 ---
+{% assign falls = site.pages | where: "section", "waterfalls" | sort: "order" %}
+{% assign starts = site.pages | where: "section", "bali-waterfalls-guide" | sort: "order" %}
+{% assign tips = site.pages | where: "section", "tips-and-guide" | sort: "order" %}
+{% assign foods = site.pages | where: "section", "food-and-drink" | sort: "order" %}
+{% assign stays = site.pages | where: "section", "accommodation" | sort: "order" %}
+{% assign by_region = falls | group_by: "region" | sort: "size" | reverse %}
+{% assign guide_total = site.pages | where_exp: "p", "p.section" %}
+
 <section class="hero">
-  <h1>Waterfalls in Bali</h1>
-  <p>Honest, practical guides to Bali's waterfalls. Find where each one is, how to get there, what it costs and how to visit safely.</p>
+  <div class="hero-media" aria-hidden="true">
+    <img src="{{ '/assets/img/hero.svg' | relative_url }}" alt="">
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow hero-anim" style="--d:0ms">Bali, Indonesia</p>
+    <h1 class="hero-title hero-anim" style="--d:120ms">Find Your Perfect <em>Waterfall in&nbsp;Bali</em></h1>
+    <p class="hero-lede hero-anim" style="--d:240ms">Honest, practical guides to {{ falls.size }} waterfalls across the island. Where each one is, how to get there, what it costs and how to visit safely.</p>
+    <div class="hero-actions hero-anim" style="--d:360ms">
+      <a class="btn btn-primary" href="{{ '/waterfalls' | relative_url }}">Explore Waterfalls</a>
+      <a class="btn btn-ghost" href="{{ '/tips-and-guide' | relative_url }}">Planning Tips</a>
+    </div>
+  </div>
+  <div class="wrap hero-stats hero-anim" style="--d:480ms">
+    <div><strong data-count="{{ falls.size }}">{{ falls.size }}</strong><span>Waterfalls</span></div>
+    <div><strong data-count="{{ by_region.size }}">{{ by_region.size }}</strong><span>Regions</span></div>
+    <div><strong data-count="{{ guide_total.size }}">{{ guide_total.size }}</strong><span>Guides</span></div>
+  </div>
+  <a href="#start" class="scroll-cue" aria-label="Scroll to content"><span></span></a>
 </section>
 
-{% for s in site.data.sections %}
-{% assign items = site.pages | where: "section", s.key | sort: "order" %}
-<section class="section" id="{{ s.key }}">
-  <h2>{{ s.name }}</h2>
-  <p class="section-intro">{{ s.intro }}</p>
-  <ul class="card-grid">
-    {% for p in items %}
-    <li class="card">
-      <a href="{{ p.url | relative_url }}">
-        <span class="card-title">{{ p.title }}</span>
-        {% if p.draft %}<span class="badge">Coming soon</span>{% endif %}
-      </a>
-    </li>
-    {% endfor %}
-  </ul>
+<section class="band" id="start">
+  <div class="wrap">
+    <div class="band-head reveal">
+      <div>
+        <p class="eyebrow">Start here</p>
+        <h2>The Big Questions, Answered</h2>
+      </div>
+      <a class="link-more" href="{{ '/bali-waterfalls-guide' | relative_url }}">All answers <span class="arrow">&rarr;</span></a>
+    </div>
+    <ol class="q-list">
+      {% for p in starts %}
+      <li class="reveal" style="--d: {{ forloop.index0 | modulo: 4 | times: 70 }}ms">
+        <a href="{{ p.url | relative_url }}">
+          <span class="q-num">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>
+          <span class="q-text">{{ p.title }}</span>
+          <span class="arrow">&rarr;</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
 </section>
-{% endfor %}
+
+<section class="band band-tint">
+  <div class="wrap">
+    <div class="band-head reveal">
+      <div>
+        <p class="eyebrow">Featured</p>
+        <h2>Waterfalls Worth the Trip</h2>
+      </div>
+      <a class="link-more" href="{{ '/waterfalls' | relative_url }}">See all {{ falls.size }} <span class="arrow">&rarr;</span></a>
+    </div>
+    <ul class="card-grid card-grid-3">
+      {% for p in falls limit: 6 %}{% include card.html page=p i=forloop.index0 excerpt=true %}{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="band-head reveal">
+      <div>
+        <p class="eyebrow">By region</p>
+        <h2>Explore Bali by Region</h2>
+      </div>
+    </div>
+    <ul class="region-grid">
+      {% for g in by_region %}
+      <li class="reveal" style="--d: {{ forloop.index0 | modulo: 4 | times: 70 }}ms">
+        <a class="region-tile tone-{{ forloop.index0 | modulo: 4 }}" href="{{ '/waterfalls' | relative_url }}?region={{ g.name | slugify }}">
+          <span class="region-name">{{ g.name }}</span>
+          <span class="region-count">{{ g.size }} waterfall{% if g.size != 1 %}s{% endif %}</span>
+          <svg class="region-wave" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C40 40 60 0 100 20 C140 40 160 0 200 20 V40 H0Z"/></svg>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band band-dark">
+  <div class="wrap">
+    <div class="band-head reveal">
+      <div>
+        <p class="eyebrow">Plan your trip</p>
+        <h2>Tips &amp; Guides</h2>
+      </div>
+      <a class="link-more" href="{{ '/tips-and-guide' | relative_url }}">All tips <span class="arrow">&rarr;</span></a>
+    </div>
+    <ul class="tip-grid">
+      {% for p in tips limit: 6 %}
+      <li class="reveal" style="--d: {{ forloop.index0 | modulo: 3 | times: 80 }}ms">
+        <a href="{{ p.url | relative_url }}" class="tip">
+          <span class="tip-icon" aria-hidden="true">{% cycle '&#9650;', '&#9673;', '&#10070;', '&#9733;', '&#10047;', '&#9670;' %}</span>
+          <span class="tip-title">{{ p.title }}</span>
+          <span class="tip-desc">{{ p.description | truncate: 100 }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <div class="split-col reveal">
+      <p class="eyebrow">Food &amp; drink</p>
+      <h2>Where to Eat</h2>
+      <ul class="line-list">
+        {% for p in foods %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}
+      </ul>
+      <a class="link-more" href="{{ '/food-and-drink' | relative_url }}">Food &amp; drink guides <span class="arrow">&rarr;</span></a>
+    </div>
+    <div class="split-col reveal" style="--d:120ms">
+      <p class="eyebrow">Accommodation</p>
+      <h2>Where to Stay</h2>
+      <ul class="line-list">
+        {% for p in stays %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}
+      </ul>
+      <a class="link-more" href="{{ '/accommodation' | relative_url }}">Places to stay <span class="arrow">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band band-tint">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div>
+        <h2>Visit With Respect</h2>
+        <p>Many of Bali's waterfalls sit on village and temple land. Learn the local customs before you go.</p>
+      </div>
+      <a class="btn btn-primary" href="{{ '/the-dos-and-donts-when-visiting-waterfalls-in-bali' | relative_url }}">Read the Do's and Don'ts</a>
+    </div>
+  </div>
+</section>

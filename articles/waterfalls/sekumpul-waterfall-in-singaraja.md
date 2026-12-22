@@ -5,6 +5,9 @@ description: 'We''ve shared all you need to know about Sekumpul Waterfall in Bal
 focus_keyword: 'Sekumpul Waterfall'
 permalink: /sekumpul-waterfall-in-singaraja
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 10
 alternate_url: /sekumpul-waterfall-singaraja-guide
 draft: true            # change to false when the article is finished

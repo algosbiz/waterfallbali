@@ -5,6 +5,9 @@ description: 'Fiji Waterfall is also known as Bali Triple Waterfall located in L
 focus_keyword: 'Fiji Waterfall'
 permalink: /fiji-waterfall-lemukih-in-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 25
 alternate_url: /fiji-lemukih-waterfall-buleleng
 draft: true            # change to false when the article is finished

@@ -5,6 +5,9 @@ description: 'Want to have an exceptional waterfall tour experience? We''ve shar
 focus_keyword: 'Bali Waterfall adventure equipments'
 permalink: /equipments-to-bring-during-your-waterfall-adventure-in-bali
 section: tips-and-guide
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 41
 alternate_url: /waterfall-tourism-equipments
 draft: true            # change to false when the article is finished

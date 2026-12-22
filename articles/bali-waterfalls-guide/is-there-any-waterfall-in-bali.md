@@ -5,6 +5,9 @@ description: 'Wondering if Bali has a waterfall? Read the information about vari
 focus_keyword: 'Waterfall in Bali'
 permalink: /is-there-any-waterfall-in-bali
 section: bali-waterfalls-guide
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 1
 alternate_url: /waterfalls-in-bali
 draft: true            # change to false when the article is finished

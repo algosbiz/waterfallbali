@@ -5,6 +5,9 @@ description: 'Blahmantung Waterfall offers you beautiful and quiet scenery. It i
 focus_keyword: 'Blahmantung Waterfall'
 permalink: /blahmantung-waterfall-in-pupuan-tabanan
 section: waterfalls
+region: 'Tabanan'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 15
 alternate_url: /blahmantung-waterfalls
 draft: true            # change to false when the article is finished

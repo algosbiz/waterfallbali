@@ -5,6 +5,9 @@ description: 'Being a responsible visitor is a must for every tourist who wants 
 focus_keyword: 'Respect local cultures'
 permalink: /the-importance-of-respect-and-hospitality-when-exploring-bali-waterfalls
 section: tips-and-guide
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 43
 alternate_url: /responsible-waterfall-tourism-in-bali
 draft: true            # change to false when the article is finished

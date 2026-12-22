@@ -5,6 +5,9 @@ description: 'Wondering where to eat when adventuring Bali''s best waterfalls. R
 focus_keyword: 'Restaurants nearby waterfalls'
 permalink: /are-there-any-restaurant-available-nearby-balis-waterfalls
 section: food-and-drink
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 47
 alternate_url: /restaurants-near-balis-waterfalls
 draft: true            # change to false when the article is finished

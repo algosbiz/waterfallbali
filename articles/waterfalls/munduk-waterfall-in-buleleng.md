@@ -5,6 +5,9 @@ description: 'Want to explore Munduk Waterfall? We shared everything you need to
 focus_keyword: 'Munduk Waterfall'
 permalink: /munduk-waterfall-in-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 9
 alternate_url: /ultimate-guide-to-munduk-waterfall-buleleng
 draft: true            # change to false when the article is finished

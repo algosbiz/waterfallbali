@@ -5,6 +5,9 @@ description: 'Looking for a good hotel or villa with waterfall-view or near a wa
 focus_keyword: 'Hotel & Villa nearby waterfalls'
 permalink: /what-can-i-expect-when-staying-at-a-hotel-or-villa-nearby-the-waterfall-location
 section: accommodation
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 51
 alternate_url: /hotels-and-villas-nearby-balis-waterfalls
 draft: true            # change to false when the article is finished

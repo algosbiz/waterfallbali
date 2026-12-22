@@ -1,11 +1,38 @@
 <footer class="site-footer">
-  <div class="wrap footer-inner">
-    <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</p>
-    <nav aria-label="Site">
-      <a href="{{ '/about' | relative_url }}">About</a>
-      <a href="{{ '/contact' | relative_url }}">Contact</a>
-      <a href="{{ '/privacy-policy' | relative_url }}">Privacy Policy</a>
-      <a href="{{ '/disclaimer' | relative_url }}">Disclaimer</a>
-    </nav>
+  <svg class="footer-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C240 60 480 0 720 30 C960 60 1200 0 1440 30 V60 H0Z"/></svg>
+  <div class="wrap footer-grid">
+    <div class="footer-about">
+      <a class="brand brand-light" href="{{ '/' | relative_url }}">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14"/><path class="bm-top" d="M14 18h36"/><path class="bm-fall" d="M24 18v26M32 18v30M40 18v24"/><path class="bm-pool" d="M14 50c6-4 30-4 36 0"/></svg>
+        <span>{{ site.title }}</span>
+      </a>
+      <p>{{ site.tagline }}. Locations, access, entrance fees and safety tips for travellers.</p>
+    </div>
+    <div>
+      <h2 class="footer-head">Explore</h2>
+      <ul>
+        {% for s in site.data.sections %}<li><a href="{{ s.url | relative_url }}">{{ s.title }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-head">Popular Waterfalls</h2>
+      <ul>
+        {% assign popular = site.pages | where: "section", "waterfalls" | sort: "order" %}
+        {% for p in popular limit: 5 %}<li><a href="{{ p.url | relative_url }}">{{ p.title | split: " in " | first }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-head">Website</h2>
+      <ul>
+        <li><a href="{{ '/about' | relative_url }}">About</a></li>
+        <li><a href="{{ '/contact' | relative_url }}">Contact</a></li>
+        <li><a href="{{ '/privacy-policy' | relative_url }}">Privacy Policy</a></li>
+        <li><a href="{{ '/disclaimer' | relative_url }}">Disclaimer</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
+    <a href="#top" class="to-top">Back to top &uarr;</a>
   </div>
 </footer>

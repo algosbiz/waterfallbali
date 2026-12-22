@@ -1,0 +1,75 @@
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Header: solid background once the page is scrolled
+  var header = document.querySelector('[data-header]');
+  function onScroll() {
+    if (header) header.classList.toggle('is-scrolled', window.scrollY > 40);
+  }
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Reveal elements as they scroll into view
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  // Count-up numbers in the hero
+  if (!reduce) {
+    document.querySelectorAll('[data-count]').forEach(function (el) {
+      var end = parseInt(el.getAttribute('data-count'), 10) || 0, start = null;
+      function step(t) {
+        if (!start) start = t;
+        var p = Math.min((t - start) / 1200, 1);
+        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(step);
+      }
+      el.textContent = '0';
+      setTimeout(function () { requestAnimationFrame(step); }, 600);
+    });
+  }
+
+  // Region filter on the waterfalls page
+  var bar = document.querySelector('[data-filters]');
+  var grid = document.querySelector('[data-filter-grid]');
+  if (bar && grid) {
+    var empty = document.querySelector('[data-filter-empty]');
+    function apply(region) {
+      var shown = 0;
+      bar.querySelectorAll('.filter').forEach(function (b) {
+        b.classList.toggle('is-active', b.getAttribute('data-filter') === region);
+      });
+      grid.querySelectorAll('.card').forEach(function (c) {
+        var ok = region === 'all' || c.getAttribute('data-region') === region;
+        c.hidden = !ok;
+        if (ok) { shown++; c.classList.remove('pop'); void c.offsetWidth; c.classList.add('pop'); }
+      });
+      if (empty) empty.hidden = shown > 0;
+    }
+    bar.addEventListener('click', function (e) {
+      var b = e.target.closest('.filter');
+      if (!b) return;
+      var r = b.getAttribute('data-filter');
+      apply(r);
+      var url = new URL(window.location.href);
+      if (r === 'all') url.searchParams.delete('region'); else url.searchParams.set('region', r);
+      history.replaceState(null, '', url);
+    });
+    var initial = new URLSearchParams(window.location.search).get('region');
+    if (initial && bar.querySelector('[data-filter="' + initial + '"]')) apply(initial);
+  }
+
+  // Close the mobile menu after choosing a link
+  var toggle = document.getElementById('nav-toggle');
+  document.querySelectorAll('.nav a').forEach(function (a) {
+    a.addEventListener('click', function () { if (toggle) toggle.checked = false; });
+  });
+})();

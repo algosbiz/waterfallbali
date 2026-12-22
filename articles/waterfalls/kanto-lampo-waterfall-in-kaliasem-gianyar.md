@@ -5,6 +5,9 @@ description: 'An ultimate guide to Kanto Lampo Waterfall in Gianyar, complete wi
 focus_keyword: 'Kanto Lampo Waterfall'
 permalink: /kanto-lampo-waterfall-in-kaliasem-gianyar
 section: waterfalls
+region: 'Gianyar'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 24
 alternate_url: /kanto-lampo-waterfall-gianyar-location-and-price
 draft: true            # change to false when the article is finished

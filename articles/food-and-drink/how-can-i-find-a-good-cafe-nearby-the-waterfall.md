@@ -5,6 +5,9 @@ description: 'Wondering if there''s a cafe nearby Bali''s best waterfalls. Read 
 focus_keyword: 'cafes nearby waterfalls'
 permalink: /how-can-i-find-a-good-cafe-nearby-the-waterfall
 section: food-and-drink
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 48
 alternate_url: /cafes-near-balis-waterfalls
 draft: true            # change to false when the article is finished

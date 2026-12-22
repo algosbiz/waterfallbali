@@ -5,6 +5,9 @@ description: 'Planning to visit carat waterfall? Read helpful information and gu
 focus_keyword: 'Carat Waterfalls'
 permalink: /carat-waterfall-in-singaraja-in-kubutambahan-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 20
 alternate_url: /carat-waterfall-gateaway
 draft: true            # change to false when the article is finished

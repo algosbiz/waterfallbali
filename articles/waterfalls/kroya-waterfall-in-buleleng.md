@@ -5,6 +5,9 @@ description: 'With about 12 meters of height, Kroya Waterfall offers an incredib
 focus_keyword: 'Kroya Waterfall'
 permalink: /kroya-waterfall-in-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 30
 alternate_url: /kroya-waterfall-tourist-destination-buleleng
 draft: true            # change to false when the article is finished

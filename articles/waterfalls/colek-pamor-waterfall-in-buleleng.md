@@ -5,6 +5,9 @@ description: 'Are you planning to visit Colek Pamor Waterfall in Buleleng Bali? 
 focus_keyword: 'Colek Pamor Waterfall'
 permalink: /colek-pamor-waterfall-in-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 28
 alternate_url: /colek-pamor-waterfall-attraction-and-location
 draft: true            # change to false when the article is finished

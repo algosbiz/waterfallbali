@@ -5,6 +5,9 @@ description: 'Curious about what you can do during your waterfall adventure in B
 focus_keyword: 'Bali Waterfall Activities'
 permalink: /fun-activities-to-do-when-visiting-waterfalls-in-bali
 section: tips-and-guide
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 45
 alternate_url: /fun-waterfall-activities-in-bali
 draft: true            # change to false when the article is finished

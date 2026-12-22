@@ -1,15 +1,25 @@
-- key: bali-waterfalls-guide
-  name: Bali Waterfalls Guide
-  intro: Start here for the big questions about waterfalls in Bali, from which ones are best to whether you can swim.
 - key: waterfalls
-  name: Waterfalls in Bali
+  name: Waterfalls
+  title: Waterfalls in Bali
+  url: /waterfalls
   intro: One guide for each waterfall, with its location, how to get there, entrance fee and what to expect.
+- key: bali-waterfalls-guide
+  name: Start Here
+  title: Bali Waterfalls Guide
+  url: /bali-waterfalls-guide
+  intro: The big questions about waterfalls in Bali, from which ones are best to whether you can swim.
 - key: tips-and-guide
   name: Tips & Guide
+  title: Waterfall Tips & Guide
+  url: /tips-and-guide
   intro: Practical advice for planning a waterfall trip, from what to bring to choosing a local guide.
 - key: food-and-drink
   name: Food & Drink
+  title: Food & Drink Near Bali's Waterfalls
+  url: /food-and-drink
   intro: Where to eat and drink on a waterfall day trip.
 - key: accommodation
-  name: Accommodation
+  name: Stay
+  title: Places to Stay Near Bali's Waterfalls
+  url: /accommodation
   intro: Hotels, villas and homestays close to Bali's waterfalls.

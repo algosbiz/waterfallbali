@@ -5,6 +5,9 @@ description: 'Juwak Manis Waterfall is located in Manggissari Village, Pekutatan
 focus_keyword: 'Juwuk Manis Waterfalls'
 permalink: /juwuk-manis-waterfalls-in-jembrana
 section: waterfalls
+region: 'Jembrana'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 36
 alternate_url: /juwak-manis-waterfall
 draft: true            # change to false when the article is finished

@@ -5,6 +5,9 @@ description: 'Tukad Cepung Waterfall Guide, complete with images, locations, tra
 focus_keyword: 'Tukad Cepung Waterfall'
 permalink: /tukad-cepung-in-bangli-in-tembuku-bangli
 section: waterfalls
+region: 'Bangli'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 19
 alternate_url: /tukad-cepung-waterfall
 draft: true            # change to false when the article is finished

@@ -1,0 +1,18 @@
+{% assign p = include.page %}{% assign art = include.i | modulo: 6 %}
+<li class="card reveal"{% if p.region and p.region != "" %} data-region="{{ p.region | slugify }}"{% endif %} style="--d: {{ include.i | modulo: 4 | times: 70 }}ms">
+  <a href="{{ p.url | relative_url }}" class="card-link">
+    <div class="card-media">
+      {% if p.image and p.image != "" %}
+      <img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: p.title | escape }}" loading="lazy">
+      {% else %}
+      <img src="{{ '/assets/img/waterfall.svg' | relative_url }}" alt="" loading="lazy" class="placeholder art-{{ art }}">
+      {% endif %}
+      {% if p.region and p.region != "" %}<span class="chip chip-media">{{ p.region }}</span>{% endif %}
+    </div>
+    <div class="card-body">
+      <h3 class="card-title">{{ p.title }}</h3>
+      {% if include.excerpt %}<p class="card-text">{{ p.description | truncate: 115 }}</p>{% endif %}
+      <span class="card-more">{% if p.draft %}<span class="dot"></span>Coming soon{% else %}Read guide <span class="arrow">&rarr;</span>{% endif %}</span>
+    </div>
+  </a>
+</li>

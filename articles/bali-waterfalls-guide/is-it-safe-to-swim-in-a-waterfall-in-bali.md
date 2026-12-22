@@ -5,6 +5,9 @@ description: 'Is it safe to swim in a waterfall in Bali? Yes, most of the waterf
 focus_keyword: 'Waterfall in Bali'
 permalink: /is-it-safe-to-swim-in-a-waterfall-in-bali
 section: bali-waterfalls-guide
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 4
 alternate_url: /swimming-in-waterfalls-guide
 draft: true            # change to false when the article is finished

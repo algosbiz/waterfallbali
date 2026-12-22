@@ -5,6 +5,9 @@ description: 'Complete guide to exploring beautiful natures of the Singsing Wate
 focus_keyword: 'SingSing Waterfalls'
 permalink: /singsing-waterfall-in-tigawasa-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 21
 alternate_url: /singsing-waterfall
 draft: true            # change to false when the article is finished

@@ -5,6 +5,9 @@ description: 'Dusun Kuning Waterfall has a height of approximately 30 meters. Lo
 focus_keyword: 'Dusun Kuning Waterfall'
 permalink: /dusun-kuning-waterfall-in-bangli
 section: waterfalls
+region: 'Bangli'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 35
 alternate_url: /dusun-kuning-waterfall-destination
 draft: true            # change to false when the article is finished

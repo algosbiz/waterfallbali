@@ -5,6 +5,9 @@ description: 'Want to explore Yeh Mampeh Waterfall? The waterfall is located in 
 focus_keyword: 'Yeh Mampeh Waterfall'
 permalink: /yeh-mampeh-waterfall-in-tejakula-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 17
 alternate_url: /yeh-mampeh-waterfall
 draft: true            # change to false when the article is finished

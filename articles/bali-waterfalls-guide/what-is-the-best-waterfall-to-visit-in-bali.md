@@ -5,6 +5,9 @@ description: 'Are you looking for an adventure and the best Bali waterfalls? We 
 focus_keyword: 'Waterfall in Bali'
 permalink: /what-is-the-best-waterfall-to-visit-in-bali
 section: bali-waterfalls-guide
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 2
 alternate_url: /best-waterfalls-in-bali
 draft: true            # change to false when the article is finished

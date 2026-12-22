@@ -5,6 +5,9 @@ description: 'Nungnung waterfall is a top tourist destination in badung, Bali. H
 focus_keyword: 'Nungnung Waterfall'
 permalink: /nungnung-waterfall-in-petang-badung
 section: waterfalls
+region: 'Badung'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 11
 alternate_url: /nungnung-waterfall
 draft: true            # change to false when the article is finished

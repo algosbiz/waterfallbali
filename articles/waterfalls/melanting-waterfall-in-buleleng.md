@@ -5,6 +5,9 @@ description: 'Want to visit Melanting waterfall in Buleleng, Bali? It is located
 focus_keyword: 'Melanting Waterfall'
 permalink: /melanting-waterfall-in-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 33
 alternate_url: /melanting-waterfall
 draft: true            # change to false when the article is finished

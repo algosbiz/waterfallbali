@@ -5,6 +5,9 @@ description: 'We''ve shared a complete guide about the most stunning hidden wate
 focus_keyword: 'Bali waterfall adventure guide'
 permalink: /a-complete-guide-to-having-an-enjoyable-waterfall-adventures-in-bali
 section: tips-and-guide
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 38
 alternate_url: /bali-waterfall-adventure-guide
 draft: true            # change to false when the article is finished

@@ -5,6 +5,9 @@ description: 'Aling-aling waterfall is a perfect destination in Bali for tourist
 focus_keyword: 'Aling-aling Waterfall'
 permalink: /aling-aling-waterfall-in-sambangan-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 13
 alternate_url: /aling-aling-waterfalls-buleleng
 draft: true            # change to false when the article is finished

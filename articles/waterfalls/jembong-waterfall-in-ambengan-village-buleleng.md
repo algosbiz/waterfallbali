@@ -5,6 +5,9 @@ description: 'Located in Ambengan village and surrounded with beautiful green ga
 focus_keyword: 'Jembong Waterfall'
 permalink: /jembong-waterfall-in-ambengan-village-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 16
 alternate_url: /jembong-waterfall-ambengan
 draft: true            # change to false when the article is finished

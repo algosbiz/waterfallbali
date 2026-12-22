@@ -5,6 +5,9 @@ description: 'Want to experience exceptional trekking experience? Visit Cemara W
 focus_keyword: 'Cemara Waterfall'
 permalink: /cemara-waterfall-in-buleleng
 section: waterfalls
+region: 'Buleleng'
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 32
 alternate_url: /cemara-waterfall-buleleng-tourist-destination
 draft: true            # change to false when the article is finished

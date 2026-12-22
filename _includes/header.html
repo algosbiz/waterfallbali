@@ -1,10 +1,16 @@
-<header class="site-header">
+<header class="site-header{% if include.overlay %} is-overlay{% endif %}" data-header>
   <div class="wrap header-inner">
-    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14"/><path class="bm-top" d="M14 18h36"/><path class="bm-fall" d="M24 18v26M32 18v30M40 18v24"/><path class="bm-pool" d="M14 50c6-4 30-4 36 0"/></svg>
+      <span>{{ site.title }}</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></label>
     <nav class="nav" aria-label="Main">
       {% for s in site.data.sections %}
-      <a href="{{ '/' | relative_url }}#{{ s.key }}">{{ s.name }}</a>
+      <a href="{{ s.url | relative_url }}"{% if page.url == s.url or page.section == s.key or page.section_key == s.key %} class="is-active" aria-current="page"{% endif %}>{{ s.name }}</a>
       {% endfor %}
+      <a href="{{ '/about' | relative_url }}" class="nav-about{% if page.url == '/about' %} is-active{% endif %}">About</a>
     </nav>
   </div>
 </header>

@@ -5,6 +5,9 @@ description: 'Wondering about the most visited waterfalls in Bali? We have liste
 focus_keyword: 'Waterfall in Bali'
 permalink: /most-visited-waterfalls-in-bali
 section: bali-waterfalls-guide
+region: ''
+image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
+image_alt: ''
 order: 6
 alternate_url: /best-waterfalls-to-visit
 draft: true            # change to false when the article is finished
