@@ -1,0 +1,16 @@
+{% comment %} Nearby places from page.nearby (list of {name, url?, distance, text}). {% endcomment %}
+{% if page.nearby %}
+<ul class="nearby-grid">
+  {% for n in page.nearby %}
+  {% assign np = nil %}{% if n.url %}{% assign np = site.pages | where: "url", n.url | first %}{% endif %}
+  <li class="nearby-card">
+    {% if np and np.image and np.image != "" %}<img src="{{ np.image | replace: '.jpg', '-sm.jpg' | relative_url }}" alt="{{ np.image_alt | escape }}" loading="lazy" width="640" height="400">{% else %}<div class="nearby-art" aria-hidden="true"></div>{% endif %}
+    <div class="nearby-body">
+      <h3>{% if n.url %}<a href="{{ n.url | relative_url }}">{{ n.name }}</a>{% else %}{{ n.name }}{% endif %}</h3>
+      {% if n.distance %}<p class="nearby-distance">{{ n.distance }}</p>{% endif %}
+      <p>{{ n.text }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}

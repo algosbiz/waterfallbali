@@ -1,0 +1,22 @@
+{% comment %} Photo gallery from page.gallery (list of {src, alt}). Optional page.gallery_video. Click opens a lightbox. {% endcomment %}
+{% if page.gallery %}
+<div class="gallery" data-gallery>
+  {% if page.gallery_video %}
+  <figure class="gallery-item gallery-video">
+    <video src="{{ page.gallery_video.src | relative_url }}" poster="{{ page.gallery_video.poster | relative_url }}" muted loop playsinline preload="none" controls aria-label="{{ page.gallery_video.alt | escape }}"></video>
+    <figcaption>{{ page.gallery_video.alt }}</figcaption>
+  </figure>
+  {% endif %}
+  {% for g in page.gallery %}
+  <a class="gallery-item" href="{{ g.src | relative_url }}" data-lightbox data-caption="{{ g.alt | escape }}">
+    <img src="{{ g.src | replace: '.jpg', '-sm.jpg' | relative_url }}" alt="{{ g.alt | escape }}" loading="lazy" width="640" height="800">
+  </a>
+  {% endfor %}
+</div>
+<dialog class="lightbox" data-lightbox-dialog aria-label="Photo viewer">
+  <button type="button" class="lb-close" data-lb-close aria-label="Close">&times;</button>
+  <button type="button" class="lb-nav lb-prev" data-lb-prev aria-label="Previous photo">&lsaquo;</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button type="button" class="lb-nav lb-next" data-lb-next aria-label="Next photo">&rsaquo;</button>
+</dialog>
+{% endif %}

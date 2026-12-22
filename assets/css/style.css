@@ -483,3 +483,74 @@ html[data-theme="night"] .hero-video { filter: brightness(.55) saturate(.75) hue
 .footer-head, .footer-bottom, .photo-credit, .draft-note, .ad-slot, .skip-link, .scroll-cue {
   font-family: var(--font-display);
 }
+
+/* 17. Waterfall guide blocks: quick facts, contents, gallery, map, nearby, FAQ ---- */
+.quick-facts { background: var(--mint); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; margin: 1.4em 0 2em; }
+.qf-head { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; color: var(--forest); margin: 0 0 12px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.qf-head span { font-weight: 500; font-size: .8rem; color: var(--muted); }
+.quick-facts dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; margin: 0; }
+.quick-facts dl > div { border-top: 1px solid rgba(11, 61, 54, .12); padding-top: 8px; }
+.quick-facts dt { font-family: var(--font-display); font-size: .74rem; letter-spacing: .06em; text-transform: uppercase; color: var(--lagoon); font-weight: 600; }
+.quick-facts dd { margin: 2px 0 0; font-size: .98rem; line-height: 1.45; }
+.toc { border-left: 3px solid var(--lagoon); padding: 4px 0 4px 18px; margin: 0 0 2em; }
+.toc p { font-family: var(--font-display); font-weight: 700; margin: 0 0 6px; }
+.toc ul { margin: 0; padding-left: 1.1em; columns: 2; column-gap: 28px; font-size: .95rem; }
+.toc li { margin: 0 0 4px; break-inside: avoid; }
+.toc ul ul { display: none; }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 1.4em 0 2em; }
+.gallery-item { position: relative; display: block; border-radius: var(--radius-sm); overflow: hidden; aspect-ratio: 4 / 5; background: var(--sand); margin: 0; }
+.gallery-item img, .gallery-item video { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s var(--ease); }
+.gallery-item:hover img { transform: scale(1.05); }
+.gallery-video { grid-column: span 2; aspect-ratio: auto; }
+.gallery-video figcaption { position: absolute; left: 10px; bottom: 10px; font-family: var(--font-display); font-size: .75rem; color: #fff; background: rgba(0, 0, 0, .45); padding: 3px 8px; border-radius: 99px; pointer-events: none; }
+.lightbox { border: 0; padding: 0; background: transparent; max-width: 100vw; max-height: 100vh; width: 100vw; height: 100vh; }
+.lightbox::backdrop { background: rgba(5, 20, 18, .92); }
+.lightbox figure { margin: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 56px 64px 24px; }
+.lightbox img { max-width: 100%; max-height: calc(100vh - 120px); object-fit: contain; border-radius: 6px; }
+.lightbox figcaption { color: #e8f1ee; font-family: var(--font-display); font-size: .9rem; margin-top: 12px; text-align: center; }
+.lb-close, .lb-nav { position: fixed; background: rgba(255, 255, 255, .12); color: #fff; border: 0; border-radius: 50%; width: 46px; height: 46px; font-size: 1.8rem; line-height: 1; cursor: pointer; }
+.lb-close { top: 14px; right: 14px; }
+.lb-nav { top: 50%; transform: translateY(-50%); }
+.lb-prev { left: 12px; } .lb-next { right: 12px; }
+.lb-close:hover, .lb-nav:hover { background: rgba(255, 255, 255, .25); }
+.map-embed { position: relative; border-radius: var(--radius); overflow: hidden; aspect-ratio: 16 / 9; background: var(--sand); margin: 1.2em 0 .6em; box-shadow: var(--shadow-sm); }
+.map-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.map-link { font-family: var(--font-display); font-size: .92rem; margin: 0 0 1.6em; }
+.nearby-grid { list-style: none; padding: 0; margin: 1.4em 0 2em; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.prose .nearby-grid li { margin: 0; }
+.nearby-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow-sm); }
+.nearby-card img, .nearby-art { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.nearby-art { background: linear-gradient(135deg, var(--forest), var(--lagoon)); }
+.nearby-body { padding: 14px 16px 16px; }
+.prose .nearby-body h3 { font-size: 1.08rem; margin: 0 0 2px; }
+.nearby-distance { font-family: var(--font-display); font-size: .78rem; color: var(--lagoon); font-weight: 600; margin: 0 0 6px; }
+.nearby-body p { margin: 0; font-size: .95rem; line-height: 1.55; }
+.faq { margin: 1.2em 0 2em; border-top: 1px solid var(--line); }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-item summary { list-style: none; cursor: pointer; padding: 16px 36px 16px 0; position: relative; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 6px; top: 12px; font-family: var(--font-display); font-size: 1.5rem; color: var(--lagoon); transition: transform .3s var(--ease); }
+.faq-item[open] summary::after { transform: rotate(45deg); }
+.prose .faq-item summary h3 { display: inline; font-size: 1.1rem; margin: 0; }
+.faq-a { padding: 0 0 14px; }
+.faq-a p { margin: 0 0 .7em; }
+.source-note { font-size: .9rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; margin-top: 2.4em; }
+html[data-theme="night"] .quick-facts { background: rgba(127, 209, 194, .08); }
+html[data-theme="night"] .nearby-card { background: rgba(255, 255, 255, .04); }
+@media (max-width: 700px) {
+  .quick-facts dl { grid-template-columns: 1fr; }
+  .toc ul { columns: 1; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery-video { grid-column: span 2; }
+  .nearby-grid { grid-template-columns: 1fr; }
+  .lightbox figure { padding: 56px 12px 24px; }
+  .lb-nav { top: auto; bottom: 18px; transform: none; }
+}
+.gallery .gallery-video { aspect-ratio: 8 / 5; }
+.prose .gallery-item img, .prose .nearby-card img { margin: 0; border-radius: 0; box-shadow: none; }
+.prose .nearby-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.prose .gallery-item img { height: 100%; }
+@media (max-width: 560px) {
+  .prose table { font-size: .82rem; }
+  .prose th, .prose td { padding: 8px 6px; }
+}

@@ -1,0 +1,10 @@
+{% comment %} Answer-first fact box from page.facts (list of {label, value}). {% endcomment %}
+{% if page.facts %}
+<div class="quick-facts">
+  <p class="qf-head">Quick Facts{% if page.last_checked %} <span>Checked {{ page.last_checked }}</span>{% endif %}</p>
+  <dl>
+    {% for f in page.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.value | markdownify | remove: '<p>' | remove: '</p>' | strip }}</dd></div>
+    {% endfor %}
+  </dl>
+</div>
+{% endif %}

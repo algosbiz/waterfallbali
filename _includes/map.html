@@ -1,0 +1,7 @@
+{% comment %} Google Maps embed for page.map_query, loaded lazily. {% endcomment %}
+{% if page.map_query %}
+<div class="map-embed">
+  <iframe title="Map of {{ page.map_name | default: page.title | escape }}" src="https://www.google.com/maps?q={{ page.map_query | uri_escape }}&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+</div>
+<p class="map-link"><a href="https://www.google.com/maps/search/?api=1&amp;query={{ page.map_query | uri_escape }}" target="_blank" rel="noopener">Open {{ page.map_name | default: "this place" }} in Google Maps <span class="arrow">&rarr;</span></a></p>
+{% endif %}

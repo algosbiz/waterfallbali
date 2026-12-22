@@ -1,0 +1,11 @@
+{% comment %} FAQ list from page.faq (list of {q, a}). Answers may contain Markdown. FAQPage schema is added by the layout. {% endcomment %}
+{% if page.faq %}
+<div class="faq">
+  {% for f in page.faq %}
+  <details class="faq-item"{% if forloop.first %} open{% endif %}>
+    <summary><h3>{{ f.q }}</h3></summary>
+    <div class="faq-a">{{ f.a | markdownify }}</div>
+  </details>
+  {% endfor %}
+</div>
+{% endif %}

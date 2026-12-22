@@ -76,3 +76,31 @@ overlay_header: true
   ]
 }
 </script>
+{% if page.attraction %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TouristAttraction",
+  "name": {{ page.attraction.name | jsonify }},
+  {% if page.attraction.alternate_name %}"alternateName": {{ page.attraction.alternate_name | jsonify }},{% endif %}
+  "description": {{ page.attraction.description | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "image": [{% if page.image %}{{ page.image | absolute_url | jsonify }}{% endif %}{% for g in page.gallery limit: 4 %}, {{ g.src | absolute_url | jsonify }}{% endfor %}],
+  "address": {"@type": "PostalAddress", "addressLocality": {{ page.attraction.locality | jsonify }}, "addressRegion": {{ page.attraction.region | jsonify }}, "addressCountry": "ID"},
+  "isAccessibleForFree": false,
+  "publicAccess": true{% if page.map_query %},
+  "hasMap": {{ page.map_query | uri_escape | prepend: "https://www.google.com/maps/search/?api=1&query=" | jsonify }}{% endif %}
+}
+</script>
+{% endif %}
+{% if page.faq %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for f in page.faq %}
+    {"@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ f.a | markdownify | strip_html | strip_newlines | strip | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>
+{% endif %}
