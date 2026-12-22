@@ -574,3 +574,13 @@ html[data-theme="night"] .crumbs { background: transparent; }
 .crumbs-hero a:hover { color: #fff; }
 .crumbs-hero [aria-current] { color: #fff; font-weight: 600; }
 html[data-theme="night"] .crumbs-hero { background: none; }
+
+/* Night mode: keep guide blocks readable on the dark background */
+html[data-theme="night"] .qf-head { color: var(--ink); }
+html[data-theme="night"] .quick-facts dt,
+html[data-theme="night"] .nearby-distance,
+html[data-theme="night"] .faq-item summary::after,
+html[data-theme="night"] .eyebrow { color: var(--link); }
+html[data-theme="night"] .quick-facts dd { color: var(--ink); }
+html[data-theme="night"] .quick-facts dl > div { border-top-color: rgba(255, 255, 255, .1); }
+html[data-theme="night"] a:hover { color: #a9e6da; }
