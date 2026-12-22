@@ -9,18 +9,17 @@ overlay_header: true
   <div class="page-hero-shade" aria-hidden="true"></div>
   {% include sky.html %}
   <div class="wrap page-hero-inner">
+    <nav class="crumbs crumbs-hero hero-anim" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{ '/' | relative_url }}">Home</a></li>
+        <li aria-current="page">{{ sec.name }}</li>
+      </ol>
+    </nav>
     <h1 class="hero-anim" style="--d:100ms">{{ sec.title }}</h1>
     <p class="hero-anim" style="--d:200ms">{{ sec.intro }}</p>
     <p class="page-hero-count hero-anim" style="--d:300ms">{{ items.size }} guide{% if items.size != 1 %}s{% endif %}</p>
   </div>
 </section>
-
-<nav class="crumbs" aria-label="Breadcrumb">
-  <ol class="wrap">
-    <li><a href="{{ '/' | relative_url }}">Home</a></li>
-    <li aria-current="page">{{ sec.name }}</li>
-  </ol>
-</nav>
 
 <section class="band band-tight">
   <div class="wrap">

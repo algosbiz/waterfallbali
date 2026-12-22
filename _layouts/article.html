@@ -3,6 +3,7 @@ layout: default
 overlay_header: true
 ---
 {% assign sec = nil %}{% if page.section %}{% assign sec = site.data.sections | where: "key", page.section | first %}{% endif %}
+{% assign crumb_name = page.breadcrumb | default: page.attraction.name | default: page.title %}
 <header class="page-hero article-hero{% unless sec %} page-hero-compact{% endunless %}">
   <div class="page-hero-media" aria-hidden="true">
     {% if page.image and page.image != "" %}<img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}" fetchpriority="high">{% else %}<img src="{{ '/assets/img/waterfall.svg' | relative_url }}" alt="">{% endif %}
@@ -10,20 +11,18 @@ overlay_header: true
   <div class="page-hero-shade" aria-hidden="true"></div>
   {% include sky.html %}
   <div class="wrap page-hero-inner">
+    <nav class="crumbs crumbs-hero hero-anim" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{ '/' | relative_url }}">Home</a></li>
+        {% if sec %}<li><a href="{{ sec.url | relative_url }}">{{ sec.name }}</a></li>{% endif %}
+        <li aria-current="page">{{ crumb_name }}</li>
+      </ol>
+    </nav>
     {% if page.region and page.region != "" %}<span class="chip chip-light hero-anim" style="--d:60ms">{{ page.region }}, Bali</span>{% endif %}
     <h1 class="hero-anim" style="--d:120ms">{{ page.title }}</h1>
     {% if sec %}<p class="hero-anim" style="--d:220ms">{{ page.description }}</p>{% endif %}
   </div>
 </header>
-
-{% assign crumb_name = page.breadcrumb | default: page.attraction.name | default: page.title %}
-<nav class="crumbs" aria-label="Breadcrumb">
-  <ol class="wrap">
-    <li><a href="{{ '/' | relative_url }}">Home</a></li>
-    {% if sec %}<li><a href="{{ sec.url | relative_url }}">{{ sec.name }}</a></li>{% endif %}
-    <li aria-current="page">{{ crumb_name }}</li>
-  </ol>
-</nav>
 
 <div class="wrap article-layout">
   <article class="prose">
