@@ -48,7 +48,7 @@ description: "Guides to the waterfalls of Bali, with locations, access, entrance
       <li class="reveal" style="--d: {{ forloop.index0 | modulo: 4 | times: 70 }}ms">
         <a href="{{ p.url | relative_url }}">
           <span class="q-num">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>
-          <span class="q-text">{{ p.title }}</span>
+          <span class="q-text">{{ p.short_title | default: p.attraction.name | default: p.title }}</span>
           <span class="arrow">&rarr;</span>
         </a>
       </li>
@@ -108,7 +108,7 @@ description: "Guides to the waterfalls of Bali, with locations, access, entrance
       <li class="reveal" style="--d: {{ forloop.index0 | modulo: 3 | times: 80 }}ms">
         <a href="{{ p.url | relative_url }}" class="tip">
           <span class="tip-icon" aria-hidden="true">{% cycle '&#9650;', '&#9673;', '&#10070;', '&#9733;', '&#10047;', '&#9670;' %}</span>
-          <span class="tip-title">{{ p.title }}</span>
+          <span class="tip-title">{{ p.short_title | default: p.attraction.name | default: p.title }}</span>
           <span class="tip-desc">{{ p.description | truncate: 100 }}</span>
         </a>
       </li>
@@ -123,7 +123,7 @@ description: "Guides to the waterfalls of Bali, with locations, access, entrance
       <p class="eyebrow">Food &amp; drink</p>
       <h2>Where to Eat</h2>
       <ul class="line-list">
-        {% for p in foods %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}
+        {% for p in foods %}<li><a href="{{ p.url | relative_url }}">{{ p.short_title | default: p.attraction.name | default: p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}
       </ul>
       <a class="link-more" href="{{ '/food-and-drink' | relative_url }}">Food &amp; drink guides <span class="arrow">&rarr;</span></a>
     </div>
@@ -131,7 +131,7 @@ description: "Guides to the waterfalls of Bali, with locations, access, entrance
       <p class="eyebrow">Accommodation</p>
       <h2>Where to Stay</h2>
       <ul class="line-list">
-        {% for p in stays %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}
+        {% for p in stays %}<li><a href="{{ p.url | relative_url }}">{{ p.short_title | default: p.attraction.name | default: p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}
       </ul>
       <a class="link-more" href="{{ '/accommodation' | relative_url }}">Places to stay <span class="arrow">&rarr;</span></a>
     </div>
