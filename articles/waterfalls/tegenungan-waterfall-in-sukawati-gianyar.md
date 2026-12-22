@@ -3,7 +3,7 @@ title: 'All About Tegenungan Waterfall You Have to Know Before Go'
 seo_title: 'Tegenungan Waterfall Guide - Tickets and How to Get There'
 description: 'Plan your Tegenungan Waterfall visit with ticket prices, opening hours, the steps down, swimming tips, drive times from Ubud and places to see nearby.'
 focus_keyword: 'Tegenungan Waterfall'
-permalink: /tegenungan-waterfall-in-sukawati-gianyar
+permalink: /tegenungan-waterfall
 section: waterfalls
 region: 'Gianyar'
 image: /assets/img/photos/tegenungan-waterfall.jpg
@@ -228,7 +228,7 @@ Here is a short list for the visit:
 
 Tegenungan is worth visiting for most travellers, especially if you are staying in Ubud, Sanur or the south and want a big waterfall without a long drive. The falls are wide and loud, the walk is short and there are good cafes at the top.
 
-The downside is the crowds, as it is on almost every Ubud day tour. If you want a quieter fall, add [Tibumana](/tibumana-waterfall-in-apuan-bangli) to the same morning, or go north for a full day at [Sekumpul](/sekumpul-waterfall-in-singaraja).
+The downside is the crowds, as it is on almost every Ubud day tour. If you want a quieter fall, add [Tibumana](/tibumana-waterfall-in-apuan-bangli) to the same morning, or go north for a full day at [Sekumpul](/sekumpul-waterfall).
 
 ## Tegenungan Gallery
 

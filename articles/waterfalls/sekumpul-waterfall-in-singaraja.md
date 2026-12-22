@@ -3,7 +3,7 @@ title: 'All About Sekumpul Waterfall You Have to Know Before Go'
 seo_title: 'Sekumpul Waterfall Guide - Tickets and How to Get There'
 description: 'Plan your Sekumpul Waterfall trip with ticket prices, the trek to Fiji and Hidden falls, drive times from Ubud and how to avoid fake checkpoints.'
 focus_keyword: 'Sekumpul Waterfall'
-permalink: /sekumpul-waterfall-in-singaraja
+permalink: /sekumpul-waterfall
 section: waterfalls
 region: 'Buleleng'
 image: /assets/img/photos/sekumpul-waterfall.jpg
