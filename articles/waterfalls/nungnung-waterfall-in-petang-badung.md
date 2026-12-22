@@ -6,8 +6,8 @@ focus_keyword: 'Nungnung Waterfall'
 permalink: /nungnung-waterfall-in-petang-badung
 section: waterfalls
 region: 'Badung'
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/nungnung-waterfall.jpg
+image_alt: 'Nungnung Waterfall dropping through dense forest in Badung'
 order: 11
 alternate_url: /nungnung-waterfall
 draft: true            # change to false when the article is finished

@@ -6,8 +6,8 @@ focus_keyword: 'Exploring Bali Waterfalls'
 permalink: /what-to-expect-when-exploring-balis-top-waterfalls
 section: tips-and-guide
 region: ''
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/kanto-lampo-waterfall.jpg
+image_alt: 'Water cascading over the black rocks of Kanto Lampo Waterfall'
 order: 44
 alternate_url: /explore-incredible-waterfalls-in-bali
 draft: true            # change to false when the article is finished

@@ -1,24 +1,29 @@
 - key: waterfalls
+  image: /assets/img/photos/gitgit-waterfall-2.jpg
   name: Waterfalls
   title: Waterfalls in Bali
   url: /waterfalls
   intro: One guide for each waterfall, with its location, how to get there, entrance fee and what to expect.
 - key: bali-waterfalls-guide
+  image: /assets/img/photos/sekumpul-waterfall.jpg
   name: Start Here
   title: Bali Waterfalls Guide
   url: /bali-waterfalls-guide
   intro: The big questions about waterfalls in Bali, from which ones are best to whether you can swim.
 - key: tips-and-guide
+  image: /assets/img/photos/banyumala-waterfall-2.jpg
   name: Tips & Guide
   title: Waterfall Tips & Guide
   url: /tips-and-guide
   intro: Practical advice for planning a waterfall trip, from what to bring to choosing a local guide.
 - key: food-and-drink
+  image: /assets/img/photos/leke-leke-forest.jpg
   name: Food & Drink
   title: Food & Drink Near Bali's Waterfalls
   url: /food-and-drink
   intro: Where to eat and drink on a waterfall day trip.
 - key: accommodation
+  image: /assets/img/photos/tegenungan-valley.jpg
   name: Stay
   title: Places to Stay Near Bali's Waterfalls
   url: /accommodation

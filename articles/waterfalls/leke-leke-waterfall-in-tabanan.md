@@ -6,8 +6,8 @@ focus_keyword: 'Leke-Leke Waterfall'
 permalink: /leke-leke-waterfall-in-tabanan
 section: waterfalls
 region: 'Tabanan'
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/leke-leke-waterfall.jpg
+image_alt: 'Leke Leke Waterfall in a narrow green gorge in Tabanan'
 order: 22
 alternate_url: /hidden-leke-leke-waterfall-tabanan
 draft: true            # change to false when the article is finished

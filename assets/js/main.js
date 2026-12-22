@@ -67,6 +67,34 @@
     if (initial && bar.querySelector('[data-filter="' + initial + '"]')) apply(initial);
   }
 
+  // Day / night switch
+  var root = document.documentElement;
+  var themeBtn = document.querySelector('[data-theme-toggle]');
+  var themeMeta = document.querySelector('meta[name="theme-color"]');
+  var animTimer;
+  function syncThemeUi() {
+    var night = root.getAttribute('data-theme') === 'night';
+    if (themeBtn) {
+      themeBtn.setAttribute('aria-pressed', night ? 'true' : 'false');
+      themeBtn.setAttribute('aria-label', night ? 'Switch to day mode' : 'Switch to night mode');
+    }
+    if (themeMeta) themeMeta.setAttribute('content', night ? '#061411' : '#0b3d36');
+  }
+  syncThemeUi();
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'night' ? 'day' : 'night';
+      if (!reduce) {
+        root.classList.add('theme-anim');
+        clearTimeout(animTimer);
+        animTimer = setTimeout(function () { root.classList.remove('theme-anim'); }, 2200);
+      }
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('wb-theme', next); } catch (e) {}
+      syncThemeUi();
+    });
+  }
+
   // Close the mobile menu after choosing a link
   var toggle = document.getElementById('nav-toggle');
   document.querySelectorAll('.nav a').forEach(function (a) {

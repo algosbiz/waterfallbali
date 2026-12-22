@@ -14,10 +14,13 @@ description: "Guides to the waterfalls of Bali, with locations, access, entrance
 {% assign guide_total = site.pages | where_exp: "p", "p.section" %}
 
 <section class="hero">
+  {% assign hero_img = '/assets/img/photos/banyumala-waterfall.jpg' %}
   <div class="hero-media" aria-hidden="true">
-    <img src="{{ '/assets/img/hero.svg' | relative_url }}" alt="">
+    <img src="{{ hero_img | relative_url }}" alt="" fetchpriority="high">
   </div>
   <div class="hero-shade" aria-hidden="true"></div>
+  {% include sky.html %}
+  {% include photo-credit.html src=hero_img %}
   <div class="wrap hero-inner">
     <p class="eyebrow hero-anim" style="--d:0ms">Bali, Indonesia</p>
     <h1 class="hero-title hero-anim" style="--d:120ms">Find Your Perfect <em>Waterfall in&nbsp;Bali</em></h1>

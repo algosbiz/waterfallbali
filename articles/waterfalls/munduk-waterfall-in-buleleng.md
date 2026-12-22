@@ -6,8 +6,8 @@ focus_keyword: 'Munduk Waterfall'
 permalink: /munduk-waterfall-in-buleleng
 section: waterfalls
 region: 'Buleleng'
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/munduk-waterfall.jpg
+image_alt: 'Munduk Waterfall and its rocky pool in Buleleng'
 order: 9
 alternate_url: /ultimate-guide-to-munduk-waterfall-buleleng
 draft: true            # change to false when the article is finished

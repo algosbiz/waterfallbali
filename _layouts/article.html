@@ -5,9 +5,11 @@ overlay_header: true
 {% assign sec = nil %}{% if page.section %}{% assign sec = site.data.sections | where: "key", page.section | first %}{% endif %}
 <header class="page-hero article-hero{% unless sec %} page-hero-compact{% endunless %}">
   <div class="page-hero-media" aria-hidden="true">
-    {% if page.image and page.image != "" %}<img src="{{ page.image | relative_url }}" alt="">{% else %}<img src="{{ '/assets/img/waterfall.svg' | relative_url }}" alt="">{% endif %}
+    {% if page.image and page.image != "" %}<img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}" fetchpriority="high">{% else %}<img src="{{ '/assets/img/waterfall.svg' | relative_url }}" alt="">{% endif %}
   </div>
   <div class="page-hero-shade" aria-hidden="true"></div>
+  {% include sky.html %}
+  {% include photo-credit.html src=page.image %}
   <div class="wrap page-hero-inner">
     <nav class="breadcrumb hero-anim" aria-label="Breadcrumb">
       <a href="{{ '/' | relative_url }}">Home</a>
@@ -22,7 +24,6 @@ overlay_header: true
 <div class="wrap article-layout">
   <article class="prose">
     {% if page.draft %}<p class="draft-note"><span class="dot"></span>This guide is being written. Check back soon.</p>{% endif %}
-    {% if page.image and page.image != "" and page.image_alt != "" %}<figure class="lead-figure"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}"></figure>{% endif %}
     {% include ad.html label="below title" %}
     {{ content }}
     {% include ad.html label="end of article" %}

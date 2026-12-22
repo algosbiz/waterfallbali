@@ -6,8 +6,8 @@ focus_keyword: 'Restaurants nearby waterfalls'
 permalink: /are-there-any-restaurant-available-nearby-balis-waterfalls
 section: food-and-drink
 region: ''
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/nungnung-waterfall.jpg
+image_alt: 'Nungnung Waterfall dropping through dense forest in Badung'
 order: 47
 alternate_url: /restaurants-near-balis-waterfalls
 draft: true            # change to false when the article is finished

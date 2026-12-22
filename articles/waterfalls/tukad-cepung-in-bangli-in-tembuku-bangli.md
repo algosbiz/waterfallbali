@@ -6,8 +6,8 @@ focus_keyword: 'Tukad Cepung Waterfall'
 permalink: /tukad-cepung-in-bangli-in-tembuku-bangli
 section: waterfalls
 region: 'Bangli'
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/tukad-cepung-waterfall.jpg
+image_alt: 'Light beams inside the Tukad Cepung Waterfall canyon in Bangli'
 order: 19
 alternate_url: /tukad-cepung-waterfall
 draft: true            # change to false when the article is finished

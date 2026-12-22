@@ -6,8 +6,8 @@ focus_keyword: 'Bali Waterfall adventure equipments'
 permalink: /equipments-to-bring-during-your-waterfall-adventure-in-bali
 section: tips-and-guide
 region: ''
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/gitgit-waterfall-2.jpg
+image_alt: 'Gitgit Waterfall surrounded by tropical forest'
 order: 41
 alternate_url: /waterfall-tourism-equipments
 draft: true            # change to false when the article is finished

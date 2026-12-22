@@ -6,8 +6,8 @@ focus_keyword: 'Gitgit Waterfall'
 permalink: /gitgit-waterfall-in-singaraja
 section: waterfalls
 region: 'Buleleng'
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/gitgit-waterfall.jpg
+image_alt: 'Gitgit Waterfall falling into a jungle pool near Singaraja'
 order: 8
 alternate_url: /gitgit-waterfall-singaraja-north-bali
 draft: true            # change to false when the article is finished

@@ -6,8 +6,8 @@ focus_keyword: 'Waterfall in Bali'
 permalink: /is-it-safe-to-swim-in-a-waterfall-in-bali
 section: bali-waterfalls-guide
 region: ''
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/munduk-waterfall.jpg
+image_alt: 'Munduk Waterfall and its rocky pool in Buleleng'
 order: 4
 alternate_url: /swimming-in-waterfalls-guide
 draft: true            # change to false when the article is finished

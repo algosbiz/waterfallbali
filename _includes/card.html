@@ -3,7 +3,7 @@
   <a href="{{ p.url | relative_url }}" class="card-link">
     <div class="card-media">
       {% if p.image and p.image != "" %}
-      <img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: p.title | escape }}" loading="lazy">
+      <img src="{{ p.image | replace: '.jpg', '-sm.jpg' | relative_url }}" alt="{{ p.image_alt | default: p.title | escape }}" loading="lazy" width="640" height="400">
       {% else %}
       <img src="{{ '/assets/img/waterfall.svg' | relative_url }}" alt="" loading="lazy" class="placeholder art-{{ art }}">
       {% endif %}

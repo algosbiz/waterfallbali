@@ -6,8 +6,8 @@ focus_keyword: 'Waterfall in Bali'
 permalink: /are-there-any-waterfalls-forbidden-to-visit
 section: bali-waterfalls-guide
 region: ''
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/leke-leke-forest.jpg
+image_alt: 'Rainforest and garden on the path to Leke Leke Waterfall'
 order: 5
 alternate_url: /forbidden-waterfalls-in-bali
 draft: true            # change to false when the article is finished

@@ -1,0 +1,20 @@
+---
+layout: article
+title: Photo Credits
+seo_title: "Photo Credits | Waterfall Bali"
+description: "Credits and licences for the photographs used on Waterfall Bali."
+permalink: /photo-credits
+---
+<p>Waterfall Bali uses photographs shared under Creative Commons licences. Thank you to every photographer below. Photos have been resized for the web.</p>
+<ul class="credit-grid">
+  {% for item in site.data.photos %}{% assign key = item[0] %}{% assign cr = item[1] %}
+  <li>
+    <img src="{{ '/assets/img/photos/' | append: key | append: '-sm.jpg' | relative_url }}" alt="" loading="lazy" width="640" height="400">
+    <div>
+      <strong>{{ key | replace: "-", " " | capitalize }}</strong>
+      <span>By <a href="{{ cr.source }}" rel="nofollow noopener" target="_blank">{{ cr.author }}</a></span>
+      <span>Licence <a href="{{ cr.license_url }}" rel="nofollow noopener license" target="_blank">{{ cr.license }}</a></span>
+    </div>
+  </li>
+  {% endfor %}
+</ul>

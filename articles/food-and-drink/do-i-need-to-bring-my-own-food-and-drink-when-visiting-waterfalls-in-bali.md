@@ -6,8 +6,8 @@ focus_keyword: 'Food and drink guide'
 permalink: /do-i-need-to-bring-my-own-food-and-drink-when-visiting-waterfalls-in-bali
 section: food-and-drink
 region: ''
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/tegenungan-waterfall.jpg
+image_alt: 'Tegenungan Waterfall seen from the riverbank in Gianyar'
 order: 46
 alternate_url: /food-and-drink-solution-during-the-waterfall-adventure-in-bali
 draft: true            # change to false when the article is finished

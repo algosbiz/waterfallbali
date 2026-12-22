@@ -6,8 +6,8 @@ focus_keyword: 'Tegenungan Waterfall'
 permalink: /tegenungan-waterfall-in-sukawati-gianyar
 section: waterfalls
 region: 'Gianyar'
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/tegenungan-waterfall.jpg
+image_alt: 'Tegenungan Waterfall seen from the riverbank in Gianyar'
 order: 14
 alternate_url: /tegenungan-waterfall-location-and-price
 draft: true            # change to false when the article is finished

@@ -6,8 +6,8 @@ focus_keyword: 'cafes nearby waterfalls'
 permalink: /how-can-i-find-a-good-cafe-nearby-the-waterfall
 section: food-and-drink
 region: ''
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/banyumala-waterfall-2.jpg
+image_alt: 'Banyumala Waterfall streams over a green cliff in Buleleng'
 order: 48
 alternate_url: /cafes-near-balis-waterfalls
 draft: true            # change to false when the article is finished

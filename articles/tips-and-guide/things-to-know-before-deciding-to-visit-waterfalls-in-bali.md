@@ -6,8 +6,8 @@ focus_keyword: 'Things to do when visiting waterfalls in Bali'
 permalink: /things-to-know-before-deciding-to-visit-waterfalls-in-bali
 section: tips-and-guide
 region: ''
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/tukad-cepung-waterfall.jpg
+image_alt: 'Light beams inside the Tukad Cepung Waterfall canyon in Bangli'
 order: 37
 alternate_url: /what-to-know-before-visiting-balis-waterfalls
 draft: true            # change to false when the article is finished

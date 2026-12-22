@@ -6,8 +6,8 @@ focus_keyword: 'Sekumpul Waterfall'
 permalink: /sekumpul-waterfall-in-singaraja
 section: waterfalls
 region: 'Buleleng'
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/sekumpul-waterfall.jpg
+image_alt: 'Sekumpul Waterfall with sunlight through the valley'
 order: 10
 alternate_url: /sekumpul-waterfall-singaraja-guide
 draft: true            # change to false when the article is finished

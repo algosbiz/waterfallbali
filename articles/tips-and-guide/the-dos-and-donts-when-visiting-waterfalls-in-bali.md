@@ -6,8 +6,8 @@ focus_keyword: 'Visiting waterfalls in Bali'
 permalink: /the-dos-and-donts-when-visiting-waterfalls-in-bali
 section: tips-and-guide
 region: ''
-image: ''                # path to the main photo, e.g. /assets/img/sekumpul.jpg
-image_alt: ''
+image: /assets/img/photos/leke-leke-forest.jpg
+image_alt: 'Rainforest and garden on the path to Leke Leke Waterfall'
 order: 42
 alternate_url: /waterfall-destinations-dos-and-donts
 draft: true            # change to false when the article is finished
