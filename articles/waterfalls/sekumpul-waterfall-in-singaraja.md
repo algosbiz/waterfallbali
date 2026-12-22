@@ -232,7 +232,7 @@ Sekumpul is worth the effort for most active travellers. No other waterfall in B
 
 If you have small children, bad knees or only half a day, easier falls such as [Gitgit](/gitgit-waterfall-in-singaraja) or [Banyumala](/banyumala-waterfall-in-wanagiri-buleleng) are better choices. Otherwise, go early, buy your ticket in the village and take the medium trek at least.
 
-## Sekumpul Waterfall Photos
+## Sekumpul Galleries
 
 These photos show the main falls from the viewpoint, the valley floor and the air. Tap any photo to open it full size.
 
