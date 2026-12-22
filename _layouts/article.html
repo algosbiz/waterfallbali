@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign sec = site.data.sections | where: "key", page.section | first %}
+{% assign sec = nil %}{% if page.section %}{% assign sec = site.data.sections | where: "key", page.section | first %}{% endif %}
 <nav class="breadcrumb" aria-label="Breadcrumb">
   <a href="{{ '/' | relative_url }}">Home</a>
   {% if sec %}<span>/</span><a href="{{ '/' | relative_url }}#{{ sec.key }}">{{ sec.name }}</a>{% endif %}
