@@ -476,3 +476,10 @@ html[data-theme="night"] .theme-toggle:hover .tt-knob { box-shadow: 0 0 16px rgb
 .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.4s ease, filter 1.8s ease; }
 .hero-video.is-playing { opacity: 1; }
 html[data-theme="night"] .hero-video { filter: brightness(.55) saturate(.75) hue-rotate(10deg); }
+
+/* 16. Small labels and UI text use the heading font (Poppins); reading text stays Lora */
+.eyebrow, .nav a, .btn, .chip, .hero-stats span, .breadcrumb, .filter, .filter-empty,
+.card-more, .link-more, .page-hero-count, .region-count, .side-head, .facts dt,
+.footer-head, .footer-bottom, .photo-credit, .draft-note, .ad-slot, .skip-link, .scroll-cue {
+  font-family: var(--font-display);
+}
