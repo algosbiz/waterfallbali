@@ -99,3 +99,58 @@ sekumpul-forest-view:
   license: 'Pexels License'
   license_url: 'https://www.pexels.com/license/'
   source: 'https://www.pexels.com/photo/34054903/'
+tegenungan-jungle:
+  author: 'Artem Beliaikin'
+  license: 'CC0'
+  license_url: 'https://creativecommons.org/publicdomain/zero/1.0/'
+  source: 'https://commons.wikimedia.org/wiki/File:Tegenungan_Waterfall_in_the_jungle_of_Bali_island._Indonesia._(27813152747).jpg'
+tegenungan-pool:
+  author: 'Jeanet Suila'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali1404.jpg'
+tegenungan-stone-stacks:
+  author: 'Hugerberg'
+  license: 'CC0'
+  license_url: 'https://creativecommons.org/publicdomain/zero/1.0/'
+  source: 'https://commons.wikimedia.org/wiki/File:Tegenungan_Glasinga_Waterfall_Stone_Balance.jpg'
+tegenungan-riverbank:
+  author: 'Eja21'
+  license: 'CC0'
+  license_url: 'https://creativecommons.org/publicdomain/zero/1.0/'
+  source: 'https://commons.wikimedia.org/wiki/File:Cascade_Tegenungan.jpg'
+tegenungan-close-up:
+  author: 'Michelle Maria'
+  license: 'CC BY 3.0'
+  license_url: 'https://creativecommons.org/licenses/by/3.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Tegenungan_Waterfall_Ubud_Indonesia_-_panoramio_(4).jpg'
+tegenungan-gorge:
+  author: 'Michelle Maria'
+  license: 'CC BY 3.0'
+  license_url: 'https://creativecommons.org/licenses/by/3.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Tegenungan_Waterfall_Ubud_Indonesia_-_panoramio_(6).jpg'
+tegenungan-spray:
+  author: 'Tangguh Alexander'
+  license: 'CC0'
+  license_url: 'https://creativecommons.org/publicdomain/zero/1.0/'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali,_Indonesia_(Unsplash_LCch3_Ge2_o).jpg'
+tegenungan-aerial:
+  author: 'Magul'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Tegenungan_Waterfall_2017-08-18_(1).jpg'
+tegenungan-basin:
+  author: 'John Ellis'
+  license: 'CC BY 3.0'
+  license_url: 'https://creativecommons.org/licenses/by/3.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Tegenungan_Waterfall_(222403843).jpeg'
+goa-gajah:
+  author: 'Anandajoti Bhikkhu'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:009_Entrance_to_Caves,_Goa_Gajah,_Gyanyar,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg'
+bali-bird-park:
+  author: 'Lasthib'
+  license: 'CC BY-SA 3.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/3.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali_Bird_Park.jpg'
