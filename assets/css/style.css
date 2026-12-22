@@ -22,8 +22,8 @@
   --lagoon-soft: #7fd1c2;
   --sun: #e9b44c;
 
-  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: "Montserrat", "Segoe UI", Arial, sans-serif;
 
   --radius: 16px;
   --radius-sm: 10px;
@@ -49,7 +49,7 @@ body {
 img { max-width: 100%; display: block; }
 a { color: var(--lagoon); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--forest); }
-h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.15; letter-spacing: -.01em; color: var(--ink); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 700; line-height: 1.18; letter-spacing: -.02em; color: var(--ink); }
 :focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 4px; }
 
 .wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
@@ -70,7 +70,7 @@ a:hover .arrow { transform: translateX(4px); }
 .site-header.is-scrolled { --header-h: 62px; background: rgba(11, 61, 54, .94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 6px 24px rgba(0, 0, 0, .12); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 
-.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; letter-spacing: -.01em; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: -.01em; }
 .brand:hover { color: var(--white); }
 .brand-mark { width: 34px; height: 34px; flex: none; }
 .brand-mark rect { fill: rgba(255, 255, 255, .14); }
@@ -103,8 +103,8 @@ a:hover .arrow { transform: translateX(4px); }
 .hero-shade { background: linear-gradient(100deg, rgba(5, 32, 28, .82) 0%, rgba(5, 32, 28, .55) 45%, rgba(5, 32, 28, .1) 80%), linear-gradient(to top, rgba(5, 32, 28, .55), transparent 40%); }
 .hero-inner { position: relative; z-index: 1; }
 .hero .eyebrow { color: var(--lagoon-soft); }
-.hero-title { margin: 0 0 20px; font-size: clamp(2.6rem, 6vw, 5rem); color: var(--white); max-width: 13ch; }
-.hero-title em { display: block; font-style: italic; color: var(--lagoon-soft); font-weight: 500; }
+.hero-title { margin: 0 0 20px; font-size: clamp(2.3rem, 5.2vw, 4.4rem); font-weight: 800; color: var(--white); max-width: 17ch; }
+.hero-title em { display: block; font-style: italic; color: var(--lagoon-soft); font-weight: 700; }
 .hero-lede { max-width: 560px; margin: 0 0 32px; font-size: 1.15rem; color: rgba(255, 255, 255, .88); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero-stats { position: relative; z-index: 1; display: flex; gap: 48px; margin-top: 56px; }
@@ -132,7 +132,7 @@ a:hover .arrow { transform: translateX(4px); }
 .q-list a { display: grid; grid-template-columns: 56px 1fr auto; align-items: center; gap: 12px; padding: 22px 4px; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); transition: color .25s, padding .3s var(--ease); }
 .q-list a:hover { color: var(--lagoon); padding-left: 12px; }
 .q-num { font-family: var(--font-display); font-size: 1.5rem; color: var(--lagoon-soft); font-weight: 600; }
-.q-text { font-family: var(--font-display); font-size: 1.22rem; font-weight: 500; line-height: 1.3; }
+.q-text { font-family: var(--font-display); font-size: 1.08rem; font-weight: 600; line-height: 1.3; }
 .q-list .arrow { color: var(--lagoon); }
 
 /* Region tiles */
@@ -154,7 +154,7 @@ a:hover .arrow { transform: translateX(4px); }
 .tip:hover { color: var(--white); background: rgba(255, 255, 255, .12); border-color: rgba(127, 209, 194, .5); transform: translateY(-4px); }
 .tip-icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: rgba(127, 209, 194, .18); color: var(--lagoon-soft); font-size: 1.2rem; transition: transform .4s var(--ease); }
 .tip:hover .tip-icon { transform: rotate(-8deg) scale(1.08); }
-.tip-title { font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; line-height: 1.3; }
+.tip-title { font-family: var(--font-display); font-size: 1.08rem; font-weight: 600; line-height: 1.3; }
 .tip-desc { font-size: .92rem; color: rgba(255, 255, 255, .72); line-height: 1.55; }
 
 /* Food / stay split */
@@ -187,7 +187,7 @@ a:hover .arrow { transform: translateX(4px); }
 .placeholder.art-4 { filter: hue-rotate(40deg) saturate(1.15); }
 .placeholder.art-5 { filter: sepia(.25) hue-rotate(-10deg); }
 .card-body { display: flex; flex-direction: column; gap: 8px; flex: 1; padding: 20px 22px 22px; }
-.card-title { margin: 0; font-size: 1.22rem; line-height: 1.3; transition: color .25s; }
+.card-title { margin: 0; font-size: 1.1rem; line-height: 1.3; transition: color .25s; }
 .card-link:hover .card-title { color: var(--lagoon); }
 .card-text { margin: 0; font-size: .92rem; line-height: 1.55; color: var(--ink-soft); }
 .card-more { margin-top: auto; padding-top: 6px; font-size: .84rem; font-weight: 600; color: var(--muted); }
@@ -302,7 +302,7 @@ a:hover .arrow { transform: translateX(4px); }
   .nav-toggle:checked + .nav-burger span:nth-child(2) { opacity: 0; }
   .nav-toggle:checked + .nav-burger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
   .nav { position: fixed; inset: 0; z-index: 1; flex-direction: column; justify-content: center; gap: 6px; background: rgba(8, 44, 39, .97); opacity: 0; visibility: hidden; transition: opacity .35s var(--ease), visibility .35s; }
-  .nav a { font-family: var(--font-display); font-size: 1.6rem; padding: 10px 24px; opacity: 0; transform: translateY(12px); transition: opacity .4s var(--ease), transform .4s var(--ease); }
+  .nav a { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; padding: 10px 24px; opacity: 0; transform: translateY(12px); transition: opacity .4s var(--ease), transform .4s var(--ease); }
   .nav-toggle:checked ~ .nav { opacity: 1; visibility: visible; }
   .nav-toggle:checked ~ .nav a { opacity: 1; transform: none; }
   .nav-toggle:checked ~ .nav a:nth-child(2) { transition-delay: .05s; }
