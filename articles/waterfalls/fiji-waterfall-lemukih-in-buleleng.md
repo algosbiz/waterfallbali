@@ -1,5 +1,5 @@
 ---
-title: 'Fiji Lemukih Waterfall in Buleleng'
+title: 'Fiji Lemukih Waterfall'
 seo_title: 'Fiji Waterfall Buleleng | Best Waterfall Destinations in Bali'
 description: 'Fiji Waterfall is also known as Bali Triple Waterfall located in Lemukih. Situated in the middle of the forest, it boasts calm atmospheres and serene vibes'
 focus_keyword: 'Fiji Waterfall'

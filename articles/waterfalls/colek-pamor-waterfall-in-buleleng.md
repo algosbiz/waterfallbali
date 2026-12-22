@@ -1,5 +1,5 @@
 ---
-title: 'Colek Pamor Waterfall in Buleleng'
+title: 'Colek Pamor Waterfall'
 seo_title: 'Colek Pamor Waterfall Buleleng | Complete Water Tour Bali'
 description: 'Are you planning to visit Colek Pamor Waterfall in Buleleng Bali? Read this guide complete with transportation , entrance fee, reviews, nearby places to stay and eat.'
 focus_keyword: 'Colek Pamor Waterfall'

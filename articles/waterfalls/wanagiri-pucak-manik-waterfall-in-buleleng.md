@@ -1,5 +1,5 @@
 ---
-title: 'Wanagiri Pucak Manik Waterfall in Buleleng'
+title: 'Wanagiri Pucak Manik Waterfall'
 seo_title: 'Wanagiri Pucak Manik Waterfall | Buleleng Travel Guide'
 description: 'Wanagiri Pucak Manik Waterfall is a stunning waterfall with captivating natures. To have a better experience, read this article guide complete with tips, location, and how to get there.'
 focus_keyword: 'Wanagiri pucak Manik Waterfall'

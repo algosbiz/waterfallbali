@@ -1,5 +1,5 @@
 ---
-title: 'Tibumana Waterfall in Apuan, Bangli'
+title: 'Tibumana Waterfall'
 seo_title: 'Tibumana Waterfall | Beautiful Waterfall in Apuan, Bangli'
 description: 'Tibumana Waterfall is a stunning tourist attraction in Bangli, Bali. Find more information about this beautiful waterfall in this article.'
 focus_keyword: 'Tibumana Waterfall'

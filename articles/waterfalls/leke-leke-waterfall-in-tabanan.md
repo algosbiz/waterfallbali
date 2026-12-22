@@ -1,5 +1,5 @@
 ---
-title: 'Leke Leke Waterfall in Tabanan'
+title: 'Leke Leke Waterfall'
 seo_title: 'Leke Leke Waterfall | Bali''s Hidden Water Paradise'
 description: 'Leke-leke Waterfall is one of the most charming waterfalls in Bali. It has become a favorite tourist destination in Mekarsari Village, Baturiti District, Tabanan, Bali.'
 focus_keyword: 'Leke-Leke Waterfall'

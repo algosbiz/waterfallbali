@@ -1,5 +1,5 @@
 ---
-title: 'Juwuk Manis Waterfalls in Jembrana'
+title: 'Juwuk Manis Waterfalls'
 seo_title: 'Juwak Manis Waterfall | Exotic Water Travel Destination in Bali'
 description: 'Juwak Manis Waterfall is located in Manggissari Village, Pekutatan District, Jembrana Regency, or about 75 km from Denpasar.'
 focus_keyword: 'Juwuk Manis Waterfalls'

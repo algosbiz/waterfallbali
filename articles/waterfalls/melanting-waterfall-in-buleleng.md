@@ -1,5 +1,5 @@
 ---
-title: 'Melanting Waterfall in Buleleng'
+title: 'Melanting Waterfall'
 seo_title: 'Melanting Waterfalls | Top Travel Destination in North Bali'
 description: 'Want to visit Melanting waterfall in Buleleng, Bali? It is located within the island''s lush and forested central-northern highland region.'
 focus_keyword: 'Melanting Waterfall'

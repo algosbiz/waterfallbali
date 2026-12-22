@@ -1,5 +1,5 @@
 ---
-title: 'Aling-Aling Waterfall in Sambangan, Buleleng'
+title: 'Aling-Aling Waterfall'
 seo_title: 'Aling-aling Waterfall | Healing Place in Buleleng, Bali'
 description: 'Aling-aling waterfall is a perfect destination in Bali for tourists seeking for a serene place to escape from the busy world.'
 focus_keyword: 'Aling-aling Waterfall'

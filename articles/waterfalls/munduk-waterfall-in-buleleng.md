@@ -1,5 +1,5 @@
 ---
-title: 'Munduk Waterfall in Buleleng'
+title: 'Munduk Waterfall'
 seo_title: 'Munduk Waterfalls Indonesia | Buleleng Paradise Guide'
 description: 'Want to explore Munduk Waterfall? We shared everything you need to know, including maps, tour guide, nearby accommodations, and photos'
 focus_keyword: 'Munduk Waterfall'

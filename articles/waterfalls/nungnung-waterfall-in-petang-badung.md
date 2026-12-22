@@ -1,5 +1,5 @@
 ---
-title: 'NungNung Waterfall in Petang, Badung'
+title: 'NungNung Waterfall'
 seo_title: 'Nungnung Waterfall Petang | Badung Travel Information'
 description: 'Nungnung waterfall is a top tourist destination in badung, Bali. How to get to the location, distance and travel time, transportation, opening hours, entrance ticket price.'
 focus_keyword: 'Nungnung Waterfall'

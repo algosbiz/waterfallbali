@@ -1,5 +1,5 @@
 ---
-title: 'Carat Waterfall in Singaraja in Kubutambahan, Buleleng'
+title: 'Carat Waterfall'
 seo_title: 'Carat Waterfall | Beautiful Tourist Destination in Buleleng'
 description: 'Planning to visit carat waterfall? Read helpful information and guide to help you make an enjoyable and smoother waterfall adventure in Buleleng, Bali.'
 focus_keyword: 'Carat Waterfalls'

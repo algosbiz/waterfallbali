@@ -1,5 +1,5 @@
 ---
-title: 'SingSing Waterfall in Tigawasa, Buleleng'
+title: 'SingSing Waterfall'
 seo_title: 'Singsing Waterfall | Buleleng Water Tourism Guide'
 description: 'Complete guide to exploring beautiful natures of the Singsing Waterfall, one of the top Bali''s tourist destinations in Buleleng.'
 focus_keyword: 'SingSing Waterfalls'

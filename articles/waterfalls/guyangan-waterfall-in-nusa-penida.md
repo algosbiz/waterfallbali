@@ -1,5 +1,5 @@
 ---
-title: 'Guyangan Waterfall in Nusa Penida'
+title: 'Guyangan Waterfall'
 seo_title: 'Guyungan Waterfall | Nusa Penida Top Tourist Destination Guide'
 description: 'What is unique about Guyungan Waterfall in Penida? It has a very beautifully-displayed natural pool, perfect for tourist seeking a serene place to relax.'
 focus_keyword: 'Guyang Waterfall'

@@ -1,5 +1,5 @@
 ---
-title: 'Yeh Mampeh Waterfall in Tejakula, Buleleng'
+title: 'Yeh Mampeh Waterfall'
 seo_title: 'Yeh Mampeh Waterfall | Buleleng''s Secret Tourist Destination'
 description: 'Want to explore Yeh Mampeh Waterfall? The waterfall is located in a serene village in Buleleng. It has become one of the most favorite destinations in North Bali.'
 focus_keyword: 'Yeh Mampeh Waterfall'

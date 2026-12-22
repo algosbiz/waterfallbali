@@ -1,5 +1,5 @@
 ---
-title: 'Campuhan Antapan Waterfall in Tabanan'
+title: 'Campuhan Antapan Waterfall'
 seo_title: 'Campuhan Antapan Waterfall | Bali''s top Destinations in Tabanan'
 description: 'Here''s the guide to visiting Campuhan Antapan Waterfall. With its unique waterfall streams, the waterfall offers unparalleled beauty views, pleasing to the eye.'
 focus_keyword: 'Campuhan Antapan Waterfall'

@@ -1,5 +1,5 @@
 ---
-title: 'Cemara Waterfall in Buleleng'
+title: 'Cemara Waterfall'
 seo_title: 'Cemara Waterfall | Adventure & Trekking in Buleleng Bali'
 description: 'Want to experience exceptional trekking experience? Visit Cemara Waterfall in Sambangan Village. The waterfall is perfect for tourists with strong adventurous spirits'
 focus_keyword: 'Cemara Waterfall'

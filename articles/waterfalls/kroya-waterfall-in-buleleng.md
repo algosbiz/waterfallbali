@@ -1,5 +1,5 @@
 ---
-title: 'Kroya Waterfall in Buleleng'
+title: 'Kroya Waterfall'
 seo_title: 'Kroya Waterfall Buleleng | Bali Tourism Information'
 description: 'With about 12 meters of height, Kroya Waterfall offers an incredible panorama and exceptional jumping off cliff edges experience.'
 focus_keyword: 'Kroya Waterfall'

@@ -1,5 +1,5 @@
 ---
-title: 'Dusun Kuning Waterfall in Bangli'
+title: 'Dusun Kuning Waterfall'
 seo_title: 'Dusun Kuning Waterfall | Bangli Cultural Tourism Guide'
 description: 'Dusun Kuning Waterfall has a height of approximately 30 meters. Located in the midst of green forest, it has become a perfect spot for escaping and relaxing.'
 focus_keyword: 'Dusun Kuning Waterfall'

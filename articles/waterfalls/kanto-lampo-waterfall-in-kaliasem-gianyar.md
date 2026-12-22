@@ -1,5 +1,5 @@
 ---
-title: 'Kanto Lampo Waterfall in Kaliasem, Gianyar'
+title: 'Kanto Lampo Waterfall'
 seo_title: 'Kanto Lampo Waterfall Bali | Attraction, Location, & Access'
 description: 'An ultimate guide to Kanto Lampo Waterfall in Gianyar, complete with location, access, transportation, entrance fee, facilities, and nearby cafes, restaurants, and places to stay.'
 focus_keyword: 'Kanto Lampo Waterfall'

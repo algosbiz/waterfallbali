@@ -1,5 +1,5 @@
 ---
-title: 'Pengempu Waterfall in Tabanan'
+title: 'Pengempu Waterfall'
 seo_title: 'Pengempu Waterfalls | Buleleng Top Water Tourist Destination'
 description: 'Have you ever explored Pengempu Waterfalls? if not, you should. For a better experience read our guide complete with location, transportation, and more.'
 focus_keyword: 'Pengempu Waterfall'

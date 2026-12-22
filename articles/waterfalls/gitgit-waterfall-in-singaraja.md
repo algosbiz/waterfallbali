@@ -1,5 +1,5 @@
 ---
-title: 'GitGit Waterfall in Singaraja'
+title: 'GitGit Waterfall'
 seo_title: 'Gitgit Waterfall Singaraja | Real Data Information about Bali Waterfall'
 description: 'Gitgit Waterfall is located in Singaraja.Read the essential information about the waterfall including locations, access, local guide, price, and things to do.'
 focus_keyword: 'Gitgit Waterfall'

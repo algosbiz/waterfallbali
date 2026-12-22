@@ -1,5 +1,5 @@
 ---
-title: 'Tirta Buana Waterfall in Buleleng'
+title: 'Tirta Buana Waterfall'
 seo_title: 'Buana Waterfall Buleleng | Location, Attractions, & Guide'
 description: 'Tirta Buana Waterfall is a popular waterfall in Bali plus natural baths located in Buleleng Regency with beautiful and cool natural panoramas.'
 focus_keyword: 'Tirta Buana Waterfall'

@@ -1,5 +1,5 @@
 ---
-title: 'Tukad Cepung in Bangli in Tembuku, Bangli'
+title: 'Tukad Cepung Waterfall'
 seo_title: 'Tukad Cepung Waterfall | Bangli Waterfall Travel Guide'
 description: 'Tukad Cepung Waterfall Guide, complete with images, locations, transportation, how to get there, best things to do, nearby accommodations and restaurants.'
 focus_keyword: 'Tukad Cepung Waterfall'

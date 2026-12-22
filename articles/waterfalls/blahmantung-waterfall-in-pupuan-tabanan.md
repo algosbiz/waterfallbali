@@ -1,5 +1,5 @@
 ---
-title: 'Blahmantung Waterfall in Pupuan, Tabanan'
+title: 'Blahmantung Waterfall'
 seo_title: 'Blahmantung Waterfall Tabanan | Bali''s Hidden Paradise'
 description: 'Blahmantung Waterfall offers you beautiful and quiet scenery. It is located in Pujungan Village, Pupuan. That''s why people also call it Pupuan Waterfall.'
 focus_keyword: 'Blahmantung Waterfall'

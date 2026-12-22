@@ -1,5 +1,5 @@
 ---
-title: 'Banyumala Waterfall in Wanagiri, Buleleng'
+title: 'Banyumala Waterfall'
 seo_title: 'Banyumala Twins Waterfall | Buleleng Travel Guide'
 description: 'Planning to visit Banyumala Twins Waterfall? To make your adventure enjoyable, read the essential tips about its location, transportation, and budget breakdowns.'
 focus_keyword: 'Banyumala Waterfall'

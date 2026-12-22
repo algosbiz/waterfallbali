@@ -1,5 +1,5 @@
 ---
-title: 'Goa Rang Reng Waterfall in Gianyar'
+title: 'Goa Rang Reng Waterfall'
 seo_title: 'Goa Rang Reng Waterfall Gianyar | Charming Destination Bali'
 description: 'Want to Explore Goa Rang Reng Waterfall? This is the perfect place for tourists with robust adventurous spirit. It''s very challenging to get to the waterfall.'
 focus_keyword: 'Goa Rang Reng Waterfall'

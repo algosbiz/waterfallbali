@@ -1,5 +1,5 @@
 ---
-title: 'Jembong Waterfall in Ambengan Village, Buleleng'
+title: 'Jembong Waterfall'
 seo_title: 'Jembong Waterfall | Bali''s Top Tourist Destination in Ambengan'
 description: 'Located in Ambengan village and surrounded with beautiful green garden, the Jembong Waterfall boasts serene atmosphere that can easily make every visitor feels peace.'
 focus_keyword: 'Jembong Waterfall'
