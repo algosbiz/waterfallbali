@@ -199,3 +199,23 @@ pura-besakih:
   license: 'CC BY-SA 3.0'
   license_url: 'https://creativecommons.org/licenses/by-sa/3.0'
   source: 'https://commons.wikimedia.org/wiki/File:Besakih_Bali_Indonesia_Pura-Besakih-02.jpg'
+tibumana-waterfall:
+  author: 'Huy Phan'
+  license: 'Pexels License'
+  license_url: 'https://www.pexels.com/license/'
+  source: 'https://www.pexels.com/photo/16059270/'
+tibumana-visitor:
+  author: 'agirldiary'
+  license: 'Pexels License'
+  license_url: 'https://www.pexels.com/license/'
+  source: 'https://www.pexels.com/photo/16008597/'
+tibumana-jungle:
+  author: 'Lina Lisitsyna'
+  license: 'Pexels License'
+  license_url: 'https://www.pexels.com/license/'
+  source: 'https://www.pexels.com/photo/7623253/'
+tibumana-pool:
+  author: 'Purna Wirastana'
+  license: 'Pexels License'
+  license_url: 'https://www.pexels.com/license/'
+  source: 'https://www.pexels.com/photo/8602149/'

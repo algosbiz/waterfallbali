@@ -65,7 +65,7 @@ nearby:
     distance: 'About 10 km by road'
     text: 'Water spreads down a stepped rock face like a curtain, with a shallow pool you can stand in. One of the best-known photo spots in Bali.'
   - name: Tibumana Waterfall
-    url: /tibumana-waterfall-in-apuan-bangli
+    url: /tibumana-waterfall
     distance: 'About 13 km by road'
     text: 'A single straight drop into a round pool, reached by a short jungle path. Quieter than Tegenungan and easy to pair with it in a morning.'
   - name: Goa Gajah
@@ -232,7 +232,7 @@ Here is a short list for the visit:
 
 Tegenungan is worth visiting for most travellers, especially if you are staying in Ubud, Sanur or the south and want a big waterfall without a long drive. The falls are wide and loud, the walk is short and there are good cafes at the top.
 
-The downside is the crowds, as it is on almost every Ubud day tour. If you want a quieter fall, add [Tibumana](/tibumana-waterfall-in-apuan-bangli) to the same morning, or go north for a full day at [Sekumpul](/sekumpul-waterfall).
+The downside is the crowds, as it is on almost every Ubud day tour. If you want a quieter fall, add [Tibumana](/tibumana-waterfall) to the same morning, or go north for a full day at [Sekumpul](/sekumpul-waterfall).
 
 ## Tegenungan Gallery
 

@@ -63,7 +63,7 @@ nearby:
     distance: 'About 17 km by road'
     text: 'The largest temple complex in Bali, on the slopes of Mount Agung.'
   - name: Tibumana Waterfall
-    url: /tibumana-waterfall-in-apuan-bangli
+    url: /tibumana-waterfall
     distance: 'About 18 km by road'
     text: 'A single straight drop into a deeper pool, and the better choice if you want to swim. It is on the way back to Ubud.'
   - name: Kanto Lampo Waterfall
@@ -179,7 +179,7 @@ No, the water is too shallow for swimming. Below the falls it reaches your ankle
 - **Water colour:** Turn back if the river is brown or getting higher, even if it is not raining where you are.
 - **Slippery rocks:** Keep your sandals on in the river, as the stones are uneven and wet.
 
-For a proper swim, go to [Tibumana](/tibumana-waterfall-in-apuan-bangli) afterwards. For a wider look at the risks, see [is it safe to swim in a waterfall in Bali](/is-it-safe-to-swim-in-a-waterfall-in-bali).
+For a proper swim, go to [Tibumana](/tibumana-waterfall) afterwards. For a wider look at the risks, see [is it safe to swim in a waterfall in Bali](/is-it-safe-to-swim-in-a-waterfall-in-bali).
 
 ## Best Time to Visit Tukad Cepung Waterfall
 
@@ -221,7 +221,7 @@ Your feet will get wet even if you stay away from the falls, so pack for that:
 
 Tukad Cepung is worth visiting if you can be there on a sunny morning. The walk up the river is part of the fun, and few waterfalls in Bali look anything like it.
 
-Keep your expectations realistic, though. The photos online show the best few minutes of a clear day, usually without the queue. If the forecast is cloudy, or you mainly want to swim, choose [Tibumana](/tibumana-waterfall-in-apuan-bangli) or [Tegenungan](/tegenungan-waterfall) instead and save Tukad Cepung for a better day.
+Keep your expectations realistic, though. The photos online show the best few minutes of a clear day, usually without the queue. If the forecast is cloudy, or you mainly want to swim, choose [Tibumana](/tibumana-waterfall) or [Tegenungan](/tegenungan-waterfall) instead and save Tukad Cepung for a better day.
 
 ## Tukad Cepung Gallery
 

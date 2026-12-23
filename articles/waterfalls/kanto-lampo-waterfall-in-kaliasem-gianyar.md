@@ -53,7 +53,7 @@ nearby:
     distance: 'About 2 km by road'
     text: 'The closest waterfall to Kanto Lampo, where the water slides down a wide slope of rock. It is only a few minutes away.'
   - name: Tibumana Waterfall
-    url: /tibumana-waterfall-in-apuan-bangli
+    url: /tibumana-waterfall
     distance: 'About 5 km by road'
     text: 'A single straight drop into a round pool in the trees, and a better choice than Kanto Lampo for a proper swim.'
   - name: Tegenungan Waterfall
@@ -221,7 +221,7 @@ You will get wet, so pack for that:
 
 Kanto Lampo is worth visiting if you like the look of the stepped rock and want a photo there, or if you are planning a morning of waterfalls near Ubud. The ticket is cheap, the walk is short and the falls look different from any other in the area.
 
-It is less rewarding if you want peace and quiet or a proper swim. The river is shallow, and at busy times most of the visit is spent waiting in line. In that case, go to [Tibumana](/tibumana-waterfall-in-apuan-bangli) instead, or see both on the same morning.
+It is less rewarding if you want peace and quiet or a proper swim. The river is shallow, and at busy times most of the visit is spent waiting in line. In that case, go to [Tibumana](/tibumana-waterfall) instead, or see both on the same morning.
 
 ## Kanto Lampo Gallery
 
