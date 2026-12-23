@@ -22,6 +22,9 @@ video:
   channel: 'Diana Travels'
   date: '2024-04-20T10:05:32-07:00'
   duration: PT1M28S
+  poster: /assets/img/photos/nungnung-boulders.jpg
+  poster_alt: 'Nungnung Waterfall crashing down behind large dark boulders'
+  poster_position: '50% 85%'
   description: 'A short video of a visit to Nungnung Waterfall in central Bali.'
 attraction:
   name: 'Nungnung Waterfall'

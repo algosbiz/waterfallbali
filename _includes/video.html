@@ -1,8 +1,8 @@
-{% comment %} YouTube video from page.video {id, title, channel, date, duration, description}. Shows the thumbnail; main.js loads the player on click. {% endcomment %}
+{% comment %} YouTube video from page.video {id, title, channel, date, duration, description}. Optional poster, poster_alt and poster_position replace the YouTube thumbnail. Shows the thumbnail; main.js loads the player on click. {% endcomment %}
 {% if page.video %}
 <figure class="yt">
   <a class="yt-box" href="https://www.youtube.com/watch?v={{ page.video.id }}" data-yt="{{ page.video.id }}" data-title="{{ page.video.title | escape }}" aria-label="Play video, {{ page.video.title | escape }}" target="_blank" rel="noopener">
-    <img src="https://i.ytimg.com/vi/{{ page.video.id }}/maxresdefault.jpg" alt="{{ page.video.title | escape }}" width="1280" height="720">
+    {% if page.video.poster %}<img src="{{ page.video.poster | relative_url }}" alt="{{ page.video.poster_alt | default: page.video.title | escape }}" width="1280" height="720"{% if page.video.poster_position %} style="object-position: {{ page.video.poster_position }}"{% endif %}>{% else %}<img src="https://i.ytimg.com/vi/{{ page.video.id }}/maxresdefault.jpg" alt="{{ page.video.title | escape }}" width="1280" height="720">{% endif %}
     <span class="yt-play" aria-hidden="true"></span>
   </a>
 </figure>
