@@ -274,3 +274,38 @@ ulun-danu-beratan:
   license: 'Unsplash License'
   license_url: 'https://unsplash.com/license'
   source: 'https://unsplash.com/photos/iA7hK_zPoRU'
+leke-leke-gorge:
+  author: 'Chainwit.'
+  license: 'CC BY 4.0'
+  license_url: 'https://creativecommons.org/licenses/by/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali_-_Leke_Leke_Waterfall_(2025)_-_img_10.jpg'
+leke-leke-visitors:
+  author: 'Chainwit.'
+  license: 'CC BY 4.0'
+  license_url: 'https://creativecommons.org/licenses/by/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali_-_Leke_Leke_Waterfall_(2025)_-_img_04.jpg'
+leke-leke-gate:
+  author: 'Chainwit.'
+  license: 'CC BY 4.0'
+  license_url: 'https://creativecommons.org/licenses/by/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali_-_Leke_Leke_Waterfall_(2025)_-_img_01.jpg'
+leke-leke-garden:
+  author: 'Chainwit.'
+  license: 'CC BY 4.0'
+  license_url: 'https://creativecommons.org/licenses/by/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali_-_Leke_Leke_Waterfall_(2025)_-_img_08.jpg'
+leke-leke-river:
+  author: 'Chainwit.'
+  license: 'CC BY 4.0'
+  license_url: 'https://creativecommons.org/licenses/by/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali_-_Leke_Leke_Waterfall_(2025)_-_img_06.jpg'
+leke-leke-trail:
+  author: 'Chainwit.'
+  license: 'CC BY 4.0'
+  license_url: 'https://creativecommons.org/licenses/by/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali_-_Leke_Leke_Waterfall_(2025)_-_img_14.jpg'
+jatiluwih-rice-terraces:
+  author: 'Paxson Woelber'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Rice_fields_at_Jatiluwih._Bali,_Indonesia.JPG'

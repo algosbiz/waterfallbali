@@ -20,4 +20,4 @@ Intro paragraph about carat waterfalls goes here.
 
 ## Related Guide
 
-Planning more of your trip? Read our guide on [Leke-Leke Waterfall]({{ '/leke-leke-waterfall-in-tabanan' | relative_url }}).
+Planning more of your trip? Read our guide on [Leke-Leke Waterfall]({{ '/leke-leke-waterfall' | relative_url }}).
