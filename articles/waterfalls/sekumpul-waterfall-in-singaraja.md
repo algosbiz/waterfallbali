@@ -137,6 +137,10 @@ The drive from Ubud is about 67 km and takes around 2.5 hours via Bedugul and th
 
 Allow 2.5 to 3 hours each way from Seminyak, Canggu or Kuta, depending on traffic out of the south. That is at least 5 hours in the car, so many people combine Sekumpul with Gitgit or the Bedugul lakes rather than going there and back.
 
+### From Uluwatu
+
+Uluwatu is about 102 km away, at the opposite end of the island. Allow at least 3.5 hours each way, or stay a night in Munduk or Lovina so you do not have to do the whole drive twice in one day.
+
 ### From Lovina, Singaraja and Munduk
 
 The north coast is the easy option. Lovina is about an hour away (27 km), Singaraja about 45 minutes and Munduk about an hour. Staying one night in Lovina or Munduk means you can reach the falls at opening time without a 5am start.

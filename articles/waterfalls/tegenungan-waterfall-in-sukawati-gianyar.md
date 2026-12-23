@@ -139,6 +139,10 @@ The drive from central Ubud is about 10 km and takes 25 to 30 minutes. It is the
 
 Allow about an hour from Seminyak or Kuta, and an hour to an hour and a half from Canggu, depending on traffic on the bypass. Leaving by 7am gets you there before the tour groups.
 
+### From Uluwatu
+
+Uluwatu is about 53 km away, and the drive takes an hour and a half to two hours. Leave by 6am if you want to arrive before the late-morning crowds.
+
 ### From Sanur
 
 Sanur is the closest of the beach areas, about 18 km away. The drive takes 30 to 40 minutes along the bypass and through Sukawati.

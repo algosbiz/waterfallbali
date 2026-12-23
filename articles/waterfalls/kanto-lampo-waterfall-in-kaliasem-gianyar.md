@@ -127,6 +127,10 @@ Sanur is about 29 km away. Allow around an hour, and longer in the late afternoo
 
 Canggu is about 36 km away, and Seminyak and Kuta are about 41 km. Allow around an hour and a half each way, and visit two or three waterfalls on the same trip to make the drive worthwhile.
 
+### From Uluwatu
+
+Uluwatu is about 59 km away. Allow around two hours each way and leave by 6am, so you can reach the falls before the photo queue builds up.
+
 ## What Transportation Can Use?
 
 - **Private driver:** The easiest option, because the driver waits while you visit and can take you on to the next waterfall.
