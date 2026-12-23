@@ -45,7 +45,7 @@ facts:
   - label: Best time
     value: 'Before 10am, from April to October'
   - label: Swimming
-    value: 'Not at the main fall, only in the lower pools with a guide'
+    value: 'Not at the main fall, only in the smaller pools with a guide'
 gallery:
   - src: /assets/img/photos/aling-aling-canyon.jpg
     alt: 'Aling-Aling Waterfall seen from a distance under a blue sky'
