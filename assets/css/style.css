@@ -584,3 +584,13 @@ html[data-theme="night"] .eyebrow { color: var(--link); }
 html[data-theme="night"] .quick-facts dd { color: var(--ink); }
 html[data-theme="night"] .quick-facts dl > div { border-top-color: rgba(255, 255, 255, .1); }
 html[data-theme="night"] a:hover { color: #a9e6da; }
+
+/* YouTube video below the hero */
+.prose .yt { margin: 0 0 1.8em; }
+.yt-box { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: var(--radius-sm); overflow: hidden; background: #0b1f1a; }
+.prose .yt-box img, .yt-box iframe { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; border: 0; border-radius: 0; box-shadow: none; object-fit: cover; }
+.yt-play { position: absolute; left: 50%; top: 50%; width: 76px; height: 54px; margin: -27px 0 0 -38px; border-radius: 14px; background: rgba(0, 0, 0, .72); transition: background .2s ease; }
+.yt-play::after { content: ""; position: absolute; left: 30px; top: 15px; border-style: solid; border-width: 12px 0 12px 20px; border-color: transparent transparent transparent #fff; }
+.yt-box:hover .yt-play, .yt-box:focus-visible .yt-play { background: #c4302b; }
+.yt-box:focus-visible { outline: 3px solid #2aa58a; outline-offset: 3px; }
+.yt figcaption { margin-top: .5em; font-size: .85rem; opacity: .75; }

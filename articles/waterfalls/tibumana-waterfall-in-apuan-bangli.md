@@ -16,6 +16,13 @@ hours: '7am to 6pm'
 difficulty: 'Easy walk with some stairs'
 map_query: 'Tibumana Waterfall, Apuan, Bangli, Bali'
 map_name: 'Tibumana Waterfall'
+video:
+  id: LnGTgMuuBdU
+  title: 'Visiting Bali''s Tibumana Waterfall & Taman Sari!'
+  channel: 'Jared Dillingham'
+  date: '2024-06-02T06:00:17-07:00'
+  duration: PT1M40S
+  description: 'A short video of the walk down to Tibumana Waterfall, its pool and nearby Taman Sari Waterfall.'
 attraction:
   name: 'Tibumana Waterfall'
   alternate_name: 'Air Terjun Tibumana'

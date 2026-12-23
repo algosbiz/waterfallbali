@@ -1,0 +1,22 @@
+{% comment %} YouTube video from page.video {id, title, channel, date, duration, description}. Shows the thumbnail; main.js loads the player on click. {% endcomment %}
+{% if page.video %}
+<figure class="yt">
+  <a class="yt-box" href="https://www.youtube.com/watch?v={{ page.video.id }}" data-yt="{{ page.video.id }}" data-title="{{ page.video.title | escape }}" aria-label="Play video, {{ page.video.title | escape }}" target="_blank" rel="noopener">
+    <img src="https://i.ytimg.com/vi/{{ page.video.id }}/maxresdefault.jpg" alt="{{ page.video.title | escape }}" width="1280" height="720">
+    <span class="yt-play" aria-hidden="true"></span>
+  </a>
+  <figcaption>Video by {{ page.video.channel }} on YouTube</figcaption>
+</figure>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": {{ page.video.title | jsonify }},
+  "description": {{ page.video.description | jsonify }},
+  "thumbnailUrl": "https://i.ytimg.com/vi/{{ page.video.id }}/maxresdefault.jpg",
+  "uploadDate": {{ page.video.date | jsonify }},
+  "duration": {{ page.video.duration | jsonify }},
+  "embedUrl": "https://www.youtube-nocookie.com/embed/{{ page.video.id }}"
+}
+</script>
+{% endif %}

@@ -153,3 +153,22 @@
     if (e.key === 'ArrowRight') show(idx + 1);
   });
 })();
+
+/* YouTube video: swap the thumbnail for the player on click */
+document.querySelectorAll("a[data-yt]").forEach(function (link) {
+  link.addEventListener("click", function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    var box = document.createElement("div");
+    box.className = "yt-box";
+    var frame = document.createElement("iframe");
+    frame.src = "https://www.youtube-nocookie.com/embed/" + link.dataset.yt + "?autoplay=1&rel=0&playsinline=1";
+    frame.title = link.dataset.title;
+    frame.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share";
+    frame.referrerPolicy = "strict-origin-when-cross-origin";
+    frame.allowFullscreen = true;
+    box.appendChild(frame);
+    link.replaceWith(box);
+    frame.focus();
+  });
+});
