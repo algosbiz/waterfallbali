@@ -593,4 +593,3 @@ html[data-theme="night"] a:hover { color: #a9e6da; }
 .yt-play::after { content: ""; position: absolute; left: 30px; top: 15px; border-style: solid; border-width: 12px 0 12px 20px; border-color: transparent transparent transparent #fff; }
 .yt-box:hover .yt-play, .yt-box:focus-visible .yt-play { background: #c4302b; }
 .yt-box:focus-visible { outline: 3px solid #2aa58a; outline-offset: 3px; }
-.yt figcaption { margin-top: .5em; font-size: .85rem; opacity: .75; }
