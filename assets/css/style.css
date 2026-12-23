@@ -592,3 +592,18 @@ html[data-theme="night"] a:hover { color: #a9e6da; }
 .yt-play::after { content: ""; position: absolute; left: 30px; top: 15px; border-style: solid; border-width: 12px 0 12px 20px; border-color: transparent transparent transparent #fff; }
 .yt-box:hover .yt-play, .yt-box:focus-visible .yt-play { background: #c4302b; }
 .yt-box:focus-visible { outline: 3px solid #2aa58a; outline-offset: 3px; }
+
+/* Share links and AI summary button above the video */
+.share-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin: 0 0 1.6em; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-family: var(--font-display); font-size: .92rem; }
+.share-links { display: flex; align-items: center; gap: 4px; }
+.share-label { margin-right: 10px; color: var(--ink-soft); font-weight: 500; }
+.prose .share-links a { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; color: var(--ink-soft); transition: background .2s ease, color .2s ease; }
+.prose .share-links a:hover { background: var(--mint); color: var(--link); }
+.share-bar svg { width: 20px; height: 20px; fill: currentColor; }
+.prose .share-ai { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: var(--radius-sm); background: #0b3d36; color: #fff; font-weight: 600; text-decoration: none; transition: background .2s ease; }
+.prose .share-ai:hover { background: #1f7a6c; color: #fff; }
+.share-ai svg { width: 16px; height: 16px; }
+html[data-theme="night"] .prose .share-ai { background: #1b6a5e; color: #fff; }
+html[data-theme="night"] .prose .share-ai:hover { background: #23806f; color: #fff; }
+.share-bar a:focus-visible { outline: 3px solid #2aa58a; outline-offset: 2px; }
+@media (max-width: 480px) { .share-ai { width: 100%; justify-content: center; } }

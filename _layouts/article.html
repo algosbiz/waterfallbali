@@ -27,6 +27,7 @@ overlay_header: true
 <div class="wrap article-layout">
   <article class="prose">
     {% if page.draft %}<p class="draft-note"><span class="dot"></span>This guide is being written. Check back soon.</p>{% endif %}
+    {% if sec %}{% unless page.draft %}{% include share-bar.html %}{% endunless %}{% endif %}
     {% include video.html %}
     {% include ad.html label="below title" %}
     {{ content }}
