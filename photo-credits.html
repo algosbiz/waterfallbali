@@ -18,6 +18,19 @@ permalink: /photo-credits
   </li>
   {% endfor %}
 </ul>
+<h2>People</h2>
+<ul class="credit-grid credit-people">
+  {% for item in site.data.people %}{% assign v = item[1] %}
+  <li>
+    <img src="{{ '/assets/img/people/' | append: item[0] | append: '.webp' | relative_url }}" alt="" loading="lazy" width="640" height="400">
+    <div>
+      <strong>{{ v.title }}</strong>
+      <span>By <a href="{{ v.source }}" rel="nofollow noopener" target="_blank">{{ v.author }}</a> on {{ v.site }}</span>
+      <span>Background removed</span>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
 <h2>Video</h2>
 <ul class="credit-grid">
   {% for item in site.data.videos %}{% assign v = item[1] %}

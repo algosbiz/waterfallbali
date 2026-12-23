@@ -622,3 +622,32 @@ html[data-theme] .prose .fav-btn:hover { background: #eef4f1; color: #1f1f1f; }
 .fav-btn svg { width: 20px; height: 20px; }
 .share-end a:focus-visible { outline: 3px solid #2aa58a; outline-offset: 2px; }
 @media (max-width: 600px) { .fav-box { flex-direction: column; align-items: flex-start; } }
+
+/* 20. People on the home page (cut-out photos) ---------------------------------- */
+.hero-person { position: absolute; right: max(10px, calc(50% - 680px)); bottom: -4px; z-index: 1; width: min(46vw, 680px); height: auto; pointer-events: none; transform-origin: 55% 100%; filter: drop-shadow(0 12px 30px rgba(0, 0, 0, .35)); animation: person-in 1.2s var(--ease) .5s both, person-breathe 6s ease-in-out 1.8s infinite alternate; transition: filter 1.8s ease; }
+@keyframes person-in { from { opacity: 0; transform: translateY(70px); } to { opacity: 1; transform: none; } }
+@keyframes person-breathe { from { transform: none; } to { transform: scale(1.02) rotate(.5deg); } }
+.band-swing { position: relative; overflow: hidden; }
+.swing { position: absolute; top: -14px; right: max(24px, calc(50% - 590px)); width: 450px; transform-origin: 50% 0; animation: swing 5.5s ease-in-out infinite alternate; pointer-events: none; }
+.swing img { display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 22px rgba(11, 61, 54, .22)); transition: filter 1.8s ease; }
+@keyframes swing { from { transform: rotate(-2.4deg); } to { transform: rotate(2.4deg); } }
+.cta-person { overflow: visible; min-height: 250px; margin-top: 90px; padding-right: 220px; background: radial-gradient(circle at 92% 100%, rgba(255, 255, 255, .13) 0 190px, transparent 191px), linear-gradient(120deg, var(--forest), var(--lagoon)); }
+.cta-person::after { content: none; }
+.cta-img { position: absolute; right: 70px; bottom: 6px; width: auto; height: calc(100% + 80px); filter: drop-shadow(0 10px 14px rgba(0, 0, 0, .3)); transition: filter 1.8s ease; }
+html[data-theme="night"] .hero-person { filter: brightness(.72) saturate(.85) drop-shadow(0 12px 30px rgba(0, 0, 0, .5)); }
+html[data-theme="night"] .swing img, html[data-theme="night"] .cta-img { filter: brightness(.86) drop-shadow(0 12px 18px rgba(0, 0, 0, .45)); }
+@media (min-width: 981px) {
+  .band-swing .band-head, .band-swing .q-list { max-width: calc(100% - 480px); }
+  .band-swing .q-list { grid-template-columns: 1fr; }
+  .band-swing .q-list a { padding-block: 17px; }
+}
+@media (max-width: 980px) {
+  .hero { padding-bottom: 210px; }
+  .hero-person { right: 50%; margin-right: -170px; width: 340px; }
+  .scroll-cue { display: none; }
+  .band-swing { padding-top: 0; }
+  .swing { position: relative; right: auto; width: 250px; margin: 0 auto 26px; }
+  .cta-person { padding-right: 130px; }
+  .cta-img { right: 18px; height: min(300px, calc(100% + 60px)); }
+}
+.credit-people img { object-fit: contain; padding: 10px; background: var(--forest); }
