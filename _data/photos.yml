@@ -219,3 +219,18 @@ tibumana-pool:
   license: 'Pexels License'
   license_url: 'https://www.pexels.com/license/'
   source: 'https://www.pexels.com/photo/8602149/'
+tibumana-green-pool:
+  author: 'Vlad Namashko'
+  license: 'Unsplash License'
+  license_url: 'https://unsplash.com/license'
+  source: 'https://unsplash.com/photos/UhMY9THZRpE'
+tibumana-from-above:
+  author: 'Narno Beats'
+  license: 'Unsplash License'
+  license_url: 'https://unsplash.com/license'
+  source: 'https://unsplash.com/photos/ab_wplg5Ojk'
+tibumana-through-leaves:
+  author: 'Une fille en vadrouille'
+  license: 'Unsplash License'
+  license_url: 'https://unsplash.com/license'
+  source: 'https://unsplash.com/photos/l98ji0GqTzA'

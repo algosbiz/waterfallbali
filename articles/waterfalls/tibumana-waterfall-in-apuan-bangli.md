@@ -46,6 +46,12 @@ gallery:
     alt: 'Tibumana Waterfall framed by trees and hanging plants'
   - src: /assets/img/photos/tibumana-pool.jpg
     alt: 'The straight column of Tibumana Waterfall above its calm pool'
+  - src: /assets/img/photos/tibumana-green-pool.jpg
+    alt: 'Sunlight on the green pool below Tibumana Waterfall'
+  - src: /assets/img/photos/tibumana-from-above.jpg
+    alt: 'Tibumana Waterfall and its pool seen from above through the trees'
+  - src: /assets/img/photos/tibumana-through-leaves.jpg
+    alt: 'Tibumana Waterfall seen through tropical leaves'
 nearby:
   - name: Goa Rang Reng Waterfall
     url: /goa-rang-reng-waterfall-in-gianyar
