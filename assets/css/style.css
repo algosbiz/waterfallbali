@@ -76,7 +76,6 @@ a:hover .arrow { transform: translateX(4px); }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: -.01em; }
 .brand:hover { color: var(--white); }
 .brand-mark { width: 34px; height: 34px; flex: none; }
-.brand-mark rect { fill: rgba(255, 255, 255, .14); }
 .brand-mark path { fill: none; stroke-linecap: round; }
 .brand-mark .bm-top, .brand-mark .bm-pool { stroke: var(--lagoon-soft); stroke-width: 5; }
 .brand-mark .bm-fall { stroke: var(--white); stroke-width: 4; stroke-dasharray: 8 6; animation: brandfall 1.4s linear infinite; }
