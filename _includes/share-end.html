@@ -1,0 +1,16 @@
+{% comment %} Share icons and Google favourites box after Final Thoughts. Set google_favourites to false in _config.yml to hide the box. {% endcomment %}
+<div class="share-end">
+  <p class="share-end-title">Share This Guide</p>
+  <div class="share-links">
+    {% include share-icons.html all=true %}
+  </div>
+  {% if site.google_favourites %}
+  <div class="fav-box">
+    <div>
+      <p class="share-end-title">Love Our Bali Waterfall Guides?</p>
+      <p>Add Waterfall Bali to your favourites to see more of our guides in your Google search results.</p>
+    </div>
+    <a class="fav-btn" href="https://www.google.com/preferences/favorites?q=waterfallbali.com" target="_blank" rel="nofollow noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.500c3.500 0 6.700 1.200 9.200 3.600l6.900-6.900A24 24 0 0 0 2.600 13.200l8 6.200A14.300 14.300 0 0 1 24 9.500z"/><path fill="#4285F4" d="M47 24.600c0-1.600-.2-3.100-.4-4.600H24v9h12.900a11 11 0 0 1-4.800 7.200l7.700 6C44.400 38 47 31.800 47 24.600z"/><path fill="#FBBC05" d="M10.500 28.600a14.500 14.500 0 0 1 0-9.200l-8-6.200a24 24 0 0 0 0 21.600z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.700-6A14.300 14.300 0 0 1 10.500 28.600l-8 6.200A24 24 0 0 0 24 48z"/></svg>Add to favourites</a>
+  </div>
+  {% endif %}
+</div>

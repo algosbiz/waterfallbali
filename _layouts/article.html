@@ -30,7 +30,7 @@ overlay_header: true
     {% if sec %}{% unless page.draft %}{% include share-bar.html %}{% endunless %}{% endif %}
     {% include video.html %}
     {% include ad.html label="below title" %}
-    {{ content }}
+    {% if sec and page.draft != true %}{% capture share_end %}{% include share-end.html %}{% endcapture %}{% assign faq_head = '<h2 id="learn-more">' %}{% if content contains faq_head %}{% assign share_faq = share_end | append: faq_head %}{{ content | replace_first: faq_head, share_faq }}{% else %}{{ content }}{{ share_end }}{% endif %}{% else %}{{ content }}{% endif %}
     {% include ad.html label="end of article" %}
   </article>
 

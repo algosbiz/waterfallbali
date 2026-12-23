@@ -607,3 +607,18 @@ html[data-theme="night"] .prose .share-ai { background: #1b6a5e; color: #fff; }
 html[data-theme="night"] .prose .share-ai:hover { background: #23806f; color: #fff; }
 .share-bar a:focus-visible { outline: 3px solid #2aa58a; outline-offset: 2px; }
 @media (max-width: 480px) { .share-ai { width: 100%; justify-content: center; } }
+
+/* Share icons and Google favourites box after Final Thoughts */
+.share-end { margin: 2.2em 0 1em; }
+.prose .share-end-title { margin: 0 0 6px; font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; color: var(--ink); }
+.share-end .share-links { margin-left: -10px; flex-wrap: wrap; }
+.share-end .share-links svg { width: 21px; height: 21px; fill: currentColor; }
+.share-links svg.line { fill: none !important; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.fav-box { display: flex; align-items: center; justify-content: space-between; gap: 16px 28px; margin-top: 16px; padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.prose .fav-box p { margin: 0; }
+.prose .fav-box p + p { font-size: .95rem; color: var(--ink-soft); }
+.prose .fav-btn { flex: none; display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border: 1px solid #c9d3cf; border-radius: 99px; background: #fff; color: #1f1f1f; font-family: var(--font-display); font-size: .9rem; font-weight: 500; text-decoration: none; }
+html[data-theme] .prose .fav-btn:hover { background: #eef4f1; color: #1f1f1f; }
+.fav-btn svg { width: 20px; height: 20px; }
+.share-end a:focus-visible { outline: 3px solid #2aa58a; outline-offset: 2px; }
+@media (max-width: 600px) { .fav-box { flex-direction: column; align-items: flex-start; } }

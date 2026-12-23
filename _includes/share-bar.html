@@ -1,13 +1,9 @@
 {% comment %} Share links plus an AI summary button. The Gemini app ignores prompts sent in a link, so the button opens Google AI Mode (runs on Gemini) with the page facts in the prompt. {% endcomment %}
-{% assign share_url = page.url | prepend: site.url | url_encode %}
-{% assign share_title = page.seo_title | default: page.title | url_encode %}
 {% capture ai_prompt %}Summarise this Bali waterfall guide in short, clear bullet points for a traveller. Use the guide details below as the main source. Guide: {{ page.attraction.name | default: page.title }} ({{ site.url }}{{ page.url }}). {% if page.facts %}{% for f in page.facts %}{{ f.label }}: {{ f.value }}. {% endfor %}{% else %}{{ page.description }}{% endif %}{% endcapture %}
 <div class="share-bar">
   <div class="share-links">
     <span class="share-label">Share this guide</span>
-    <a href="https://www.facebook.com/sharer/sharer.php?u={{ share_url }}" target="_blank" rel="nofollow noopener" aria-label="Share on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.8v8.4A12 12 0 0 0 24 12z"/></svg></a>
-    <a href="https://twitter.com/intent/tweet?url={{ share_url }}&amp;text={{ share_title }}" target="_blank" rel="nofollow noopener" aria-label="Share on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.2 2.3h3.4l-7.4 8.4L23 21.8h-6.8l-5.3-7-6.1 7H1.4l7.9-9L1 2.3h7l4.8 6.4zm-1.2 17.5h1.9L7 4.1H5z"/></svg></a>
-    <a href="https://wa.me/?text={{ share_title }}%20{{ share_url }}" target="_blank" rel="nofollow noopener" aria-label="Share on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0a12 12 0 0 0-10.300 18.100L0 24l6.100-1.600A12 12 0 1 0 12 0zm0 21.900a9.900 9.900 0 0 1-5-1.400l-.4-.2-3.600.9 1-3.500-.2-.4A9.900 9.900 0 1 1 12 21.900zm5.400-7.400c-.3-.1-1.800-.9-2-1s-.5-.1-.7.200-.8 1-.9 1.100-.3.200-.6.100a8.100 8.100 0 0 1-4-3.500c-.3-.5.3-.5.900-1.600a.5.5 0 0 0 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6a1.100 1.100 0 0 0-.8.400 3.400 3.400 0 0 0-1 2.500 5.800 5.800 0 0 0 1.200 3.100 13.300 13.300 0 0 0 5.100 4.500c1.900.8 2.600.9 3.600.7a3 3 0 0 0 2-1.400 2.500 2.500 0 0 0 .2-1.400c-.1-.200-.3-.3-.6-.4z"/></svg></a>
+    {% include share-icons.html %}
   </div>
   <a class="share-ai" href="https://www.google.com/search?udm=50&amp;q={{ ai_prompt | strip | url_encode }}" target="_blank" rel="nofollow noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1c.7 6 4.900 10.300 11 11-6.100.7-10.300 5-11 11-.7-6-4.900-10.300-11-11 6.100-.7 10.300-5 11-11z"/></svg>Summarise with AI</a>
 </div>

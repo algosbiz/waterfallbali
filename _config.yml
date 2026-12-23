@@ -29,3 +29,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - tools/
+
+# Google "Add to favourites" box after Final Thoughts. Set to false to hide it.
+google_favourites: true
