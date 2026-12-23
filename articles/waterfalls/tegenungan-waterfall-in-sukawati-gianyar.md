@@ -61,29 +61,29 @@ gallery:
     alt: 'Balanced stone stacks in the river below Tegenungan Waterfall'
 nearby:
   - name: Kanto Lampo Waterfall
-    url: /kanto-lampo-waterfall-in-kaliasem-gianyar
-    distance: 'Approx. 20 minutes by road'
+    url: /kanto-lampo-waterfall
+    distance: 'About 10 km by road'
     text: 'Water spreads down a stepped rock face like a curtain, with a shallow pool you can stand in. One of the best-known photo spots in Bali.'
   - name: Tibumana Waterfall
     url: /tibumana-waterfall-in-apuan-bangli
-    distance: 'Approx. 30 minutes by road'
+    distance: 'About 13 km by road'
     text: 'A single straight drop into a round pool, reached by a short jungle path. Quieter than Tegenungan and easy to pair with it in a morning.'
   - name: Goa Gajah
     image: /assets/img/photos/goa-gajah.jpg
     image_alt: 'The carved cave entrance at Goa Gajah near Ubud'
-    distance: 'Approx. 20 minutes by road'
+    distance: 'About 20 minutes by road'
     text: 'The Elephant Cave, an 11th-century temple carved into the rock near Ubud, with bathing pools and a path down to a small river.'
   - name: Sukawati Art Market
-    distance: 'Approx. 10 minutes by road'
-    text: 'A busy two-storey market for sarongs, baskets, paintings and souvenirs. Bargaining is expected and prices start high.'
+    distance: 'Under 10 km by road'
+    text: 'A busy market for sarongs, baskets, paintings and souvenirs. Bargaining is expected and prices start high.'
   - name: Bali Bird Park
     image: /assets/img/photos/bali-bird-park.jpg
     image_alt: 'Birds in the gardens of Bali Bird Park'
-    distance: 'Approx. 20 minutes by road'
-    text: 'Gardens and walk-through aviaries with more than a thousand birds, a good stop with children on the way back south.'
+    distance: 'About 10 km by road'
+    text: 'Gardens and aviaries with more than a thousand birds, a good stop with children on the way back south.'
   - name: Tukad Cepung Waterfall
     url: /tukad-cepung-in-bangli-in-tembuku-bangli
-    distance: 'Approx. 50 minutes by road'
+    distance: 'About 35 km by road'
     text: 'A fall inside a narrow cave, where morning light comes through a gap in the rock. Worth the longer drive if you start early.'
 faq:
   - q: Where is Tegenungan Waterfall?
@@ -93,17 +93,17 @@ faq:
   - q: What are the opening hours of Tegenungan Waterfall?
     a: 'The falls are open every day from 6:30am to 6:30pm. They close on Nyepi, the Balinese Day of Silence.'
   - q: How long does it take to walk to Tegenungan Waterfall?
-    a: 'About 5 to 10 minutes down the steps from the entrance, and 10 to 15 minutes back up. Allow 1 to 2 hours for the whole visit, including time at the pool.'
+    a: 'About 5 to 10 minutes down the steps from the entrance, and around 10 minutes back up. Allow 1 to 2 hours for the whole visit, including time at the pool.'
   - q: How many steps are there at Tegenungan Waterfall?
     a: 'About 170 steps lead from the entrance down to the river. They are paved and have handrails, but the climb back up is steep in the heat.'
   - q: Can you swim at Tegenungan Waterfall?
-    a: 'Yes, at the edge of the pool when the river is calm. Stay away from the falling water, keep inside the marked area and do not swim after heavy rain, when the current is strong and the water turns brown. There are no lifeguards.'
+    a: 'Yes, at the edge of the pool when the river is calm. Stay away from the falling water, follow the warning signs and do not swim after heavy rain, when the current is strong and the water turns brown. There are no lifeguards.'
   - q: Is Tegenungan Waterfall worth visiting?
     a: 'Yes, especially if you are staying in Ubud or the south and want a waterfall without a long drive. It is busy by late morning, so arrive early for the best experience.'
   - q: How far is Tegenungan Waterfall from Ubud?
-    a: 'About 10 km, which takes 25 to 30 minutes by car or scooter, depending on traffic through Mas and Batuan.'
+    a: 'About 10 km, which takes 25 to 30 minutes by car or scooter, depending on traffic.'
   - q: Is Tegenungan Waterfall open in the rainy season?
-    a: 'Yes. From November to March the falls are at their most powerful, but the pool can be closed to swimmers after heavy rain and the steps get slippery.'
+    a: 'Yes. From November to March the falls are at their most powerful, but swimming may be restricted when the current is strong, and the steps get slippery.'
 ---
 
 Tegenungan Waterfall is a wide, roaring fall on the Petanu River at Kemenuh village in Gianyar, about 10 km south of Ubud. It drops around 15 metres into a pool you can swim in, and a ticket costs IDR 30,000 per adult.
@@ -133,7 +133,7 @@ Tegenungan is close enough to fit into half a day from almost anywhere in the so
 
 ### From Ubud
 
-The drive from central Ubud is about 10 km and takes 25 to 30 minutes, heading south through Mas and then east towards Kemenuh. It is the obvious first stop on a morning of waterfalls, with Kanto Lampo and Tibumana a short drive further on.
+The drive from central Ubud is about 10 km and takes 25 to 30 minutes. It is the obvious first stop on a morning of waterfalls, with Kanto Lampo and Tibumana a short drive further on.
 
 ### From Seminyak, Kuta and Canggu
 
@@ -166,20 +166,20 @@ The ticket covers the Tegenungan side only. If you cross the river and leave thr
 
 ## The Walk Down to Tegenungan Waterfall
 
-The walk starts at the car park, where a lane lined with cafes and souvenir stalls leads to the ticket booth and the first viewpoint. From here you look straight across the gorge at the falls, a wide white curtain pouring over a rock ledge into the river, with palm trees on every side. A woven bird-nest platform near the top is a free photo spot and worth a stop on the way down.
+The walk starts at the car park, where a lane lined with cafes and souvenir stalls leads to the ticket booth and the first viewpoint. From here you look straight across the gorge at the falls, a wide white curtain pouring over a rock ledge into the river, with palm trees on every side. On the way down you pass bird-nest photo spots that are free to use.
 
-About 170 paved steps with handrails lead down the side of the gorge, which takes 5 to 10 minutes. Near the bottom you pass Pura Beji, a small temple with a holy spring where local people come to pray and bathe. Please keep a respectful distance if a ceremony is taking place.
+About 170 paved steps with handrails lead down the side of the gorge, which takes 5 to 10 minutes. Close to the falls is Pura Beji, a small temple with a holy spring used for purification. Please keep a respectful distance if a ceremony is taking place.
 
 At the river the path opens onto a wide stretch of rocks and shallow water. You can walk across to the pool at the foot of the falls, feel the spray from several metres away and find a rock to sit on. The water is loud and the air is cool, a welcome change from the heat at the top.
 
-The climb back up takes 10 to 15 minutes and is the hardest part of the visit, especially at midday. There are rest spots and drink stalls along the way. Allow 1 to 2 hours in total, including time at the pool.
+The climb back up takes around 10 minutes and is the hardest part of the visit, especially at midday. Buy water from the stalls at the top before you go down, as you will want it on the way back. Allow 1 to 2 hours in total, including time at the pool.
 
 ## Can You Swim at Tegenungan Waterfall?
 
-You can swim at Tegenungan, and many people do, but the falls are powerful and the pool is deeper than it looks near the curtain of water. Here are the points to keep in mind:
+You can swim at Tegenungan, and many people do, but the falls are powerful and only the shallow part of the pool is suitable. Here are the points to keep in mind:
 
 - **Stay at the edges:** Swim in the shallow part of the pool and keep away from the falling water.
-- **Follow the buoys:** Stay inside the area marked by red buoys and follow any signs or instructions from staff.
+- **Follow the buoys:** Take note of the red buoys and warning signs in the water.
 - **No lifeguards:** Nobody is on duty, so watch children closely.
 - **After rain:** Do not swim after heavy rain, when the water turns brown and the current gets stronger.
 - **No jumping:** Never jump from the rocks or cliffs around the pool.
@@ -192,7 +192,7 @@ The season changes the water and the time of day changes the crowds. Here's how 
 
 ### Best Season
 
-The dry season from April to October brings clearer water, drier steps and the best conditions for swimming. From November to March the falls are louder and more dramatic, but the water often turns brown and swimming may be stopped after heavy rain.
+The dry season from April to October brings clearer water, drier steps and the best conditions for swimming. From November to March the falls are louder and more dramatic, but the water often turns brown and swimming may be restricted when the current is strong.
 
 ### Best Time of Day
 
@@ -210,9 +210,9 @@ Here is what you will find at the top and down by the river:
 - **Toilets and changing rooms:** At the bottom near the river, so you can change before and after a swim.
 - **Cafes and warungs:** Along the lane at the top, with views across the gorge.
 - **Day clubs:** OMMA Day Club on the Tegenungan side and D'Tukad River Club on the Blangsinga side, with pools and restaurants for a minimum spend.
-- **Cash:** There is no ATM at the falls, so bring enough rupiah for tickets, food and parking.
+- **Cash:** There is no ATM at the falls, so bring enough rupiah for tickets, food and drinks.
 
-The steps make the falls hard going for anyone with limited mobility. OMMA Day Club has a lift down the gorge for its guests.
+The steps make the falls hard going for anyone with limited mobility. OMMA Day Club has a lift down the gorge, so ask there about using it.
 
 ### What to Bring to Tegenungan Waterfall
 
@@ -222,7 +222,7 @@ Here is a short list for the visit:
 - **Swimwear and a towel:** For the pool, plus a change of clothes for the drive back.
 - **Dry bag:** A dry bag or waterproof phone pouch, as the spray reaches the rocks around the pool.
 - **Water and sun cream:** The climb back up is hot, and the riverbank has little shade.
-- **Small cash:** For tickets, parking, drinks and the toilets.
+- **Small cash:** For tickets, drinks and snacks.
 
 ## Is Tegenungan Waterfall Worth Visiting?
 
@@ -238,7 +238,7 @@ These photos show the falls from the viewpoint, the riverbank and the air. Tap a
 
 ## Things to Do Near Tegenungan Waterfall
 
-Tegenungan sits between Ubud and the south coast, so there is plenty to combine it with in one day. Here are the best places nearby, with approximate drive times:
+Tegenungan sits between Ubud and the south coast, so there is plenty to combine it with in one day. Here are the best places nearby:
 
 {% include nearby.html %}
 
