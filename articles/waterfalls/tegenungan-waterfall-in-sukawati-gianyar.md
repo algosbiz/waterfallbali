@@ -82,7 +82,7 @@ nearby:
     distance: 'About 10 km by road'
     text: 'Gardens and aviaries with more than a thousand birds, a good stop with children on the way back south.'
   - name: Tukad Cepung Waterfall
-    url: /tukad-cepung-in-bangli-in-tembuku-bangli
+    url: /tukad-cepung-waterfall
     distance: 'About 35 km by road'
     text: 'A fall inside a narrow cave, where morning light comes through a gap in the rock. Worth the longer drive if you start early.'
 faq:

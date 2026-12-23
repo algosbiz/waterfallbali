@@ -66,7 +66,7 @@ nearby:
     distance: 'About 7 km by road'
     text: 'The Elephant Cave, an old temple site with a carved cave entrance and bathing pools, on the way back to Ubud.'
   - name: Tukad Cepung Waterfall
-    url: /tukad-cepung-in-bangli-in-tembuku-bangli
+    url: /tukad-cepung-waterfall
     distance: 'About 30 minutes by road'
     text: 'A fall inside a narrow canyon, where morning light comes down through a gap in the rock.'
 faq:

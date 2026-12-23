@@ -169,3 +169,33 @@ kanto-lampo-boulder:
   license: 'Pexels License'
   license_url: 'https://www.pexels.com/license/'
   source: 'https://www.pexels.com/photo/2454659/'
+tukad-cepung-visitor:
+  author: 'Ojink Schrody'
+  license: 'Pexels License'
+  license_url: 'https://www.pexels.com/license/'
+  source: 'https://www.pexels.com/photo/4709584/'
+tukad-cepung-light-rays:
+  author: 'Julio M'
+  license: 'Pexels License'
+  license_url: 'https://www.pexels.com/license/'
+  source: 'https://www.pexels.com/photo/14334916/'
+tukad-cepung-canyon-opening:
+  author: 'Julio M'
+  license: 'Pexels License'
+  license_url: 'https://www.pexels.com/license/'
+  source: 'https://www.pexels.com/photo/14334918/'
+penglipuran-village:
+  author: 'Dare2Leap'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Penglipuran_Village_walkpath.jpg'
+pura-kehen:
+  author: 'Philip Nalangan'
+  license: 'CC BY 4.0'
+  license_url: 'https://creativecommons.org/licenses/by/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Pura_Kehen_1.jpg'
+pura-besakih:
+  author: 'CEphoto, Uwe Aranas'
+  license: 'CC BY-SA 3.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/3.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Besakih_Bali_Indonesia_Pura-Besakih-02.jpg'
