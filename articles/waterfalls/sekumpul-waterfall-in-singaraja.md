@@ -76,7 +76,7 @@ nearby:
     distance: 'Approx. 45 minutes by road'
     text: 'A single tall drop just off the main Bedugul to Singaraja road, with a much shorter walk. An easy second stop on the way back south.'
   - name: Aling-Aling Waterfall
-    url: /aling-aling-waterfall-in-sambangan-buleleng
+    url: /aling-aling-waterfall
     distance: 'Approx. 40 minutes by road'
     text: 'Known for natural rock slides and cliff jumps into deep pools. Guides run the jumps, so ask about water levels before you pay.'
   - name: Banyumala Twin Waterfall
