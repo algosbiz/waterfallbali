@@ -65,8 +65,8 @@ nearby:
     distance: 'A few minutes by road'
     text: 'Another waterfall in the Antapan area, and the easiest one to add to the same stop.'
   - name: Nungnung Waterfall
-    url: /nungnung-waterfall-in-petang-badung
-    distance: 'About 20 km by road'
+    url: /nungnung-waterfall
+    distance: 'About 11 km by road'
     text: 'A much bigger and more powerful fall in Petang, for a day with two very different waterfalls.'
   - name: Banyumala Waterfall
     url: /banyumala-waterfall
