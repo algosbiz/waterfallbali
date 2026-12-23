@@ -65,8 +65,8 @@ nearby:
     distance: 'About 10 km by road'
     text: 'A tall, misty fall in the hills around Munduk village, reached on a short walk through the trees.'
   - name: Gitgit Waterfall
-    url: /gitgit-waterfall-in-singaraja
-    distance: 'About 9 km by road'
+    url: /gitgit-waterfall
+    distance: 'About 18 km by road'
     text: 'One of the best-known falls in the north, on the way down to Singaraja.'
   - name: Pucak Manik Waterfall
     url: /wanagiri-pucak-manik-waterfall-in-buleleng

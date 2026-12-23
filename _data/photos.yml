@@ -344,3 +344,28 @@ sangeh-forest:
   license: 'CC BY-SA 3.0'
   license_url: 'https://creativecommons.org/licenses/by-sa/3.0'
   source: 'https://commons.wikimedia.org/wiki/File:Sangeh-cious.jpg'
+gitgit-temple:
+  author: 'Gitgitwaterfall'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Air_Terjun_Gitgit.jpg'
+gitgit-pavilion:
+  author: 'Enrico Strocchi'
+  license: 'CC BY-SA 2.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/2.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Gitgit_Waterfall_(49482317121).jpg'
+gitgit-river:
+  author: 'Thomas Fuhrmann'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Gitgit_Waterfall_-_Indonesia.jpg'
+gitgit-boulders:
+  author: 'Enrico Strocchi'
+  license: 'CC BY-SA 2.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/2.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Gitgit_Waterfall_-2_(49483609847).jpg'
+gitgit-twin-waterfall:
+  author: 'Ken Eckert'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Gitgit_Waterfall,_Campuhan_area,_Bali,_Indonesia.jpg'

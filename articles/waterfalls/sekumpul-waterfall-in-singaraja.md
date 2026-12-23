@@ -72,7 +72,7 @@ nearby:
     distance: '5 to 15 minutes on foot from Sekumpul'
     text: 'A wide fan of three falls in the next bend of the river. It is part of the long trek ticket and is usually quieter than Sekumpul.'
   - name: Gitgit Waterfall
-    url: /gitgit-waterfall-in-singaraja
+    url: /gitgit-waterfall
     distance: 'Approx. 45 minutes by road'
     text: 'A single tall drop just off the main Bedugul to Singaraja road, with a much shorter walk. An easy second stop on the way back south.'
   - name: Aling-Aling Waterfall
@@ -241,7 +241,7 @@ Pack light, as you carry everything down and back up. Here is a short list:
 
 Sekumpul is worth the effort for most active travellers. No other waterfall in Bali puts several tall falls in one valley, and the walk through the clove village is part of the visit. The downsides are the long drive from the south, the stairs and the past problems with fake fees.
 
-If you have small children, bad knees or only half a day, easier falls such as [Gitgit](/gitgit-waterfall-in-singaraja) or [Banyumala](/banyumala-waterfall) are better choices. Otherwise, go early, buy your ticket in the village and take the medium trek at least.
+If you have small children, bad knees or only half a day, easier falls such as [Gitgit](/gitgit-waterfall) or [Banyumala](/banyumala-waterfall) are better choices. Otherwise, go early, buy your ticket in the village and take the medium trek at least.
 
 ## Sekumpul Gallery
 

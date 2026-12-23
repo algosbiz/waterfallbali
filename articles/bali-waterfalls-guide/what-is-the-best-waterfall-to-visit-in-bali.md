@@ -20,4 +20,4 @@ Intro paragraph about waterfall in bali goes here.
 
 ## Related Guide
 
-Planning more of your trip? Read our guide on [Gitgit Waterfall]({{ '/gitgit-waterfall-in-singaraja' | relative_url }}).
+Planning more of your trip? Read our guide on [Gitgit Waterfall]({{ '/gitgit-waterfall' | relative_url }}).
