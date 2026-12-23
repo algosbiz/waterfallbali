@@ -12,7 +12,7 @@
     <div class="card-body">
       <h3 class="card-title">{{ p.short_title | default: p.attraction.name | default: p.title }}</h3>
       {% if include.excerpt %}<p class="card-text">{{ p.description | truncate: 115 }}</p>{% endif %}
-      <span class="card-more">{% if p.draft %}<span class="dot"></span>Coming soon{% else %}Read guide <span class="arrow">&rarr;</span>{% endif %}</span>
+      <span class="card-more">{% if p.draft %}<span class="dot"></span>Coming soon{% else %}Read More <span class="arrow">&rarr;</span>{% endif %}</span>
     </div>
   </a>
 </li>

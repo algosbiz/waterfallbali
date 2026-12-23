@@ -80,7 +80,7 @@ nearby:
     distance: 'Approx. 40 minutes by road'
     text: 'Known for natural rock slides and cliff jumps into deep pools. Guides run the jumps, so ask about water levels before you pay.'
   - name: Banyumala Twin Waterfall
-    url: /banyumala-waterfall-in-wanagiri-buleleng
+    url: /banyumala-waterfall
     distance: 'Approx. 1 hour by road'
     text: 'Twin curtains of water over a mossy wall near Wanagiri, with a swimmable pool and a 15 to 20 minute walk.'
   - name: Munduk Waterfall
@@ -241,7 +241,7 @@ Pack light, as you carry everything down and back up. Here is a short list:
 
 Sekumpul is worth the effort for most active travellers. No other waterfall in Bali puts several tall falls in one valley, and the walk through the clove village is part of the visit. The downsides are the long drive from the south, the stairs and the past problems with fake fees.
 
-If you have small children, bad knees or only half a day, easier falls such as [Gitgit](/gitgit-waterfall-in-singaraja) or [Banyumala](/banyumala-waterfall-in-wanagiri-buleleng) are better choices. Otherwise, go early, buy your ticket in the village and take the medium trek at least.
+If you have small children, bad knees or only half a day, easier falls such as [Gitgit](/gitgit-waterfall-in-singaraja) or [Banyumala](/banyumala-waterfall) are better choices. Otherwise, go early, buy your ticket in the village and take the medium trek at least.
 
 ## Sekumpul Gallery
 

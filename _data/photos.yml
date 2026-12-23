@@ -234,3 +234,43 @@ tibumana-through-leaves:
   license: 'Unsplash License'
   license_url: 'https://unsplash.com/license'
   source: 'https://unsplash.com/photos/l98ji0GqTzA'
+banyumala-pool:
+  author: 'Ryan Brayoga'
+  license: 'Unsplash License'
+  license_url: 'https://unsplash.com/license'
+  source: 'https://unsplash.com/photos/K32h_E9d9Do'
+banyumala-rock:
+  author: 'Ryan Brayoga'
+  license: 'Unsplash License'
+  license_url: 'https://unsplash.com/license'
+  source: 'https://unsplash.com/photos/Mrft_PxiVtA'
+banyumala-cliff:
+  author: 'Priyank Pathak'
+  license: 'Unsplash License'
+  license_url: 'https://unsplash.com/license'
+  source: 'https://unsplash.com/photos/FKl_2vmJvl0'
+banyumala-bamboo-bridge:
+  author: 'Chainwit.'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali_Singaraja_Banyumala_Waterfall_2022_-_img_09.jpg'
+banyumala-swimmers:
+  author: 'Chainwit.'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali_Singaraja_Banyumala_Waterfall_2022_-_img_08.jpg'
+banyumala-path:
+  author: 'Chainwit.'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Bali_Singaraja_Banyumala_Waterfall_2022_-_img_05.jpg'
+handara-gate:
+  author: 'Norbert Braun'
+  license: 'Unsplash License'
+  license_url: 'https://unsplash.com/license'
+  source: 'https://unsplash.com/photos/G_FZvaxvdDA'
+ulun-danu-beratan:
+  author: 'Gowri Subramanya'
+  license: 'Unsplash License'
+  license_url: 'https://unsplash.com/license'
+  source: 'https://unsplash.com/photos/iA7hK_zPoRU'
