@@ -112,7 +112,7 @@ People often call it a cave waterfall. It is really a canyon, with high rock wal
 
 {% include map.html %}
 
-## How to Get to Tukad Cepung Waterfall
+## How to Get to Tukad Cepung Waterfall?
 
 Tukad Cepung works well as a morning trip from Ubud. From the south coast it needs an early start if you want to catch the light. Here is what to expect from each area.
 
@@ -161,7 +161,7 @@ At the bottom you reach the river. A smaller waterfall is on the right, and Tuka
 
 You go back the same way, and the stairs feel much longer going up. Allow 1.5 to 2 hours for the whole visit.
 
-## How to See the Light Rays at Tukad Cepung
+## How to See the Light Rays at Tukad Cepung?
 
 The rays appear when direct sun comes through the gap above the falls and catches the spray. They are never guaranteed, but these tips give you the best chance:
 
@@ -207,7 +207,7 @@ These are close to the entrance and along the stairs:
 
 There are no facilities at the falls themselves. The stairs, the river and the boulders make the falls unsuitable for wheelchairs and pushchairs.
 
-### What to Bring to Tukad Cepung Waterfall
+### What to Bring to Tukad Cepung Waterfall?
 
 Your feet will get wet even if you stay away from the falls, so pack for that:
 

@@ -125,7 +125,7 @@ The valley lies in clove and coffee country in the hills between the central mou
 
 {% include map.html %}
 
-## How to Get to Sekumpul Waterfall
+## How to Get to Sekumpul Waterfall?
 
 Most visitors come as a day trip from the south of the island, so the drive shapes the whole day. Here is how long it takes from each area and how to choose between a scooter and a driver.
 
@@ -165,7 +165,7 @@ The falls are run by BUMDes Sekar Bang Sekumpul, the village's own enterprise, a
 
 You may still see IDR 125,000 and IDR 200,000 quoted for the two treks online, but those are old prices. Pay only at the ticket centre in the village and ask for a printed ticket.
 
-### How to Avoid the Fake Registration Checkpoints
+### How to Avoid the Fake Registration Checkpoints?
 
 For several years people at roadside tables have stopped visitors, mostly on scooters, to demand a "registration" or "donation" fee, sometimes as much as IDR 250,000 a person, up to 12 km before the falls. These posts are not part of the official ticket. Here's how to deal with them:
 
@@ -219,7 +219,7 @@ Here is what you will find at the top and along the trail:
 
 The trail is not suitable for wheelchairs, pushchairs or anyone with limited mobility, and it is hard going for young children.
 
-### What to Bring to Sekumpul Waterfall
+### What to Bring to Sekumpul Waterfall?
 
 Pack light, as you carry everything down and back up. Here is a short list:
 

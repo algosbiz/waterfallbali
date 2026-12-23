@@ -111,7 +111,7 @@ The waterfall is surprisingly young. It took its present form in the 2010s, afte
 
 {% include map.html %}
 
-## How to Get to Kanto Lampo Waterfall
+## How to Get to Kanto Lampo Waterfall?
 
 Kanto Lampo is an easy half-day trip from Ubud and a longer drive from the south coast. Here is what to expect from each area.
 
@@ -161,7 +161,7 @@ The best-known spot is the big boulder in front of the falls. To reach it you wa
 
 The way back is the same staircase, now uphill. Most visits take 45 minutes to an hour, plus any time you spend waiting for photos.
 
-## How the Photo Queue Works at Kanto Lampo
+## How Does the Photo Queue Work at Kanto Lampo?
 
 There is no ticket or number for the boulder. People line up in the water and take turns, and it helps to know how it works before you arrive:
 
@@ -207,7 +207,7 @@ Everything you need is close to the entrance:
 
 The stairs and rocks make the falls unsuitable for wheelchairs and pushchairs, and hard going for anyone unsteady on their feet.
 
-### What to Bring to Kanto Lampo Waterfall
+### What to Bring to Kanto Lampo Waterfall?
 
 You will get wet, so pack for that:
 

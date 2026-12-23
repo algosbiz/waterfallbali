@@ -121,7 +121,7 @@ description: "Guides to the waterfalls of Bali, with locations, access, entrance
   <div class="wrap split">
     <div class="split-col reveal">
       <p class="eyebrow">Food &amp; drink</p>
-      <h2>Where to Eat</h2>
+      <h2>Where to Eat?</h2>
       <ul class="line-list">
         {% for p in foods %}<li><a href="{{ p.url | relative_url }}">{{ p.short_title | default: p.attraction.name | default: p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}
       </ul>
@@ -129,7 +129,7 @@ description: "Guides to the waterfalls of Bali, with locations, access, entrance
     </div>
     <div class="split-col reveal" style="--d:120ms">
       <p class="eyebrow">Accommodation</p>
-      <h2>Where to Stay</h2>
+      <h2>Where to Stay?</h2>
       <ul class="line-list">
         {% for p in stays %}<li><a href="{{ p.url | relative_url }}">{{ p.short_title | default: p.attraction.name | default: p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}
       </ul>

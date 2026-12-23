@@ -1,5 +1,5 @@
 ---
-title: 'What Is the Best Waterfall to Visit in Bali'
+title: 'What Is the Best Waterfall to Visit in Bali?'
 seo_title: 'Best Bali Waterfalls | Beautiful Tourist Destinations to Explore'
 description: 'Are you looking for an adventure and the best Bali waterfalls? We have listed down some of the best waterfalls to visit in Bali'
 focus_keyword: 'Waterfall in Bali'

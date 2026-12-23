@@ -1,5 +1,5 @@
 ---
-title: 'What Is the Tallest Waterfall in Bali'
+title: 'What Is the Tallest Waterfall in Bali?'
 seo_title: 'Tallest Waterfalls in Bali | Facts & Information about Waterfalls'
 description: 'Many tall waterfalls in Bali, but The tallest is Sekumpul Waterfall. The waterfall is located in Bangli regency and are accessible for tourists'
 focus_keyword: 'Waterfall in Bali'

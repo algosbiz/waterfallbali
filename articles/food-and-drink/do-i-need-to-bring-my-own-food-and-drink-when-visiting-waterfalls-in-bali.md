@@ -1,5 +1,5 @@
 ---
-title: 'Do I Need to Bring My Own Food and Drink When Visiting Waterfalls in Bali'
+title: 'Do I Need to Bring My Own Food and Drink When Visiting Waterfalls in Bali?'
 seo_title: 'Bali Waterfalls Guide | Food & Drink Guide for Travelers in Bali'
 description: 'First-timer''s guide to exploring the best hidden waterfalls in Bali. Essential information about food and drink during your waterfall trip in Bali'
 focus_keyword: 'Food and drink guide'

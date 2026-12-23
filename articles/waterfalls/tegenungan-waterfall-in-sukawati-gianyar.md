@@ -127,7 +127,7 @@ In Indonesian the falls are called Air Terjun Tegenungan. The opposite bank belo
 
 {% include map.html %}
 
-## How to Get to Tegenungan Waterfall
+## How to Get to Tegenungan Waterfall?
 
 Tegenungan is close enough to fit into half a day from almost anywhere in the south. Here is how long it takes from each area.
 
@@ -218,7 +218,7 @@ Here is what you will find at the top and down by the river:
 
 The steps make the falls hard going for anyone with limited mobility. OMMA Day Club has a lift down the gorge, so ask there about using it.
 
-### What to Bring to Tegenungan Waterfall
+### What to Bring to Tegenungan Waterfall?
 
 Here is a short list for the visit:
 
