@@ -369,3 +369,33 @@ gitgit-twin-waterfall:
   license: 'CC BY-SA 4.0'
   license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
   source: 'https://commons.wikimedia.org/wiki/File:Gitgit_Waterfall,_Campuhan_area,_Bali,_Indonesia.jpg'
+munduk-leafy-cliff:
+  author: 'Jumilla'
+  license: 'CC BY 2.0'
+  license_url: 'https://creativecommons.org/licenses/by/2.0'
+  source: 'https://www.flickr.com/photos/70363447@N03/16580047600'
+munduk-evening:
+  author: 'alex_smith1'
+  license: 'CC BY 2.0'
+  license_url: 'https://creativecommons.org/licenses/by/2.0'
+  source: 'https://www.flickr.com/photos/13508182@N02/3881469945'
+munduk-red-coral-sign:
+  author: 'Mike Dickison'
+  license: 'CC BY 4.0'
+  license_url: 'https://creativecommons.org/licenses/by/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Munduk_general_MRD_16.jpg'
+munduk-golden-valley:
+  author: 'Stefan Fussan'
+  license: 'CC BY-SA 3.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/3.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Golden_Valley_Waterfall_SF0001.jpg'
+munduk-belong-waterfall:
+  author: 'Mike Dickison'
+  license: 'CC BY 4.0'
+  license_url: 'https://creativecommons.org/licenses/by/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Belong_Waterfall_MRD_03.jpg'
+munduk-trail-bridge:
+  author: 'Mike Dickison'
+  license: 'CC BY 4.0'
+  license_url: 'https://creativecommons.org/licenses/by/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Munduk_general_MRD_17.jpg'

@@ -20,4 +20,4 @@ Intro paragraph about waterfall in bali goes here.
 
 ## Related Guide
 
-Planning more of your trip? Read our guide on [Munduk Waterfall]({{ '/munduk-waterfall-in-buleleng' | relative_url }}).
+Planning more of your trip? Read our guide on [Munduk Waterfall]({{ '/munduk-waterfall' | relative_url }}).

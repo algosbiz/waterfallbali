@@ -84,7 +84,7 @@ nearby:
     distance: 'Approx. 1 hour by road'
     text: 'Twin curtains of water over a mossy wall near Wanagiri, with a swimmable pool and a 15 to 20 minute walk.'
   - name: Munduk Waterfall
-    url: /munduk-waterfall-in-buleleng
+    url: /munduk-waterfall
     distance: 'Approx. 1 hour by road'
     text: 'Cool highland falls in clove and coffee country above the twin lakes. Munduk is a good base for a night in the north.'
   - name: Lovina Beach

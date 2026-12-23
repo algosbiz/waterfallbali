@@ -61,7 +61,7 @@ gallery:
     alt: 'The two main streams of Banyumala Waterfall on a leafy cliff'
 nearby:
   - name: Munduk Waterfall
-    url: /munduk-waterfall-in-buleleng
+    url: /munduk-waterfall
     distance: 'About 10 km by road'
     text: 'A tall, misty fall in the hills around Munduk village, reached on a short walk through the trees.'
   - name: Gitgit Waterfall
