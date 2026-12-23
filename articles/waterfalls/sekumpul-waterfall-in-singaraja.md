@@ -17,6 +17,13 @@ hours: 'About 8am to 5pm'
 difficulty: 'Steep stairs, moderate to hard'
 map_query: 'Sekumpul Waterfall, Sekumpul, Sawan, Buleleng Regency, Bali'
 map_name: 'Sekumpul Waterfall'
+video:
+  id: "f8-QC2f0zkI"
+  title: "Best Waterfall in North Bali, Indonesia - Sekumpul Waterfall"
+  channel: 'Stick With Us'
+  date: '2021-08-08T05:39:48-07:00'
+  duration: PT2M22S
+  description: 'A short video of the hike down to Sekumpul Waterfall in North Bali and the falls themselves.'
 attraction:
   name: 'Sekumpul Waterfall'
   alternate_name: 'Air Terjun Sekumpul'

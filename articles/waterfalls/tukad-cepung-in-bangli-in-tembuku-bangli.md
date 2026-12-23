@@ -16,6 +16,13 @@ hours: '7am to 6pm'
 difficulty: 'Steep stairs and a shallow river walk'
 map_query: 'Tukad Cepung Waterfall, Tembuku, Bangli, Bali'
 map_name: 'Tukad Cepung Waterfall'
+video:
+  id: "FT4ASca-Yig"
+  title: "Bali\u0027s Tukad Cepung Waterfall: Know Before You Go..."
+  channel: 'Jared Dillingham'
+  date: '2024-06-14T06:00:12-07:00'
+  duration: PT2M4S
+  description: 'A short video about Tukad Cepung Waterfall, covering the trail, the crowd, photography and what to wear.'
 attraction:
   name: 'Tukad Cepung Waterfall'
   alternate_name: 'Air Terjun Tukad Cepung'

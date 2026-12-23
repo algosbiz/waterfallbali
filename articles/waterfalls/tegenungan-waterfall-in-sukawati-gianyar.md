@@ -17,6 +17,13 @@ hours: '6:30am to 6:30pm'
 difficulty: 'About 170 steps, easy to moderate'
 map_query: 'Tegenungan Waterfall, Kemenuh, Sukawati, Gianyar Regency, Bali'
 map_name: 'Tegenungan Waterfall'
+video:
+  id: "mSPEYHAKrZE"
+  title: "Tegenungan Waterfall: Entrance Fee, Best Time to Visit \u0026 Full Tour 2025"
+  channel: 'Ubud center'
+  date: '2025-05-08T22:49:12-07:00'
+  duration: PT7M15S
+  description: 'A video guide to Tegenungan Waterfall near Ubud, covering the entrance fee, how to get there, when to visit and what to pack.'
 attraction:
   name: 'Tegenungan Waterfall'
   alternate_name: 'Air Terjun Tegenungan'

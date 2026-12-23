@@ -17,6 +17,13 @@ hours: '6:30am to 5:30pm'
 difficulty: 'Short walk with steep stairs'
 map_query: 'Kanto Lampo Waterfall, Beng, Gianyar, Bali'
 map_name: 'Kanto Lampo Waterfall'
+video:
+  id: "zSygdpnxYME"
+  title: "Kanto Lampo Waterfall Guide | Entry, Lockers \u0026 Photo Spots"
+  channel: 'Frotan Travelling'
+  date: '2026-02-14T07:45:05-08:00'
+  duration: PT5M4S
+  description: 'A video of a visit to Kanto Lampo Waterfall, showing the ticket counter, the lockers, the stairs and the photo spots.'
 attraction:
   name: 'Kanto Lampo Waterfall'
   alternate_name: 'Air Terjun Kanto Lampo'
