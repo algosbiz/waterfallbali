@@ -623,31 +623,24 @@ html[data-theme] .prose .fav-btn:hover { background: #eef4f1; color: #1f1f1f; }
 .share-end a:focus-visible { outline: 3px solid #2aa58a; outline-offset: 2px; }
 @media (max-width: 600px) { .fav-box { flex-direction: column; align-items: flex-start; } }
 
-/* 20. People on the home page (cut-out photos) ---------------------------------- */
-.hero-person { position: absolute; right: max(10px, calc(50% - 680px)); bottom: -4px; z-index: 1; width: min(46vw, 680px); height: auto; pointer-events: none; transform-origin: 55% 100%; filter: drop-shadow(0 12px 30px rgba(0, 0, 0, .35)); animation: person-in 1.2s var(--ease) .5s both, person-breathe 6s ease-in-out 1.8s infinite alternate; transition: filter 1.8s ease; }
-@keyframes person-in { from { opacity: 0; transform: translateY(70px); } to { opacity: 1; transform: none; } }
-@keyframes person-breathe { from { transform: none; } to { transform: scale(1.02) rotate(.5deg); } }
-.band-swing { position: relative; overflow: hidden; }
-.swing { position: absolute; top: -14px; right: max(24px, calc(50% - 590px)); width: 450px; transform-origin: 50% 0; animation: swing 5.5s ease-in-out infinite alternate; pointer-events: none; }
-.swing img { display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 22px rgba(11, 61, 54, .22)); transition: filter 1.8s ease; }
-@keyframes swing { from { transform: rotate(-2.4deg); } to { transform: rotate(2.4deg); } }
-.cta-person { overflow: visible; min-height: 250px; margin-top: 90px; padding-right: 220px; background: radial-gradient(circle at 92% 100%, rgba(255, 255, 255, .13) 0 190px, transparent 191px), linear-gradient(120deg, var(--forest), var(--lagoon)); }
-.cta-person::after { content: none; }
-.cta-img { position: absolute; right: 70px; bottom: 6px; width: auto; height: calc(100% + 80px); filter: drop-shadow(0 10px 14px rgba(0, 0, 0, .3)); transition: filter 1.8s ease; }
-html[data-theme="night"] .hero-person { filter: brightness(.72) saturate(.85) drop-shadow(0 12px 30px rgba(0, 0, 0, .5)); }
-html[data-theme="night"] .swing img, html[data-theme="night"] .cta-img { filter: brightness(.86) drop-shadow(0 12px 18px rgba(0, 0, 0, .45)); }
-@media (min-width: 981px) {
-  .band-swing .band-head, .band-swing .q-list { max-width: calc(100% - 480px); }
-  .band-swing .q-list { grid-template-columns: 1fr; }
-  .band-swing .q-list a { padding-block: 17px; }
-}
+/* 20. People on the home page (full photos) -------------------------------------- */
+.with-photos { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 72px; align-items: center; }
+.with-photos .q-list { grid-template-columns: 1fr; }
+.with-photos .q-list a { padding-block: 18px; }
+.photo-stack { position: relative; padding: 0 0 56px 48px; }
+.photo-stack img { display: block; object-fit: cover; box-shadow: var(--shadow-lg); }
+.ps-main { width: 100%; height: auto; aspect-ratio: 9 / 10; object-position: 48% 50%; border-radius: 24px; }
+.ps-small { position: absolute; left: 0; bottom: 0; width: 44%; height: auto; aspect-ratio: 4 / 3; border-radius: 18px; border: 6px solid var(--paper); }
+.cta-photo { min-height: 420px; padding: 56px; flex-direction: column; align-items: flex-start; justify-content: center; gap: 26px; background: var(--forest); }
+.cta-photo::after { inset: 0; width: auto; height: auto; border-radius: 0; background: linear-gradient(90deg, #0b3d36 26%, rgba(11, 61, 54, .72) 46%, rgba(11, 61, 54, 0) 68%); }
+.cta-photo > div { position: relative; z-index: 1; max-width: 420px; }
+.cta-bg { position: absolute; right: 0; top: 0; width: 76%; height: 100%; object-fit: cover; object-position: 50% 92%; }
+html[data-theme="night"] .photo-stack img, html[data-theme="night"] .cta-bg { filter: brightness(.8) saturate(.9); }
 @media (max-width: 980px) {
-  .hero { padding-bottom: 210px; }
-  .hero-person { right: 50%; margin-right: -170px; width: 340px; }
-  .scroll-cue { display: none; }
-  .band-swing { padding-top: 0; }
-  .swing { position: relative; right: auto; width: 250px; margin: 0 auto 26px; }
-  .cta-person { padding-right: 130px; }
-  .cta-img { right: 18px; height: min(300px, calc(100% + 60px)); }
+  .with-photos { grid-template-columns: 1fr; gap: 44px; }
+  .photo-stack { padding: 0 0 60px 24px; max-width: 560px; }
+  .ps-main { aspect-ratio: 1; }
+  .cta-photo { justify-content: flex-end; min-height: 540px; padding: 28px; }
+  .cta-photo::after { background: linear-gradient(to top, #0b3d36 34%, rgba(11, 61, 54, .55) 52%, rgba(11, 61, 54, 0) 68%); }
+  .cta-bg { width: 100%; height: 66%; object-position: 50% 80%; }
 }
-.credit-people img { object-fit: contain; padding: 10px; background: var(--forest); }
