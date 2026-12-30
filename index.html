@@ -6,153 +6,136 @@ seo_title: "Waterfall Bali | Guides to Every Waterfall in Bali"
 description: "Guides to the waterfalls of Bali, with locations, access, entrance fees, safety tips and where to eat and stay nearby."
 ---
 {% assign falls = site.pages | where: "section", "waterfalls" | sort: "order" %}
+{% assign ready = falls | where: "draft", false %}
 {% assign starts = site.pages | where: "section", "bali-waterfalls-guide" | sort: "order" %}
 {% assign tips = site.pages | where: "section", "tips-and-guide" | sort: "order" %}
 {% assign foods = site.pages | where: "section", "food-and-drink" | sort: "order" %}
 {% assign stays = site.pages | where: "section", "accommodation" | sort: "order" %}
 {% assign by_region = falls | group_by: "region" | sort: "size" | reverse %}
+{% assign top_urls = "/sekumpul-waterfall,/tegenungan-waterfall,/tukad-cepung-waterfall,/kanto-lampo-waterfall" | split: "," %}
 
 <section class="hero">
-  {% assign hero_img = '/assets/img/photos/sekumpul-waterfall.jpg' %}
-  <div class="hero-media" aria-hidden="true">
-    <img src="{{ hero_img | relative_url }}" alt="" fetchpriority="high">
-    <video class="hero-video" autoplay muted loop playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback data-hero-video
-      data-src-lg="{{ '/assets/video/sekumpul-720.mp4' | relative_url }}"
-      data-src-sm="{{ '/assets/video/sekumpul-540.mp4' | relative_url }}"></video>
+  <div class="scene">
+    <img class="scene-img" src="{{ '/assets/img/people/hero-traveller.webp' | relative_url }}" srcset="{{ '/assets/img/people/hero-traveller-sm.webp' | relative_url }} 1200w, {{ '/assets/img/people/hero-traveller.webp' | relative_url }} 2000w" sizes="(max-width: 700px) 1200px, 100vw" width="2000" height="1125" alt="Traveller with a red backpack opening her arms in front of a jungle waterfall" fetchpriority="high">
+    {% include sky.html %}
+    <h1 class="hero-word" data-hero-word><span>Waterfall</span> <span>Bali</span></h1>
+    <img class="scene-img scene-front" src="{{ '/assets/img/people/hero-traveller-front.webp' | relative_url }}" srcset="{{ '/assets/img/people/hero-traveller-front-sm.webp' | relative_url }} 1200w, {{ '/assets/img/people/hero-traveller-front.webp' | relative_url }} 2000w" sizes="(max-width: 700px) 1200px, 100vw" width="2000" height="1125" alt="" fetchpriority="high">
   </div>
   <div class="hero-shade" aria-hidden="true"></div>
-  {% include sky.html %}
   <div class="wrap hero-inner">
-    <p class="eyebrow hero-anim" style="--d:0ms">Bali, Indonesia</p>
-    <h1 class="hero-title hero-anim" style="--d:120ms">Find Your Perfect <em>Waterfall in&nbsp;Bali</em></h1>
-    <p class="hero-lede hero-anim" style="--d:240ms">Honest, practical guides to {{ falls.size }} waterfalls across the island. Where each one is, how to get there, what it costs and how to visit safely.</p>
-    <div class="hero-actions hero-anim" style="--d:360ms">
-      <a class="btn btn-primary" href="{{ '/waterfalls' | relative_url }}">Explore Waterfalls</a>
-      <a class="btn btn-ghost" href="{{ '/tips-and-guide' | relative_url }}">Planning Tips</a>
-    </div>
+    <p class="hero-lede hero-anim" style="--d:240ms">Honest, practical guides to {{ falls.size }} waterfalls across the island, with directions, prices and safety tips.</p>
+    <a class="btn btn-light hero-anim" style="--d:360ms" href="{{ '/waterfalls' | relative_url }}">Explore Waterfalls</a>
   </div>
-  <a href="#start" class="scroll-cue" aria-label="Scroll to content"><span></span></a>
 </section>
+<div class="wrap finder-wrap">{% include finder.html %}</div>
 
 <section class="band" id="start">
-  <div class="wrap with-photos">
-    <div class="with-photos-text">
-    <div class="band-head reveal">
-      <div>
-        <p class="eyebrow">Start here</p>
-        <h2>The Big Questions, Answered</h2>
-      </div>
-      <a class="link-more" href="{{ '/bali-waterfalls-guide' | relative_url }}">All answers <span class="arrow">&rarr;</span></a>
+  <div class="wrap intro">
+    <div class="intro-text">
+      <h2 class="reveal">Find Your Perfect Waterfall in Bali</h2>
+      <p class="reveal">Some of Bali's waterfalls are a short walk from the car park, and others take a hard climb. Each guide tells you where it is, how to get there, what it costs and how to visit safely, so you can pick the right one before you leave the hotel.</p>
+      <a class="btn btn-dark reveal" href="{{ '/bali-waterfalls-guide' | relative_url }}">Start Here</a>
+      <ul class="perks">
+        <li class="reveal">{% include icon.html name='ticket' %}<span>Ticket prices and opening hours</span></li>
+        <li class="reveal" style="--d:70ms">{% include icon.html name='map' %}<span>Directions from the main areas</span></li>
+        <li class="reveal">{% include icon.html name='drop' %}<span>Where you can and cannot swim</span></li>
+        <li class="reveal" style="--d:70ms">{% include icon.html name='sun' %}<span>The best time of day to visit</span></li>
+      </ul>
     </div>
-    <ol class="q-list">
-      {% for p in starts %}
-      <li class="reveal" style="--d: {{ forloop.index0 | modulo: 4 | times: 70 }}ms">
-        <a href="{{ p.url | relative_url }}">
-          <span class="q-num">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>
-          <span class="q-text">{{ p.short_title | default: p.attraction.name | default: p.title }}</span>
-          <span class="arrow">&rarr;</span>
-        </a>
-      </li>
-      {% endfor %}
-    </ol>
-    </div>
-    <div class="photo-stack reveal" style="--d:120ms">
-      <img class="ps-main" src="{{ '/assets/img/people/traveller-swing.jpg' | relative_url }}" width="1200" height="800" alt="Traveller sitting on a wooden swing in front of a waterfall" loading="lazy">
-      <img class="ps-small" src="{{ '/assets/img/people/traveller-backpack.jpg' | relative_url }}" width="800" height="450" alt="Traveller with a red backpack opening her arms in front of a jungle waterfall" loading="lazy">
+    <div class="intro-media reveal" style="--d:120ms">
+      <img src="{{ '/assets/img/photos/sekumpul-waterfall.jpg' | relative_url }}" alt="Sekumpul Waterfall in North Bali seen from the air" loading="lazy" width="1600" height="1000">
+      <video class="hero-video" autoplay muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" data-hero-video
+        data-src-lg="{{ '/assets/video/sekumpul-720.mp4' | relative_url }}"
+        data-src-sm="{{ '/assets/video/sekumpul-540.mp4' | relative_url }}"></video>
+      <span class="chip chip-media">Sekumpul Waterfall</span>
     </div>
   </div>
 </section>
 
 <section class="band band-tint">
   <div class="wrap">
-    <div class="band-head reveal">
-      <div>
-        <p class="eyebrow">Featured</p>
-        <h2>Waterfalls Worth the Trip</h2>
-      </div>
-      <a class="link-more" href="{{ '/waterfalls' | relative_url }}">See all {{ falls.size }} <span class="arrow">&rarr;</span></a>
-    </div>
+    <div class="band-head reveal">{% include label.html text="Top waterfalls" %}<h2>Waterfalls Worth the Trip</h2></div>
+    <ul class="spot-grid">
+      {% for u in top_urls %}{% assign p = ready | where: "url", u | first %}{% if p %}
+      <li class="reveal" style="--d: {{ forloop.index0 | times: 70 }}ms">
+        <a class="spot" href="{{ p.url | relative_url }}">
+          <span class="spot-media"><img src="{{ p.image | replace: '.jpg', '-sm.jpg' | relative_url }}" alt="{{ p.image_alt | escape }}" loading="lazy" width="640" height="800"><span class="chip chip-media">{% include price.html ticket=p.ticket %}</span></span>
+          <span class="spot-name">{{ p.attraction.name }}</span>
+          <span class="spot-place">{% include icon.html name='pin' %}{{ p.attraction.locality }}</span>
+        </a>
+      </li>
+      {% endif %}{% endfor %}
+    </ul>
+    <p class="band-foot reveal"><a class="btn btn-dark" href="{{ '/waterfalls' | relative_url }}">View All Waterfalls</a></p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="band-head reveal">{% include label.html text="Plan your trip" %}<h2>Everything Around the Waterfall</h2></div>
+    <ul class="service-grid">
+      {% assign icons = "question,map,cup,bed" | split: "," %}{% assign n = 0 %}
+      {% for s in site.data.sections %}{% if s.key != "waterfalls" %}
+      {% assign ic = icons[n] %}<li class="reveal" style="--d: {{ n | times: 70 }}ms"><a class="service" href="{{ s.url | relative_url }}"><span class="icon-box">{% include icon.html name=ic %}</span><h3>{{ s.name }}</h3><p>{{ s.intro }}</p></a></li>
+      {% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band band-tint">
+  <div class="wrap">
+    <div class="band-head reveal">{% include label.html text="Full guides" %}<h2>More Waterfalls to Explore</h2></div>
     <ul class="card-grid card-grid-3">
-      {% for p in falls limit: 6 %}{% include card.html page=p i=forloop.index0 excerpt=true %}{% endfor %}
+      {% assign i = 0 %}{% for p in ready %}{% unless top_urls contains p.url %}{% if i < 6 %}{% include card.html page=p i=i %}{% assign i = i | plus: 1 %}{% endif %}{% endunless %}{% endfor %}
+    </ul>
+    <ul class="region-pills reveal" aria-label="Waterfalls by region">
+      {% for g in by_region %}<li><a href="{{ '/waterfalls' | relative_url }}?region={{ g.name | slugify }}">{{ g.name }} <span>{{ g.size }}</span></a></li>{% endfor %}
     </ul>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
-    <div class="band-head reveal">
-      <div>
-        <p class="eyebrow">By region</p>
-        <h2>Explore Bali by Region</h2>
-      </div>
-    </div>
-    <ul class="region-grid">
-      {% for g in by_region %}
-      <li class="reveal" style="--d: {{ forloop.index0 | modulo: 4 | times: 70 }}ms">
-        <a class="region-tile tone-{{ forloop.index0 | modulo: 4 }}" href="{{ '/waterfalls' | relative_url }}?region={{ g.name | slugify }}">
-          <span class="region-name">{{ g.name }}</span>
-          <span class="region-count">{{ g.size }} waterfall{% if g.size != 1 %}s{% endif %}</span>
-          <svg class="region-wave" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C40 40 60 0 100 20 C140 40 160 0 200 20 V40 H0Z"/></svg>
-        </a>
-      </li>
-      {% endfor %}
-    </ul>
-  </div>
-</section>
-
-<section class="band band-dark">
-  <div class="wrap">
-    <div class="band-head reveal">
-      <div>
-        <p class="eyebrow">Plan your trip</p>
-        <h2>Tips &amp; Guides</h2>
-      </div>
-      <a class="link-more" href="{{ '/tips-and-guide' | relative_url }}">All tips <span class="arrow">&rarr;</span></a>
-    </div>
-    <ul class="tip-grid">
-      {% for p in tips limit: 6 %}
-      <li class="reveal" style="--d: {{ forloop.index0 | modulo: 3 | times: 80 }}ms">
-        <a href="{{ p.url | relative_url }}" class="tip">
-          <span class="tip-icon" aria-hidden="true">{% cycle '&#9650;', '&#9673;', '&#10070;', '&#9733;', '&#10047;', '&#9670;' %}</span>
-          <span class="tip-title">{{ p.short_title | default: p.attraction.name | default: p.title }}</span>
-          <span class="tip-desc">{{ p.description | truncate: 100 }}</span>
-        </a>
-      </li>
-      {% endfor %}
-    </ul>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap split">
-    <div class="split-col reveal">
-      <p class="eyebrow">Food &amp; drink</p>
-      <h2>Where to Eat?</h2>
-      <ul class="line-list">
-        {% for p in foods %}<li><a href="{{ p.url | relative_url }}">{{ p.short_title | default: p.attraction.name | default: p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}
-      </ul>
-      <a class="link-more" href="{{ '/food-and-drink' | relative_url }}">Food &amp; drink guides <span class="arrow">&rarr;</span></a>
-    </div>
-    <div class="split-col reveal" style="--d:120ms">
-      <p class="eyebrow">Accommodation</p>
-      <h2>Where to Stay?</h2>
-      <ul class="line-list">
-        {% for p in stays %}<li><a href="{{ p.url | relative_url }}">{{ p.short_title | default: p.attraction.name | default: p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}
-      </ul>
-      <a class="link-more" href="{{ '/accommodation' | relative_url }}">Places to stay <span class="arrow">&rarr;</span></a>
-    </div>
+    <div class="band-head reveal">{% include label.html text="How it works" %}<h2>How to Plan Your Waterfall Day</h2></div>
+    <ol class="steps">
+      <li class="reveal"><span class="icon-box">{% include icon.html name='drop' %}</span><h3>Pick a Waterfall</h3><p>Choose by region, entrance fee or how far you want to walk.</p></li>
+      <li class="reveal" style="--d:120ms"><span class="icon-box">{% include icon.html name='map' %}</span><h3>Check the Details</h3><p>Read the drive time, opening hours and ticket price in the guide.</p></li>
+      <li class="reveal" style="--d:240ms"><span class="icon-box">{% include icon.html name='sun' %}</span><h3>Go Early</h3><p>Arrive in the morning, before the tour groups, and enjoy it quietly.</p></li>
+    </ol>
   </div>
 </section>
 
 <section class="band band-tint">
   <div class="wrap">
-    <div class="cta cta-photo reveal">
-      <img class="cta-bg" src="{{ '/assets/img/people/traveller-gate.jpg' | relative_url }}" width="1300" height="865" alt="Traveller in a straw hat walking towards a Balinese temple gate" loading="lazy">
-      <div>
-        <h2>Visit With Respect</h2>
-        <p>Many of Bali's waterfalls sit on village and temple land. Learn the local customs before you go.</p>
-      </div>
-      <a class="btn btn-primary" href="{{ '/the-dos-and-donts-when-visiting-waterfalls-in-bali' | relative_url }}">Read the Do's and Don'ts</a>
+    <div class="band-head reveal">{% include label.html text="Start here" %}<h2>The Big Questions, Answered</h2></div>
+    <ul class="q-track" data-track tabindex="0" aria-label="Common questions">
+      {% for p in starts %}
+      <li><a class="q-card" href="{{ p.url | relative_url }}"><span class="q-num">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span><h3>{{ p.short_title | default: p.title }}</h3><span class="q-more">{% if p.draft %}<span class="dot"></span>Coming soon{% else %}Read the answer <span class="arrow">&rarr;</span>{% endif %}</span></a></li>
+      {% endfor %}
+    </ul>
+    <div class="track-nav"><button type="button" data-track-prev aria-label="Previous questions">&larr;</button><button type="button" data-track-next aria-label="Next questions">&rarr;</button></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap intro reads">
+    <div class="intro-media reveal"><img src="{{ '/assets/img/people/traveller-swing.jpg' | relative_url }}" width="1200" height="800" alt="Traveller sitting on a wooden swing in front of a waterfall" loading="lazy"></div>
+    <div class="reads-lists">
+      <div class="reads-wide reveal"><h2>Tips &amp; Guides</h2>
+        <ul class="line-list">{% for p in tips limit: 6 %}<li><a href="{{ p.url | relative_url }}">{{ p.short_title | default: p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}</ul></div>
+      <div class="reveal"><h2>Where to Eat?</h2>
+        <ul class="line-list">{% for p in foods %}<li><a href="{{ p.url | relative_url }}">{{ p.short_title | default: p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}</ul></div>
+      <div class="reveal" style="--d:100ms"><h2>Where to Stay?</h2>
+        <ul class="line-list">{% for p in stays %}<li><a href="{{ p.url | relative_url }}">{{ p.short_title | default: p.title }}<span class="arrow">&rarr;</span></a></li>{% endfor %}</ul></div>
     </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img class="cta-bg" src="{{ '/assets/img/people/traveller-gate-wide.jpg' | relative_url }}" width="2000" height="1331" alt="Traveller in a straw hat walking towards a Balinese temple gate" loading="lazy">
+  <div class="wrap reveal">
+    <h2>Visit With Respect</h2>
+    <p>Many of Bali's waterfalls sit on village and temple land. Learn the local customs before you go.</p>
+    <a class="btn btn-light" href="{{ '/the-dos-and-donts-when-visiting-waterfalls-in-bali' | relative_url }}">Read the Do's and Don'ts</a>
   </div>
 </section>

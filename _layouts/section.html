@@ -30,17 +30,18 @@ overlay_header: true
       {% for g in regions %}<button type="button" class="filter" data-filter="{{ g.name | slugify }}">{{ g.name }} <span>{{ g.size }}</span></button>{% endfor %}
     </div>
     {% endif %}
+    <p class="fee-note" hidden data-fee-note><span></span> <button type="button" data-fee-clear>Clear price filter</button></p>
     {% include ad.html label="top of list" %}
     <ul class="card-grid card-grid-3" data-filter-grid>
       {% for p in items %}{% include card.html page=p i=forloop.index0 excerpt=true %}{% endfor %}
     </ul>
-    <p class="filter-empty" hidden data-filter-empty>No waterfalls in this region yet.</p>
+    <p class="filter-empty" hidden data-filter-empty>No waterfalls match this search yet.</p>
   </div>
 </section>
 
 <section class="band band-tint band-tight">
   <div class="wrap">
-    <h2 class="small-head reveal">Keep Exploring</h2>
+    <div class="band-head reveal">{% include label.html text="More guides" %}<h2>Keep Exploring</h2></div>
     <ul class="section-links">
       {% for s in site.data.sections %}{% if s.key != sec.key %}
       <li class="reveal" style="--d: {{ forloop.index0 | times: 60 }}ms"><a href="{{ s.url | relative_url }}"><strong>{{ s.title }}</strong><span>{{ s.intro | truncate: 80 }}</span></a></li>

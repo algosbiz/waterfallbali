@@ -63,7 +63,7 @@ overlay_header: true
 {% assign related = site.pages | where: "section", sec.key | where_exp: "p", "p.url != page.url" | sort: "order" %}
 <section class="band band-tint">
   <div class="wrap">
-    <div class="band-head reveal"><div><p class="eyebrow">Keep reading</p><h2>You Might Also Like</h2></div></div>
+    <div class="band-head reveal">{% include label.html text="Keep reading" %}<h2>You Might Also Like</h2></div>
     <ul class="card-grid card-grid-3">
       {% for p in related limit: 3 %}{% include card.html page=p i=forloop.index0 %}{% endfor %}
     </ul>

@@ -1,5 +1,5 @@
-{% assign p = include.page %}{% assign art = include.i | modulo: 6 %}
-<li class="card reveal"{% if p.region and p.region != "" %} data-region="{{ p.region | slugify }}"{% endif %} style="--d: {{ include.i | modulo: 4 | times: 70 }}ms">
+{% assign p = include.page %}{% assign art = include.i | modulo: 6 %}{% assign cat = site.data.sections | where: "key", p.section | first %}
+<li class="card reveal"{% if p.region and p.region != "" %} data-region="{{ p.region | slugify }}"{% endif %}{% if p.ticket %} data-ticket="{{ p.ticket | escape }}"{% endif %} style="--d: {{ include.i | modulo: 3 | times: 70 }}ms">
   <a href="{{ p.url | relative_url }}" class="card-link">
     <div class="card-media">
       {% if p.image and p.image != "" %}
@@ -7,12 +7,15 @@
       {% else %}
       <img src="{{ '/assets/img/waterfall.svg' | relative_url }}" alt="" loading="lazy" class="placeholder art-{{ art }}">
       {% endif %}
-      {% if p.region and p.region != "" %}<span class="chip chip-media">{{ p.region }}</span>{% endif %}
     </div>
     <div class="card-body">
+      <p class="card-chips"><span class="chip">{% if p.region and p.region != "" %}{{ p.region }}{% else %}{{ cat.name }}{% endif %}</span>{% if p.attraction %}<span class="chip">Full guide</span>{% endif %}</p>
       <h3 class="card-title">{{ p.short_title | default: p.attraction.name | default: p.title }}</h3>
       {% if include.excerpt %}<p class="card-text">{{ p.description | truncate: 115 }}</p>{% endif %}
-      <span class="card-more">{% if p.draft %}<span class="dot"></span>Coming soon{% else %}Read More <span class="arrow">&rarr;</span>{% endif %}</span>
+      <div class="card-foot">
+        <span class="card-price">{% if p.ticket %}{% include price.html ticket=p.ticket %}{% elsif p.draft %}Coming soon{% endif %}</span>
+        <span class="card-more">Read More</span>
+      </div>
     </div>
   </a>
 </li>

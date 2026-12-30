@@ -1,0 +1,1 @@
+{%- assign w = include.ticket | split: " " -%}{%- if w[0] == "From" -%}From {{ w[1] }} {{ w[2] }}{%- elsif include.ticket contains "from " -%}From {{ w[0] }} {{ w[1] }}{%- else -%}{{ w[0] }} {{ w[1] }}{%- endif -%}

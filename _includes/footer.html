@@ -1,39 +1,38 @@
 <footer class="site-footer">
-  <svg class="footer-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C240 60 480 0 720 30 C960 60 1200 0 1440 30 V60 H0Z"/></svg>
-  <div class="wrap footer-grid">
-    <div class="footer-about">
-      <a class="brand brand-light" href="{{ '/' | relative_url }}">
-        <svg class="brand-mark" viewBox="10 12 44 44" aria-hidden="true"><path class="bm-top" d="M14 18h36"/><path class="bm-fall" d="M24 18v26M32 18v30M40 18v24"/><path class="bm-pool" d="M14 50c6-4 30-4 36 0"/></svg>
-        <span>{{ site.title }}</span>
-      </a>
-      <p>{{ site.tagline }}. Locations, access, entrance fees and safety tips for travellers.</p>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a class="footer-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <p class="footer-place">{% include icon.html name='pin' %}Bali, Indonesia</p>
+      </div>
+      <p class="footer-about">{{ site.tagline }}. Locations, access, entrance fees and safety tips for travellers.</p>
     </div>
-    <div>
-      <h2 class="footer-head">Explore</h2>
-      <ul>
-        {% for s in site.data.sections %}<li><a href="{{ s.url | relative_url }}">{{ s.title }}</a></li>{% endfor %}
-      </ul>
+    <div class="footer-grid">
+      <div>
+        <h2 class="footer-head">Explore</h2>
+        <ul>
+          {% for s in site.data.sections %}<li><a href="{{ s.url | relative_url }}">{{ s.title }}</a></li>{% endfor %}
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-head">Popular Waterfalls</h2>
+        <ul>
+          {% assign popular = site.pages | where: "section", "waterfalls" | sort: "order" %}
+          {% for p in popular limit: 5 %}<li><a href="{{ p.url | relative_url }}">{% if p.short_title or p.attraction.name %}{{ p.short_title | default: p.attraction.name | default: p.title }}{% else %}{{ p.title | split: " in " | first }}{% endif %}</a></li>{% endfor %}
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-head">Website</h2>
+        <ul>
+          <li><a href="{{ '/about' | relative_url }}">About</a></li>
+          <li><a href="{{ '/contact' | relative_url }}">Contact</a></li>
+          <li><a href="{{ '/photo-credits' | relative_url }}">Photo Credits</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2 class="footer-head">Popular Waterfalls</h2>
-      <ul>
-        {% assign popular = site.pages | where: "section", "waterfalls" | sort: "order" %}
-        {% for p in popular limit: 5 %}<li><a href="{{ p.url | relative_url }}">{% if p.short_title or p.attraction.name %}{{ p.short_title | default: p.attraction.name | default: p.title }}{% else %}{{ p.title | split: " in " | first }}{% endif %}</a></li>{% endfor %}
-      </ul>
+    <div class="footer-bottom">
+      <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
+      <p><a href="{{ '/privacy-policy' | relative_url }}">Privacy Policy</a><a href="{{ '/disclaimer' | relative_url }}">Disclaimer</a><a href="#top" class="to-top">Back to top &uarr;</a></p>
     </div>
-    <div>
-      <h2 class="footer-head">Website</h2>
-      <ul>
-        <li><a href="{{ '/about' | relative_url }}">About</a></li>
-        <li><a href="{{ '/contact' | relative_url }}">Contact</a></li>
-        <li><a href="{{ '/privacy-policy' | relative_url }}">Privacy Policy</a></li>
-        <li><a href="{{ '/disclaimer' | relative_url }}">Disclaimer</a></li>
-        <li><a href="{{ '/photo-credits' | relative_url }}">Photo Credits</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="wrap footer-bottom">
-    <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
-    <a href="#top" class="to-top">Back to top &uarr;</a>
   </div>
 </footer>

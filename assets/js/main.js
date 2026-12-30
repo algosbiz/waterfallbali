@@ -42,13 +42,25 @@
   var grid = document.querySelector('[data-filter-grid]');
   if (bar && grid) {
     var empty = document.querySelector('[data-filter-empty]');
+    var fee = parseInt(new URLSearchParams(window.location.search).get('fee'), 10) || 0;
+    var current = 'all';
+    var note = document.querySelector('[data-fee-note]');
+    function lowest(card) {
+      var m = (card.getAttribute('data-ticket') || '').match(/IDR ([\d,]+)/);
+      return m ? parseInt(m[1].replace(/,/g, ''), 10) : Infinity;
+    }
     function apply(region) {
       var shown = 0;
+      current = region;
+      if (note) {
+        note.hidden = !fee;
+        note.querySelector('span').textContent = 'Showing waterfalls with tickets up to IDR ' + fee.toLocaleString('en-GB') + '.';
+      }
       bar.querySelectorAll('.filter').forEach(function (b) {
         b.classList.toggle('is-active', b.getAttribute('data-filter') === region);
       });
       grid.querySelectorAll('.card').forEach(function (c) {
-        var ok = region === 'all' || c.getAttribute('data-region') === region;
+        var ok = (region === 'all' || c.getAttribute('data-region') === region) && (!fee || lowest(c) <= fee);
         c.hidden = !ok;
         if (ok) { shown++; c.classList.remove('pop'); void c.offsetWidth; c.classList.add('pop'); }
       });
@@ -65,9 +77,56 @@
     });
     var initial = new URLSearchParams(window.location.search).get('region');
     if (initial && bar.querySelector('[data-filter="' + initial + '"]')) apply(initial);
+    else if (fee) apply('all');
+    if (note) note.querySelector('[data-fee-clear]').addEventListener('click', function () {
+      fee = 0;
+      var url = new URL(window.location.href);
+      url.searchParams.delete('fee');
+      history.replaceState(null, '', url);
+      apply(current);
+    });
   }
 
-  // Hero video: smaller file on phones. Phones only autoplay muted inline video, and
+  // Search card: a chosen waterfall opens its guide, otherwise the list is filtered
+  var finder = document.querySelector('[data-finder]');
+  if (finder) {
+    finder.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var guide = finder.elements.guide.value;
+      if (guide) { window.location.href = guide; return; }
+      var q = new URLSearchParams();
+      ['region', 'fee'].forEach(function (k) { if (finder.elements[k].value) q.set(k, finder.elements[k].value); });
+      window.location.href = finder.getAttribute('action') + (q.toString() ? '?' + q : '');
+    });
+  }
+
+  // Question cards: arrows scroll one card at a time
+  var track = document.querySelector('[data-track]');
+  if (track) {
+    var prev = document.querySelector('[data-track-prev]'), next = document.querySelector('[data-track-next]');
+    var move = function (dir) {
+      track.scrollBy({ left: dir * (track.firstElementChild.offsetWidth + 20), behavior: reduce ? 'auto' : 'smooth' });
+    };
+    var ends = function () {
+      prev.disabled = track.scrollLeft < 8;
+      next.disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 8;
+    };
+    prev.addEventListener('click', function () { move(-1); });
+    next.addEventListener('click', function () { move(1); });
+    track.addEventListener('scroll', ends, { passive: true });
+    window.addEventListener('resize', ends);
+    ends();
+  }
+
+  // Big hero word sinks a little behind the traveller while scrolling
+  var word = document.querySelector('[data-hero-word]');
+  if (word && !reduce) {
+    window.addEventListener('scroll', function () {
+      if (window.scrollY < window.innerHeight) word.style.translate = '0 ' + (window.scrollY * 0.18).toFixed(1) + 'px';
+    }, { passive: true });
+  }
+
+  // Sekumpul video: smaller file on phones. Phones only autoplay muted inline video, and
   // some (iPhone Low Power Mode, data saver) block autoplay until the first touch,
   // so we try again on the first tap or scroll. The photo stays underneath until it plays.
   var heroVideo = document.querySelector('[data-hero-video]');
@@ -106,7 +165,7 @@
       themeBtn.setAttribute('aria-pressed', night ? 'true' : 'false');
       themeBtn.setAttribute('aria-label', night ? 'Switch to day mode' : 'Switch to night mode');
     }
-    if (themeMeta) themeMeta.setAttribute('content', night ? '#061411' : '#0b3d36');
+    if (themeMeta) themeMeta.setAttribute('content', night ? '#0e1110' : '#161817');
   }
   syncThemeUi();
   if (themeBtn) {

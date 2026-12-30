@@ -1,0 +1,33 @@
+{% assign fw = site.pages | where: "section", "waterfalls" | sort: "order" %}{% assign fr = fw | group_by: "region" | sort: "name" %}
+<form class="finder" action="{{ '/waterfalls' | relative_url }}" method="get" data-finder>
+  <div class="finder-field">
+    <label for="f-fall">Waterfall?</label>
+    <div class="finder-select">{% include icon.html name='drop' %}
+      <select id="f-fall" name="guide" data-finder-guide>
+        <option value="">Any waterfall</option>
+        {% for p in fw %}{% unless p.draft %}<option value="{{ p.url | relative_url }}">{{ p.short_title | default: p.attraction.name | default: p.title }}</option>{% endunless %}{% endfor %}
+      </select>
+    </div>
+  </div>
+  <div class="finder-field">
+    <label for="f-region">Region?</label>
+    <div class="finder-select">{% include icon.html name='pin' %}
+      <select id="f-region" name="region">
+        <option value="">All of Bali</option>
+        {% for g in fr %}<option value="{{ g.name | slugify }}">{{ g.name }}</option>{% endfor %}
+      </select>
+    </div>
+  </div>
+  <div class="finder-field">
+    <label for="f-fee">Entrance Fee?</label>
+    <div class="finder-select">{% include icon.html name='ticket' %}
+      <select id="f-fee" name="fee">
+        <option value="">Any price</option>
+        <option value="25000">Up to IDR 25,000</option>
+        <option value="30000">Up to IDR 30,000</option>
+        <option value="50000">Up to IDR 50,000</option>
+      </select>
+    </div>
+  </div>
+  <button type="submit" class="btn btn-dark">Search</button>
+</form>
