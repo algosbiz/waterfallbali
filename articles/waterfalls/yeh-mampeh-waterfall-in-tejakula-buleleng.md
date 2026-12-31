@@ -261,7 +261,7 @@ Both are tall, single-drop waterfalls in the north with an easy path. This table
 | Walk | 15 to 20 minutes, last part rocky | 10 to 20 minutes on a paved path |
 | Swimming | A shower under the falls | A short dip |
 | Visitors | Very few | More tourists |
-| Drive from Ubud | 2 to 2.5 hours | About 2 hours |
+| Drive from Ubud | 2 to 2.5 hours | 2 to 2.5 hours |
 | Best for | Peace and quiet | A stop on the way to Lovina |
 
 ## Yeh Mampeh Gallery
