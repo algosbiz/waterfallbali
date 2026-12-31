@@ -60,9 +60,9 @@ nearby:
     text: 'A tall, thin fall in a green gorge, with a longer walk and about 400 steps.'
   - name: Sangeh Monkey Forest
     image: /assets/img/photos/sangeh-forest.jpg
-    image_alt: 'Tall nutmeg trees in the Sangeh Monkey Forest'
+    image_alt: 'A mossy stone statue among the tall trees of Sangeh Monkey Forest'
     distance: 'About 17 km by road'
-    text: 'A quiet forest of tall nutmeg trees with friendly monkeys, on the way from Ubud and the south.'
+    text: 'A forest of tall trees with a temple and many monkeys, on the way from Ubud and the south.'
   - name: Ulun Danu Beratan Temple
     image: /assets/img/photos/ulun-danu-beratan.jpg
     image_alt: 'Ulun Danu Beratan Temple beside its lake in Bedugul'
