@@ -56,7 +56,7 @@ gallery:
 nearby:
   - name: Vihara Dharma Giri
     distance: 'In Pujungan village, on the main road'
-    text: 'A Buddhist temple known for its long white statue of a sleeping Buddha. Entry is free, so dress modestly.'
+    text: 'A Buddhist temple known for its long white statue of a sleeping Buddha. Entry is free. Cover your shoulders and knees.'
   - name: Munduk Waterfall
     url: /munduk-waterfall
     distance: 'About 20 km by road'
