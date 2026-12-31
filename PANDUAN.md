@@ -95,5 +95,5 @@ Data diambil dari `Waterfall Bali Website Project - 2024.xlsx`. Yang sudah dirap
 Yang masih perlu dicek saat menulis artikel:
 - Meta description Tallest Waterfalls menyebut Sekumpul ada di Bangli, padahal Sekumpul ada di Buleleng
 - Meta title Pengempu Waterfall menyebut Buleleng, padahal Pengempu ada di Tabanan
-- Nama Guyangan vs Guyungan (Nusa Penida) dipakai tidak konsisten
+- Nama Guyangan (Nusa Penida) sudah dipakai konsisten, Peguyangan dan Guyungan disebut sebagai nama lain
 - Beberapa meta description lebih dari 160 karakter (Kanto Lampo, Wanagiri, Nungnung, Restaurants)

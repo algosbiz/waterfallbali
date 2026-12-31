@@ -579,3 +579,33 @@ fiji-river-bed:
   license: 'Canva Pro Content licence'
   license_url: 'https://www.canva.com/policies/content-license-agreement/'
   source: 'https://www.canva.com/photos/MAE4j9OWEf4/'
+guyangan-waterfall:
+  author: 'patargogo (cropped)'
+  license: 'CC BY 3.0'
+  license_url: 'https://creativecommons.org/licenses/by/3.0'
+  source: 'https://commons.wikimedia.org/?curid=58821604'
+guyangan-spring:
+  author: 'patargogo'
+  license: 'CC BY 3.0'
+  license_url: 'https://creativecommons.org/licenses/by/3.0'
+  source: 'https://commons.wikimedia.org/?curid=58821604'
+nusa-penida-cliffs:
+  author: 'patargogo'
+  license: 'CC BY 3.0'
+  license_url: 'https://creativecommons.org/licenses/by/3.0'
+  source: 'https://commons.wikimedia.org/?curid=58811856'
+broken-beach:
+  author: 'Aaron Rentfrew'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/?curid=78988901'
+crystal-bay:
+  author: 'Panina Manina'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/?curid=61994534'
+diamond-beach:
+  author: 'FBilula'
+  license: 'CC BY 4.0'
+  license_url: 'https://creativecommons.org/licenses/by/4.0'
+  source: 'https://commons.wikimedia.org/?curid=196536258'
