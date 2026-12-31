@@ -87,9 +87,9 @@ faq:
   - q: What time does Tirta Buana Waterfall open?
     a: 'It is open every day from about 8am. Some listings say it closes at 5pm and others say 6pm, so try to arrive before 3pm.'
   - q: Can you swim at Tirta Buana Waterfall?
-    a: 'Yes. There are two natural pools with clear, cold spring water. The depth is not the same everywhere, and it can reach an adult''s neck, so check before you jump in.'
+    a: 'Yes. There are two natural pools with clear, cold spring water. The depth is not the same everywhere, and it can reach an adult''s neck, so get in slowly.'
   - q: How tall is Tirta Buana Waterfall?
-    a: 'It is about 15 metres high. It looks bigger in real life because the water spreads out over a wide, sloping rock.'
+    a: 'It is about 15 metres high. It is also wide, because the water spreads out over a sloping rock.'
   - q: How long is the walk to Tirta Buana Waterfall?
     a: 'The waterfall is about 200 to 400 metres from the parking area. The path goes downhill on dirt and some steps, and it is slippery after rain.'
   - q: Do you need a guide at Tirta Buana Waterfall?
