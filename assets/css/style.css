@@ -86,7 +86,12 @@ a:hover .arrow { transform: translateX(4px); }
 .label { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 10px; font-family: var(--font-display); font-size: .88rem; font-weight: 500; color: var(--ink-soft); }
 .label-tick { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--dark); color: var(--on-dark); }
 .label-tick .icon { width: 14px; height: 14px; stroke-width: 2.6; }
-.icon-box { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 12px; background: var(--dark); color: var(--on-dark); font-size: 1.2rem; }
+.icon-box { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 12px; background: var(--tone, #1b7c6a); color: #fff; font-size: 1.2rem; }
+/* One colour per icon: water blue, leaf green, sunny orange, backpack red */
+:is(.service-grid, .steps) li:nth-child(1) { --tone: #2272ad; }
+:is(.service-grid, .steps) li:nth-child(2) { --tone: #1b7c6a; }
+:is(.service-grid, .steps) li:nth-child(3) { --tone: #cc651a; }
+:is(.service-grid, .steps) li:nth-child(4) { --tone: #c0393f; }
 
 /* 5. Hero & search card -------------------------------------------------------
    One photo in two layers: the whole picture, then the word, then only the traveller
