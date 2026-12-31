@@ -61,8 +61,8 @@ gallery:
     alt: 'The dirt path through the jungle on the walk to Leke Leke Waterfall'
 nearby:
   - name: Campuhan Antapan Waterfall
-    url: /campuhan-antapan-waterfall-in-tabanan
-    distance: 'A few minutes by road'
+    url: /campuhan-antapan-waterfall
+    distance: 'About 1 km by road'
     text: 'Another waterfall in the Antapan area, and the easiest one to add to the same stop.'
   - name: Nungnung Waterfall
     url: /nungnung-waterfall
