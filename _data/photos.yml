@@ -489,3 +489,18 @@ les-village-temple:
   license: 'CC BY-SA 3.0'
   license_url: 'https://creativecommons.org/licenses/by-sa/3.0'
   source: 'https://commons.wikimedia.org/?curid=37496365'
+meduwe-karang-temple:
+  author: 'DayakSibiriak'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/?curid=123435415'
+meduwe-karang-entrance:
+  author: 'DayakSibiriak'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/?curid=123434528'
+meduwe-karang-carving:
+  author: 'yeowatzup'
+  license: 'CC BY 2.0'
+  license_url: 'https://creativecommons.org/licenses/by/2.0'
+  source: 'https://commons.wikimedia.org/?curid=22520493'
