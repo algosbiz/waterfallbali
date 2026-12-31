@@ -20,4 +20,4 @@ Intro paragraph about things to do when visiting waterfalls in bali goes here.
 
 ## Related Guide
 
-Planning more of your trip? Read our guide on [Colek Pamor Waterfall]({{ '/colek-pamor-waterfall-in-buleleng' | relative_url }}).
+Planning more of your trip? Read our guide on [Colek Pamor Waterfall]({{ '/colek-pamor-waterfall' | relative_url }}).

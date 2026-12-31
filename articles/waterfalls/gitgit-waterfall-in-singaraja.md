@@ -165,7 +165,7 @@ The name Gitgit is used for several waterfalls along the same road. They have di
 | Gitgit (main fall) | The lowest car park, closest to Singaraja | One tall drop of about 35 metres, with the easiest path |
 | Gitgit Multi-Tier (Bertingkat) | About 3 km up the road towards Bedugul | Three levels with a pool below each one, usually quiet |
 | Gitgit Twin (Campuhan) | A few minutes further up the same road | Two streams side by side in a narrow canyon |
-| Colek Pamor | On a side trail from the main fall | A smaller fall of about 15 metres, on a rougher path |
+| [Colek Pamor](/colek-pamor-waterfall) | On a side trail from the main fall | A smaller fall of about 15 metres, on a rougher path |
 
 If you only have an hour, choose the main fall. If you have a whole morning, add the twin fall, which is the prettiest of the smaller ones.
 
@@ -191,7 +191,7 @@ First you pass a row of small shops selling sarongs, spices and drinks. After th
 
 The last part near the river is wet from the spray, and the stones there are slippery. Walk back slowly, because the return is all uphill. If you need a break, stop at one of the small stalls for a coffee.
 
-To reach Colek Pamor, take the side trail near the end of the main path. It takes 15 to 30 minutes each way. Keep right at the first junction and take the stairs at the second one. Part of the trail is muddy, so leave it for a dry day.
+To reach [Colek Pamor](/colek-pamor-waterfall), take the side trail near the end of the main path. It takes 15 to 30 minutes each way. Keep right at the first junction and take the stairs at the second one. Part of the trail is muddy, so leave it for a dry day.
 
 ## Can You Swim at Gitgit Waterfall?
 
