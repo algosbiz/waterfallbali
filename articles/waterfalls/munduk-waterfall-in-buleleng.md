@@ -69,6 +69,8 @@ nearby:
     distance: 'About 24 km by road'
     text: 'A tall single drop on the road to Singaraja, with an easy paved path.'
   - name: Lake Tamblingan
+    image: /assets/img/photos/lake-tamblingan.jpg
+    image_alt: 'Lake Tamblingan with forest on the shore and a mountain behind it'
     distance: 'About 7 km by road'
     text: 'A quiet lake with an old temple on the shore and forest all around it.'
   - name: Handara Gate
@@ -119,7 +121,7 @@ It is also the start of something bigger. A trail through coffee and clove garde
 
 Munduk Waterfall is just outside Munduk village, in the Banjar district of Buleleng. The village sits on a ridge west of the twin lakes, Buyan and Tamblingan, and the air is much cooler than on the coast.
 
-The names can be confusing. On local signs the same waterfall is called Red Coral, and some older guides use the name Munduk Waterfall for Melanting, which is a different one further down the valley.
+The names can be confusing. On local signs the same waterfall is called Red Coral, and some older guides use the name Munduk Waterfall for [Melanting](/melanting-waterfall), which is a different one further down the valley.
 
 {% include map.html %}
 
@@ -189,7 +191,7 @@ You do not have to do the whole trail. This table helps you decide which ones fi
 | Munduk (Red Coral) | 20 minutes each way, easy | The easiest walk and the green cliffs |
 | Golden Valley | 10 to 15 minutes from the road | A wide fall with a small café in front of it |
 | Labuhan Kebo | About 200 steps down | A quieter fall with a river to cool off in |
-| Melanting | About 500 steep steps | The most powerful one, and the hardest climb |
+| [Melanting](/melanting-waterfall) | About 460 steep steps | The most powerful one, and the hardest climb |
 | Belong | A short detour near the trailhead | A smaller fall that many people miss |
 
 If you have two hours, visit Munduk Waterfall and Golden Valley. If you like a challenge, add Labuhan Kebo and Melanting, which take about 2.5 hours together.

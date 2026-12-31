@@ -654,3 +654,38 @@ sambangan-shrine:
   license: 'CC BY 2.0'
   license_url: 'https://creativecommons.org/licenses/by/2.0'
   source: 'https://www.flickr.com/photos/53779476@N08/5082361129'
+melanting-waterfall:
+  author: '© Stephane Bidouze via Canva.com'
+  license: 'Canva Pro Content licence'
+  license_url: 'https://www.canva.com/policies/content-license-agreement/'
+  source: 'https://www.canva.com/photos/MADGF8kYUOY/'
+melanting-side-view:
+  author: '© Daboost via Canva.com'
+  license: 'Canva Pro Content licence'
+  license_url: 'https://www.canva.com/policies/content-license-agreement/'
+  source: 'https://www.canva.com/photos/MADQywrg-Ws/'
+melanting-front-view:
+  author: '© Daboost via Canva.com'
+  license: 'Canva Pro Content licence'
+  license_url: 'https://www.canva.com/policies/content-license-agreement/'
+  source: 'https://www.canva.com/photos/MADb30d0n2g/'
+munduk-coffee-cherries:
+  author: 'Niek van Son'
+  license: 'CC BY 2.0'
+  license_url: 'https://creativecommons.org/licenses/by/2.0'
+  source: 'https://www.flickr.com/photos/68123503@N08/29140070986'
+munduk-village-view:
+  author: 'Dr. Matthias Ripp'
+  license: 'CC BY 2.0'
+  license_url: 'https://creativecommons.org/licenses/by/2.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Munduk,_Bali.jpg'
+munduk-rice-terraces:
+  author: 'Aaron Rentfrew'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Rice_Terrace_in_Munduk,_Bali.jpg'
+lake-tamblingan:
+  author: 'Dave'
+  license: 'CC BY 2.0'
+  license_url: 'https://creativecommons.org/licenses/by/2.0'
+  source: 'https://commons.wikimedia.org/wiki/File:Lake_Tamblingan.jpg'

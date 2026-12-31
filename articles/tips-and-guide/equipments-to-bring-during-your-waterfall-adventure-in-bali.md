@@ -20,4 +20,4 @@ Intro paragraph about bali waterfall adventure equipments goes here.
 
 ## Related Guide
 
-Planning more of your trip? Read our guide on [Melanting Waterfall]({{ '/melanting-waterfall-in-buleleng' | relative_url }}).
+Planning more of your trip? Read our guide on [Melanting Waterfall]({{ '/melanting-waterfall' | relative_url }}).
