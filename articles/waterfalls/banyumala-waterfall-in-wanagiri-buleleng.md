@@ -69,9 +69,9 @@ nearby:
     distance: 'About 18 km by road'
     text: 'One of the best-known falls in the north, on the way down to Singaraja.'
   - name: Pucak Manik Waterfall
-    url: /wanagiri-pucak-manik-waterfall-in-buleleng
+    url: /pucak-manik-waterfall
     distance: 'About 7 km by road'
-    text: 'Another waterfall in Wanagiri village, easy to add if you want a second stop close by.'
+    text: 'Three quiet waterfalls in one valley, also in Wanagiri, with about 450 steps down.'
   - name: Handara Gate
     image: /assets/img/photos/handara-gate.jpg
     image_alt: 'The tall split gate at Handara with misty hills behind it'
