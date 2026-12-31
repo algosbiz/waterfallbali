@@ -20,4 +20,4 @@ Intro paragraph about visiting waterfalls in bali goes here.
 
 ## Related Guide
 
-Planning more of your trip? Read our guide on [Tirta Buana Waterfall]({{ '/tirta-buana-waterfall-in-buleleng' | relative_url }}).
+Planning more of your trip? Read our guide on [Tirta Buana Waterfall]({{ '/tirta-buana-waterfall' | relative_url }}).
