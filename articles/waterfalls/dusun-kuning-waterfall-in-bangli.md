@@ -20,4 +20,4 @@ Intro paragraph about dusun kuning waterfall goes here.
 
 ## Related Guide
 
-Planning more of your trip? Read our guide on [Cemara Waterfall]({{ '/cemara-waterfall-in-buleleng' | relative_url }}).
+Planning more of your trip? Read our guide on [Cemara Waterfall]({{ '/cemara-waterfall' | relative_url }}).

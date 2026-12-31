@@ -220,7 +220,7 @@ For more on the risks, see [is it safe to swim in a waterfall in Bali](/is-it-sa
 
 ## The Seven Waterfalls Jungle Trek
 
-If you like hiking, you can ask for a guide at the ticket booth and walk further into the forest. The trek visits up to seven waterfalls and takes about 4 hours at a slow pace, with a local lunch at the end.
+If you like hiking, you can ask for a guide at the ticket booth and walk further into the forest, towards [Cemara Waterfall](/cemara-waterfall) in the next valley. The trek visits up to seven waterfalls and takes about 4 hours at a slow pace, with a local lunch at the end.
 
 Visitors say it is hard but one of the best things they did in Bali, because they met nobody else on the trail. You need to be fit and wear proper shoes. Prices are not listed online, so agree on the price, the length and the lunch before you start.
 

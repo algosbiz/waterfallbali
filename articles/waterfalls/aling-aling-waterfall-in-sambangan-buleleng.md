@@ -158,7 +158,7 @@ You choose at the ticket counter between a simple ticket and a package with a gu
 | Medium trekking | About IDR 250,000 | The same falls plus Blue Lagoon and rice terraces, half a day |
 | Long trekking | About IDR 500,000 | Up to seven waterfalls with lunch, a full day |
 
-Parking is usually free. The staff often show you the packages first, so if you only want to look, ask for the entrance ticket. If you change your mind on the trail, you can usually pay for a guide at the first jump spot.
+Parking is usually free. The staff often show you the packages first, so if you only want to look, ask for the entrance ticket. If you change your mind on the trail, you can usually pay for a guide at the first jump spot. If you want a real forest hike, some longer treks also go up the valley to [Cemara Waterfall](/cemara-waterfall).
 
 ## The Four Waterfalls at Aling-Aling
 
