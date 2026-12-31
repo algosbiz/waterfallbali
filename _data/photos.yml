@@ -689,3 +689,23 @@ lake-tamblingan:
   license: 'CC BY 2.0'
   license_url: 'https://creativecommons.org/licenses/by/2.0'
   source: 'https://commons.wikimedia.org/wiki/File:Lake_Tamblingan.jpg'
+sangeh-monkey:
+  author: '© LenaMeyer via Canva.com'
+  license: 'Canva Pro Content licence'
+  license_url: 'https://www.canva.com/policies/content-license-agreement/'
+  source: 'https://www.canva.com/photos/MADDtYWazcM/'
+sangeh-garden:
+  author: '© Deisy Ayhuan via Canva.com'
+  license: 'Canva Pro Content licence'
+  license_url: 'https://www.canva.com/policies/content-license-agreement/'
+  source: 'https://www.canva.com/photos/MAFDzDJ0ojE/'
+margarana-memorial:
+  author: 'laurent7624'
+  license: 'CC BY-SA 2.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/2.0'
+  source: 'https://www.flickr.com/photos/10873597@N00/28677624887'
+taman-ayun-temple:
+  author: 'chensiyuan'
+  license: 'CC BY-SA 4.0'
+  license_url: 'https://creativecommons.org/licenses/by-sa/4.0'
+  source: 'https://commons.wikimedia.org/wiki/File:1_pura_taman_ayun_bali_2011.jpg'
