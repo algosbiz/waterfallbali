@@ -81,7 +81,7 @@ faq:
   - q: How much is the Singsing Waterfall entrance fee?
     a: 'There is no official entrance fee. Parking costs about IDR 5,000, and local guides may ask for a tip or a fee, so agree on the price before you walk.'
   - q: Does Singsing Waterfall dry up?
-    a: 'Yes. Visitors have found it dry or almost dry between June and October. Go between January and April if you want to see a good flow.'
+    a: 'Yes. Visitors have found it dry or almost dry in June, July and August. Go between January and April if you want to see a good flow.'
   - q: Can you swim at Singsing Waterfall?
     a: 'Yes, there is a pool below each fall. Only swim when the water is clear and calm. After heavy rain it turns brown and the current is too strong.'
   - q: Do you need a guide at Singsing Waterfall?
