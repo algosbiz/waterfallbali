@@ -61,7 +61,7 @@ gallery:
     alt: 'Tibumana Waterfall seen through tropical leaves'
 nearby:
   - name: Goa Rang Reng Waterfall
-    url: /goa-rang-reng-waterfall-in-gianyar
+    url: /goa-rang-reng-waterfall
     distance: 'About 3 km by road'
     text: 'The closest waterfall in this guide, where the water slides down a wide slope of rock.'
   - name: Kanto Lampo Waterfall

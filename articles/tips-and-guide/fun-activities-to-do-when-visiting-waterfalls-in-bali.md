@@ -20,4 +20,4 @@ Intro paragraph about bali waterfall activities goes here.
 
 ## Related Guide
 
-Planning more of your trip? Read our guide on [Goa Rang Reng Waterfall]({{ '/goa-rang-reng-waterfall-in-gianyar' | relative_url }}).
+Planning more of your trip? Read our guide on [Goa Rang Reng Waterfall]({{ '/goa-rang-reng-waterfall' | relative_url }}).
