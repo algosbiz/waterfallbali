@@ -20,4 +20,4 @@ Intro paragraph about bali waterfall adventure guide goes here.
 
 ## Related Guide
 
-Planning more of your trip? Read our guide on [Kroya Waterfall]({{ '/kroya-waterfall-in-buleleng' | relative_url }}).
+Planning more of your trip? Read our guide on [Kroya Waterfall]({{ '/kroya-waterfall' | relative_url }}).

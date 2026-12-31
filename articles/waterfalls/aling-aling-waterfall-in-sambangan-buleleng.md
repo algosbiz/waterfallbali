@@ -59,7 +59,7 @@ nearby:
     distance: 'About 20 to 30 minutes by road'
     text: 'A tall single drop with an easy paved path, on the main road back to Bedugul.'
   - name: Lovina Beach
-    distance: 'About 20 km by road'
+    distance: 'About 13 km by road'
     text: 'A quiet black sand beach known for its dolphin trips at sunrise.'
   - name: Banyumala Waterfall
     url: /banyumala-waterfall
@@ -74,7 +74,7 @@ nearby:
     text: 'Warm pools in a garden west of Lovina, good for tired legs after the jumps.'
 faq:
   - q: Where is Aling-Aling Waterfall?
-    a: 'Aling-Aling Waterfall is in Sambangan village in the Sukasada district of Buleleng, North Bali. It is about 11 km from Singaraja, 20 km from Lovina and 70 km from Ubud.'
+    a: 'Aling-Aling Waterfall is in Sambangan village in the Sukasada district of Buleleng, North Bali. It is about 11 km from Singaraja, 13 km from Lovina and 70 km from Ubud.'
   - q: How much is the Aling-Aling Waterfall entrance fee?
     a: 'The ticket is about IDR 20,000 if you only want to walk and look. Packages with a guide for the jumps and the slide start at about IDR 125,000 per person.'
   - q: Do you need a guide at Aling-Aling Waterfall?
@@ -136,7 +136,7 @@ Uluwatu is about 106 km away. Allow around 3.5 hours each way. That is a very lo
 
 ### From Lovina, Singaraja and Munduk
 
-Lovina is about 20 km away and takes 30 to 45 minutes. Singaraja is about 11 km away, or 20 to 30 minutes. From Munduk, allow 45 minutes to an hour.
+Lovina is about 13 km away and takes about 25 minutes. Singaraja is about 11 km away, or 20 to 30 minutes. From Munduk, allow 45 minutes to an hour.
 
 ## What Transportation Can Use?
 
@@ -166,14 +166,14 @@ All four falls are close together, so you can see them in one visit. This is the
 
 | Waterfall | What you can do | Height of the jump |
 |---|---|---|
-| Kroya | Natural slide of about 12 metres and a small jump | 5 metres |
+| [Kroya](/kroya-waterfall) | Natural slide of about 12 metres and a small jump | 5 metres |
 | Kembar | Jump from a platform between two streams | 10 metres |
 | Pucuk | The highest jump | 15 metres |
 | Aling-Aling | Look and take photos only, it is sacred | No jumping |
 
 ### Kroya Waterfall
 
-Kroya is the first stop and the best one for beginners. Your guide shows you how to lie down, and the water takes you over smooth rock into a deep pool. The 5-metre jump beside it is a good test before the bigger ones.
+[Kroya](/kroya-waterfall) is the first stop and the best one for beginners. Your guide shows you how to lie down, and the water takes you over smooth rock into a deep pool. The 5-metre jump beside it is a good test before the bigger ones.
 
 ### Kembar Waterfall
 
