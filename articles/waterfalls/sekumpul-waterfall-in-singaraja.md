@@ -68,7 +68,7 @@ gallery:
     alt: 'A rainbow in the spray at the foot of Sekumpul Waterfall'
 nearby:
   - name: Fiji Waterfall (Lemukih)
-    url: /fiji-waterfall-lemukih-in-buleleng
+    url: /fiji-waterfall
     distance: '5 to 15 minutes on foot from Sekumpul'
     text: 'A wide fan of three falls in the next bend of the river. It is part of the long trek ticket and is usually quieter than Sekumpul.'
   - name: Gitgit Waterfall
@@ -186,7 +186,7 @@ The walk starts at the car park in Sekumpul village and follows a narrow lane be
 
 From the viewpoint a long flight of steep concrete steps winds down the side of the valley, which takes 30 to 45 minutes. On the valley floor your guide leads you first to Hidden Waterfall, a smaller fall tucked into a mossy gorge, with water running down the rocks on almost every side and a calm pool that is deep enough for a swim.
 
-From there the path follows the river, with shallow crossings and slippery boulders, to the foot of Sekumpul itself. Standing under the main falls is loud and wet, and the spray soaks you long before you reach the pool, so keep your phone in a dry bag. On the long trek you carry on 10 to 15 minutes downstream to Fiji Waterfall, a wide fan of three cascades that is usually the quietest stop of the day. Read our [Fiji Waterfall guide](/fiji-waterfall-lemukih-in-buleleng) for more on that side of the valley.
+From there the path follows the river, with shallow crossings and slippery boulders, to the foot of Sekumpul itself. Standing under the main falls is loud and wet, and the spray soaks you long before you reach the pool, so keep your phone in a dry bag. On the long trek you carry on 10 to 15 minutes downstream to Fiji Waterfall, a wide fan of three cascades that is usually the quietest stop of the day. Read our [Fiji Waterfall guide](/fiji-waterfall) for more on that side of the valley.
 
 The hardest part comes last. The climb back to the car park is the same long run of steps, now uphill and often in the midday heat, with small warungs selling cold drinks on the way up. Allow 2 to 3 hours from car park to car park for the medium trek and 3 to 4 hours for the long trek, and wear water shoes or sandals with grip rather than trainers.
 
