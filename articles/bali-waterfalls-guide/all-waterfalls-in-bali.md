@@ -174,7 +174,7 @@ You cannot swim there, because a landslide took away the natural pool. Go for th
 
 ## Which Waterfall Should You Choose?
 
-If you only have time for one or two, start with what you want from the day:
+If you only have time for one or two, read our guide to the [best waterfall to visit in Bali](/what-is-the-best-waterfall-to-visit-in-bali), or start with what you want from the day:
 
 - **First visit, little time:** [Tegenungan](/tegenungan-waterfall) is the quickest trip from Ubud.
 - **The biggest view:** [Sekumpul](/sekumpul-waterfall) is worth the long drive.

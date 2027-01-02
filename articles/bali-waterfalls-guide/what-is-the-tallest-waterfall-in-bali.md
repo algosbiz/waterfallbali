@@ -128,7 +128,7 @@ You will find three or four different numbers for almost every tall waterfall in
 
 ## Which Tall Waterfall Should You Visit?
 
-The tallest one is not always the best choice for your day. Pick the one that fits your time and your legs:
+The tallest one is not always the [best waterfall to visit](/what-is-the-best-waterfall-to-visit-in-bali). Pick the one that fits your time and your legs:
 
 - **For the best view:** [Sekumpul](/sekumpul-waterfall). You pay from IDR 20,000 for the viewpoint, or from IDR 150,000 for a trek with a guide.
 - **For a day trip from Ubud:** [Nungnung](/nungnung-waterfall), with IDR 30,000 for the ticket and about 500 steps.
