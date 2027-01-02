@@ -141,7 +141,7 @@ The drive decides a lot in Bali, because the roads are slow. Start with the area
 
 It is the most famous one, and the easiest. The falls are wide and loud, there are cafes at the top, and the drive takes less than half an hour. If you have two hours and want to see a waterfall, it is a good choice.
 
-It is also the busiest. Nearly every Ubud tour stops here, and the water turns brown after heavy rain. If you can drive a little further, Tibumana is calmer and better for a swim.
+It is also the [most visited waterfall in Bali](/most-visited-waterfalls-in-bali), with about 1,000 people a day. Nearly every Ubud tour stops here, and the water turns brown after heavy rain. If you can drive a little further, Tibumana is calmer and better for a swim.
 
 ## When Is the Best Time to Go?
 
