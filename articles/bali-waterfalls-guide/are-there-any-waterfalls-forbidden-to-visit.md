@@ -147,7 +147,7 @@ Waterfalls are open nearly every day of the year, but there are a few exceptions
 
 ## How to Be a Good Guest
 
-You do not need to know every rule. If you do these things, you will be welcome almost everywhere:
+You do not need to know every rule, and our guide to [respecting local culture at waterfalls](/the-importance-of-respect-and-hospitality-when-exploring-bali-waterfalls) explains the ideas behind them. If you do these things, you will be welcome almost everywhere:
 
 1. Put a light sarong and a shirt in your bag.
 2. Read the signs at the entrance, and ask the staff if something is not clear.

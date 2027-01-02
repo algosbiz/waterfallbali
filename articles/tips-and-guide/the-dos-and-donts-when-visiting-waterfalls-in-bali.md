@@ -150,7 +150,7 @@ Leave stones, plants and offerings where they are. If a guide or a villager help
 
 ## What About Temples and Ceremonies?
 
-Some waterfalls are holy places with rules of their own. Bring a sarong, walk around the offerings, and wait if there is a ceremony. Our guide to [forbidden waterfalls and sacred sites](/are-there-any-waterfalls-forbidden-to-visit) explains where you can go and what you should wear.
+Some waterfalls are holy places with rules of their own. Bring a sarong, walk around the offerings, and wait if there is a ceremony. Our guide to [forbidden waterfalls and sacred sites](/are-there-any-waterfalls-forbidden-to-visit) explains where you can go and what you should wear. To understand the offerings and ceremonies you will see, read about [respecting local culture](/the-importance-of-respect-and-hospitality-when-exploring-bali-waterfalls).
 
 ## Gallery
 
