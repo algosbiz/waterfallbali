@@ -141,7 +141,7 @@ Most bookings go well. These simple habits help you avoid the bad ones:
 
 One night is enough to see a waterfall before the crowds come. Two nights are better in the north, because you get a full day without packing your bag.
 
-With three nights you can slow down, and that is when you really start to enjoy the hills. Leave one morning free, sit on the terrace with a coffee, and do nothing at all.
+With three nights you can slow down, and that is when you really start to enjoy the hills. Leave one morning free, sit on the terrace with a coffee, and do nothing at all. You can read [what a stay near a waterfall is like](/what-can-i-expect-when-staying-at-a-hotel-or-villa-nearby-the-waterfall-location) from breakfast to bedtime.
 
 ## Gallery
 

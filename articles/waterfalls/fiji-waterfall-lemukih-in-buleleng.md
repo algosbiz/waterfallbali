@@ -280,7 +280,7 @@ This plan puts the long walk in the cool part of the day:
 7. **2pm:** Visit Ulun Danu Beratan Temple in Bedugul.
 8. **4:30pm:** Arrive in Ubud.
 
-If you have two days, sleep in [Munduk](/munduk-waterfall) and visit the waterfalls there the next morning.
+If you have two days, sleep in [Munduk](/munduk-waterfall) and visit the waterfalls there the next morning. Here is [what to expect when you stay near a waterfall](/what-can-i-expect-when-staying-at-a-hotel-or-villa-nearby-the-waterfall-location).
 
 ## Final Thoughts
 
