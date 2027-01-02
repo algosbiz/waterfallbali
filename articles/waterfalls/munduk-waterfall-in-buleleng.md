@@ -253,7 +253,7 @@ Pack for cool, damp weather:
 
 Munduk Waterfall is worth visiting if you enjoy the walk as much as the waterfall. The falls are not the highest or the strongest in Bali, but the gardens, the cool air and the quiet trail make it feel very different from the busy places near Ubud.
 
-It is less suitable if you only have a few hours, or if you want a big pool to swim in. If you can, stay in the village for a night, walk in the morning and watch the sunset from the ridge.
+It is less suitable if you only have a few hours, or if you want a big pool to swim in. If you can, stay in the village for a night, walk in the morning and watch the sunset from the ridge. Our list of [places to stay near the waterfalls](/are-accommodations-available-nearby-balis-waterfalls) has prices.
 
 ## How Does Munduk Compare with Banyumala?
 
