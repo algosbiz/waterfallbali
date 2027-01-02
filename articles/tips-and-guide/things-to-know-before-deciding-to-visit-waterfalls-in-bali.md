@@ -100,7 +100,7 @@ Fewer than most tours promise. Each stop takes one to two hours with the walk, t
 - **Around Munduk:** Two, with a long lunch in between.
 - **In the north from Ubud:** One big one such as Sekumpul, and maybe an easy second one.
 
-After the third waterfall, they all start to look the same. It is better to enjoy two than to run through five.
+After the third waterfall, they all start to look the same. It is better to enjoy two than to run through five. To see how a visit goes from the car park to the pool, read [what to expect at a waterfall](/what-to-expect-when-exploring-balis-top-waterfalls).
 
 ## How Much Does a Waterfall Day Cost?
 
