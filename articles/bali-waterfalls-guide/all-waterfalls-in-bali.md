@@ -223,7 +223,7 @@ Prices change often, and each village sets its own. If somebody stops you on the
 
 The dry season, from April to October, has the safest paths and the clearest water. In the rainy season, from November to March, the falls are bigger, but the steps are slippery and the rivers can rise quickly.
 
-Go early on any day of the year, above all at the [most visited waterfalls in Bali](/most-visited-waterfalls-in-bali). Before 9am it is cooler, the light is softer, and the tour buses are still on the road.
+Go early on any day of the year, above all at the [most visited waterfalls in Bali](/most-visited-waterfalls-in-bali). Before 9am it is cooler, the light is softer, and the tour buses are still on the road. If you are still planning, read [what to know before visiting a waterfall](/things-to-know-before-deciding-to-visit-waterfalls-in-bali) first.
 
 Most waterfalls have no lifeguard, so read [is it safe to swim in a waterfall in Bali](/is-it-safe-to-swim-in-a-waterfall-in-bali) before you get in the water.
 
