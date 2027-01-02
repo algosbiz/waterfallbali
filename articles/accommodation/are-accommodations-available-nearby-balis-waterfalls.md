@@ -42,7 +42,7 @@ faq:
   - q: Is it better to stay in Ubud or Munduk?
     a: 'Choose Ubud for Tegenungan, Tibumana, Kanto Lampo and Tukad Cepung. Choose Munduk for cool air, quiet evenings and the big waterfalls in the north.'
   - q: Can you camp near a waterfall?
-    a: 'Do not put up a tent beside the falls, because the river can rise at night. Around Wanagiri and Plaga there are campsites and glamping places on safe ground.'
+    a: 'Do not put up a tent beside the falls, because the river can rise at night. Around Wanagiri and Plaga there are campsites and glamping places you can book instead.'
 ---
 
 Yes, and a few are less than 100 metres from the falls on the map. There are simple family homestays, small hotels and private villas near most of the popular waterfalls in Bali.
