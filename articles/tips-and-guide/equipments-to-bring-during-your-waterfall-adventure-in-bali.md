@@ -122,7 +122,7 @@ Some waterfalls ask for a little more. Look for the trip that is most like yours
 
 ### Long Treks in the North
 
-At places like [Cemara](/cemara-waterfall) there is nothing to buy on the way. Take lunch or snacks, long trousers, and a charged phone with an offline map, because signs can be hard to find.
+At places like [Cemara](/cemara-waterfall) there is nothing to buy on the way. Take lunch or snacks, long trousers, and a charged phone with an offline map, because signs can be hard to find. Our guide to [bringing your own food and drink](/do-i-need-to-bring-my-own-food-and-drink-when-visiting-waterfalls-in-bali) shows what keeps well in the heat.
 
 ### Visits in the Rainy Season
 

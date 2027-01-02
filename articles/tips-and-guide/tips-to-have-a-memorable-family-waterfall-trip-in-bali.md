@@ -119,7 +119,7 @@ Children need a little more than adults. Add these things to the normal bag:
 
 - **Water shoes that fit:** Loose ones come off in the river.
 - **Two sets of dry clothes:** One for after the pool, and one for the accident that always happens.
-- **Snacks and water:** A banana can save the walk back up.
+- **Snacks and water:** A banana can save the walk back up. See [which snacks to pack](/do-i-need-to-bring-my-own-food-and-drink-when-visiting-waterfalls-in-bali).
 - **Sun and mosquito protection:** Check on the label that the repellent is right for your child's age.
 - **A small towel for each child:** Mountain water is cold, and children cool down fast.
 - **Wet wipes and toilet paper:** Toilets at waterfalls are simple.
