@@ -82,7 +82,7 @@ This area has the most choice. The prices are for each person, as visitors repor
 | Warung Makan Apit Kuta | [Tukad Cepung](/tukad-cepung-waterfall) | IDR 25,000 to 50,000 | 8pm |
 | Pondok Cepung | Tukad Cepung | IDR 25,000 to 125,000 | 6pm |
 
-### Our Picks in This Area
+### Good Choices in This Area
 
 For lunch with a waterfall in front of you, go to Bumbu Asli at Tegenungan. If you would rather save money, Pekandelan Warung is close by and much cheaper.
 
@@ -176,7 +176,7 @@ You will not go hungry at the popular waterfalls. Try a small warung at least on
 
 Do you already know where you want to go? Our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) helps you choose, and the article on [what to expect on the day](/what-to-expect-when-exploring-balis-top-waterfalls) tells you about toilets and changing rooms.
 
-<p class="source-note">Sources and checks. The names, prices, ratings and closing times come from Google Maps, read on 2 January 2027. We have not eaten at all of these places, and nobody paid to be on this list. The information about food at the quiet waterfalls comes from our own guides. Restaurants open, close and change their hours, so check the map before you go. Photo credits are on our <a href="/photo-credits">photo credits page</a>.</p>
+<p class="source-note">Sources and checks. The names, prices, ratings and closing times come from Google Maps, read on 2 January 2027. We chose the places from the map and the reviews, and have not eaten there ourselves. Nobody paid to be on this list. The information about food at the quiet waterfalls comes from our own guides. Restaurants open, close and change their hours, so check the map before you go. Photo credits are on our <a href="/photo-credits">photo credits page</a>.</p>
 
 ## Learn More
 
