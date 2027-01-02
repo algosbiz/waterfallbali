@@ -119,7 +119,7 @@ Facilities are simple, and they are different at every waterfall. This is what w
 | [Banyumala](/banyumala-waterfall) | Near the ticket office | Very basic | Warungs on the ridge road |
 | Sekumpul | At the top only | At the top | Bring snacks for the trek |
 
-Take your own tissues and some small change, because a few toilets ask for a little money. It is a good idea to go before you walk down.
+Take your own tissues and some small change, because a few toilets ask for a little money. It is a good idea to go before you walk down. For a proper lunch, see our list of [restaurants near the waterfalls](/are-there-any-restaurant-available-nearby-balis-waterfalls).
 
 ## How Busy Will It Be?
 

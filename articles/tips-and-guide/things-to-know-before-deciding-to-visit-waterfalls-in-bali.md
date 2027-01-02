@@ -112,7 +112,7 @@ The tickets are cheap, and the car is the biggest part. Here are two examples fo
 | Tickets for two | IDR 110,000 for Tibumana and Tukad Cepung | IDR 300,000 for the medium trek |
 | Total for two | About IDR 710,000 to 910,000 | About IDR 900,000 to 1,100,000 |
 
-The long drive to the north may cost extra, so ask the driver for the total price. Bring cash in small notes, because many counters do not take cards and there is often no cash machine close by.
+The long drive to the north may cost extra, so ask the driver for the total price. Food is easy to add, as a simple lunch costs about IDR 25,000 to 50,000 at a [warung near the waterfall](/are-there-any-restaurant-available-nearby-balis-waterfalls). Bring cash in small notes, because many counters do not take cards and there is often no cash machine close by.
 
 ### The Tourist Levy
 
