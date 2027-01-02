@@ -235,7 +235,7 @@ You can also swim in the rainy season, from November to March, but you need more
 
 ## Respect Sacred Water
 
-Water is holy in Balinese Hinduism, and many waterfalls have a shrine or a spring beside them. People come to pray and to clean themselves in a ritual called *melukat*.
+Water is holy in Balinese Hinduism, and many waterfalls have a shrine or a spring beside them. People come to pray and to clean themselves in a ritual called *melukat*. Some places have stricter customs, and you can read about them in our guide to [forbidden waterfalls and sacred sites](/are-there-any-waterfalls-forbidden-to-visit).
 
 These simple rules keep everyone happy:
 

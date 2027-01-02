@@ -170,7 +170,7 @@ Singsing is close to the beach hotels in Lovina. Blahmantung is the tall one, an
 
 [Guyangan](/guyangan-waterfall) is different from all the others. It is a holy spring with a small waterfall on a cliff above the sea, and you reach it on 700 or more very steep blue steps. There is no official ticket, but you need a sarong.
 
-You cannot swim there, because a landslide took away the natural pool. Go for the view and the temple, and only if you are comfortable with heights.
+You cannot swim there, because a landslide took away the natural pool. It is also a place of prayer, and our guide to [forbidden waterfalls and sacred sites](/are-there-any-waterfalls-forbidden-to-visit) explains the customs. Go for the view and the temple, and only if you are comfortable with heights.
 
 ## Which Waterfall Should You Choose?
 
