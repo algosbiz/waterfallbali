@@ -290,7 +290,7 @@ If you are staying in Lovina, see the dolphins at sunrise and be at Aling-Aling 
 
 ## Final Thoughts
 
-Aling-Aling is more fun when you join in. Come early in the dry season, take the package with a guide, start with the slide at Kroya, and only jump as high as you feel comfortable with.
+Aling-Aling is more fun when you join in. Come early in the dry season, take the package with a guide, start with the slide at Kroya, and only jump as high as you feel comfortable with. For more ideas, see our list of [fun waterfall activities in Bali](/fun-activities-to-do-when-visiting-waterfalls-in-bali).
 
 <p class="source-note">Sources and checks. The ticket prices, opening hours, jump heights and trail details come from visitor and travel guides updated between 2025 and 2026, checked in December 2026. Most guides give IDR 125,000 for the shortest guided package, while one lists IDR 20,000 for entry plus IDR 100,000 for the guide. The height of the main fall is given as 30 or 35 metres, and the length of the slide also differs between guides. We could not find an official price list, so confirm the price at the counter. Road distances are based on OpenStreetMap and visitor guides, and drive times are estimates, so check Google Maps on the day. Photo credits are on our <a href="/photo-credits">photo credits page</a>.</p>
 

@@ -87,7 +87,7 @@ This is a lovely age for Jembong and Tibumana. Children can walk down on their o
 
 ### Older Children and Teenagers
 
-Children who can swim well may enjoy something bigger. At [Aling-Aling](/aling-aling-waterfall) and [Kroya](/kroya-waterfall) they can slide and jump with a guide and a life jacket. Ask the guide what is suitable on that day, because it depends on the water.
+Children who can swim well may enjoy something bigger. At [Aling-Aling](/aling-aling-waterfall) and [Kroya](/kroya-waterfall) they can slide and jump with a guide and a life jacket. Ask the guide what is suitable on that day, because it depends on the water. You can find more ideas in our list of [fun waterfall activities](/fun-activities-to-do-when-visiting-waterfalls-in-bali).
 
 Strong walkers can also try the longer paths at [Banyumala](/banyumala-waterfall) or [Nungnung](/nungnung-waterfall).
 
