@@ -266,7 +266,7 @@ You can also walk from here. A local group offers a trek from Jembong through th
 
 {% include nearby.html %}
 
-Travelling with children? Our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) shows how long the walk is at each one.
+Travelling with children? Read our tips for a [family waterfall trip in Bali](/tips-to-have-a-memorable-family-waterfall-trip-in-bali). Our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) shows how long the walk is at each one.
 
 ## One-Day Itinerary from Ubud
 

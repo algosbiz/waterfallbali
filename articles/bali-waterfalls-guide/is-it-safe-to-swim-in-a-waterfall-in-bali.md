@@ -225,7 +225,7 @@ The phone signal is weak at many waterfalls, so send somebody up to the ticket c
 
 Children can enjoy a waterfall too, if you choose the right one. The best choice is [Jembong](/jembong-waterfall), where the children's pools are about 60 to 80 cm deep. [Tibumana](/tibumana-waterfall) also works well with older children, because the ground slopes gently into the water.
 
-Stay close enough to touch them, even in shallow water. Bring a child's life jacket if you can, because most waterfalls do not rent them. Avoid places with long stairs such as [Juwuk Manis](/juwuk-manis-waterfall), where you might have to carry a tired child back up.
+Stay close enough to touch them, even in shallow water. Bring a child's life jacket if you can, because most waterfalls do not rent them. Avoid places with long stairs such as [Juwuk Manis](/juwuk-manis-waterfall), where you might have to carry a tired child back up. Our tips for a [family waterfall trip](/tips-to-have-a-memorable-family-waterfall-trip-in-bali) include a list by age and two easy day plans.
 
 ## Best Time to Swim in Bali Waterfalls
 
