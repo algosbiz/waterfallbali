@@ -156,7 +156,7 @@ These photos from three waterfall walks show why good shoes matter. Tap any phot
 
 If you remember only three things, make them good shoes, cash and a dry bag. The rest makes the day nicer, but those three can save it. Pack the evening before, so you can leave early and have the waterfall almost to yourself.
 
-Have you chosen a place yet? Our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) shows the steps and the price for 29 of them, so you will know what to pack.
+Read our [do's and don'ts for waterfalls](/the-dos-and-donts-when-visiting-waterfalls-in-bali) too, so you know what to do when you arrive. Have you chosen a place yet? Our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) shows the steps and the price for 29 of them, so you will know what to pack.
 
 <p class="source-note">Sources and checks. The advice on shoes, tickets, lockers and facilities comes from our own waterfall guides, where you can find the sources and the date of the last check. The advice on mosquitoes and repellent follows the health departments of New South Wales and Western Australia. The amount of cash is our own estimate, based on the ticket prices in our guides. Checked in January 2027. Photo credits are on our <a href="/photo-credits">photo credits page</a>.</p>
 

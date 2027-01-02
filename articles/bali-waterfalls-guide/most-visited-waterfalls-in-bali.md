@@ -117,7 +117,7 @@ A busy waterfall can still be a good choice. It usually has better paths, toilet
 
 You do not have to skip the famous waterfalls. A few simple choices make a big difference:
 
-- **Start early:** Before 9am you will miss most of the tours, which usually arrive between 10am and 2pm.
+- **Start early:** Before 9am you will miss most of the tours, which usually arrive between 10am and 2pm. Our [do's and don'ts for waterfalls](/the-dos-and-donts-when-visiting-waterfalls-in-bali) have more tips like this.
 - **Choose a weekday:** Local families visit at the weekend and on Indonesian public holidays.
 - **Go in the quieter months:** July, August and the Christmas holidays are the busiest times in Bali.
 - **Sleep nearby:** From a guesthouse in Munduk or Sambangan, you can arrive before anybody from the south.
