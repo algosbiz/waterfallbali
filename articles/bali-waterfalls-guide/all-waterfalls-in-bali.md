@@ -61,7 +61,7 @@ faq:
 
 Bali is a small island with a lot of waterfalls. Some are 30 minutes from Ubud with a cafe at the entrance, and others are at the bottom of hundreds of steps with nobody else around.
 
-This guide puts 29 waterfalls in Bali side by side. They are grouped by area, so you can see what is close to you, what it costs, and how much walking you have to do. Every name opens a full guide to that waterfall.
+This guide puts 29 waterfalls in Bali side by side. They are grouped by area, so you can see what is close to you, what it costs, and how much walking you have to do. Every name opens a full guide to that waterfall. If this is your first trip, begin with our short guide to [waterfalls in Bali for first-time visitors](/is-there-any-waterfall-in-bali).
 
 {% include quick-facts.html %}
 

@@ -159,7 +159,7 @@ These are six of the waterfalls in this guide. Tap any photo to open it full siz
 
 If you can give it a full day, go to Sekumpul. If you have a morning, go to Tibumana. Those two answers are right for most visitors, and the other waterfalls on this page are there for the days when you want something different.
 
-Still not sure? Our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) compares 29 of them by area, price and steps.
+Still not sure? Our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) compares 29 of them by area, price and steps. New to the island? Start with [where to find a waterfall in Bali](/is-there-any-waterfall-in-bali).
 
 <p class="source-note">How we chose. There is no official ranking of waterfalls in Bali, so these picks are our opinion. They are based on the height and setting of each waterfall, the walk, the swimming, the price and the drive time in our own guides, where you can also find the sources and the date of the last check. We also read several travel guides, and many of them put Sekumpul first too. Checked in January 2027. Photo credits are on our <a href="/photo-credits">photo credits page</a>.</p>
 
