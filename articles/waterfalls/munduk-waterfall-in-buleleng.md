@@ -235,7 +235,7 @@ You will find these around the falls:
 
 - **Parking:** A small area beside the road at the start of the trail.
 - **Toilets:** A few basic ones along the path.
-- **Food and drinks:** Small stalls on the trail, and a café at Golden Valley.
+- **Food and drinks:** Small stalls on the trail, and a café at Golden Valley. Our guide to [good cafes near the waterfalls](/how-can-i-find-a-good-cafe-nearby-the-waterfall) has more places in the village.
 
 The slopes and steps make the path unsuitable for wheelchairs and difficult with a pushchair.
 

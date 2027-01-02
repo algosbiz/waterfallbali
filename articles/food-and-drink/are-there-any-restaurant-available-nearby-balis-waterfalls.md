@@ -164,6 +164,8 @@ A little planning makes lunch much nicer:
 
 Your driver often knows a good warung too. If you want to eat cheaply, say so, as drivers sometimes choose the big tourist restaurants.
 
+Do you only want a coffee and something sweet? See our guide to [cafes near the waterfalls](/how-can-i-find-a-good-cafe-nearby-the-waterfall).
+
 ## Gallery
 
 These photos show the views you can enjoy before or after lunch. Tap any photo to open it full size.
