@@ -104,6 +104,8 @@ Take these things with you:
 - **Swimwear and a towel:** You can swim at some waterfalls, but not at all of them.
 - **Water:** You will need it on the way back up.
 
+For longer walks and rainy days, see our full [packing list for waterfalls in Bali](C:/Program Files/Git/equipments-to-bring-during-your-waterfall-adventure-in-bali).
+
 ## When Is the Best Time to Go?
 
 You can go in any month. From April to October the paths are drier and the water is clearer. From November to March the falls are bigger, but heavy rain can make the rivers dangerous, so check if it is [safe to swim](/is-it-safe-to-swim-in-a-waterfall-in-bali) first.

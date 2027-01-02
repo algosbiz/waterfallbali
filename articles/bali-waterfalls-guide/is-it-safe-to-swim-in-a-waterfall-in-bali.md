@@ -247,7 +247,7 @@ These simple rules keep everyone happy:
 
 ## What to Bring for a Swim
 
-You do not need much, but these things make a big difference:
+You do not need much, and our [waterfall packing list](/equipments-to-bring-during-your-waterfall-adventure-in-bali) covers the whole day. For the swim itself, these things make a big difference:
 
 - **Water shoes:** For the stones in the pool and the wet path.
 - **A dry bag:** For your phone, your money and a dry shirt.
