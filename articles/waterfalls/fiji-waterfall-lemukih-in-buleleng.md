@@ -168,7 +168,7 @@ Bring cash in small notes. Always ask for a printed ticket.
 
 ### Do You Have to Pay for a Guide?
 
-This is the biggest complaint about Fiji Waterfall. Many visitors in 2026 wrote that men near the entrance told them a guide was required and asked for IDR 200,000 per person. Some said the men blocked the path or followed them. A few people walked in with the cheap ticket, and others turned around and left.
+This is the biggest complaint about Fiji Waterfall. Many visitors in 2026 wrote that men near the entrance told them a guide was required and asked for IDR 200,000 per person. Some said the men blocked the path or followed them. A few people walked in with the cheap ticket, and others turned around and left. Our tips on [choosing a waterfall guide](/tips-to-choose-the-right-guide-for-your-waterfall-adventure-in-bali) show what a fair price looks like.
 
 You do not need a guide to find the way, because the path is clear. A guide can still be useful on wet rocks and river crossings, and some visitors were very happy with theirs. The problem is the pressure, not the guides themselves.
 

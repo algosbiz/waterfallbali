@@ -111,7 +111,7 @@ Look for a printed price and ask for a paper ticket. If the price is much higher
 
 At most waterfalls the path is easy to follow and you can walk alone. At a few places, people at the entrance will still tell you that a guide is required. Our guide to each waterfall says if that is true.
 
-When you do take a guide, ask these three questions first:
+Our tips on [choosing a waterfall guide](/tips-to-choose-the-right-guide-for-your-waterfall-adventure-in-bali) show the normal prices. When you do take a guide, ask these three questions first:
 
 - **The price:** Is it for each person or for the whole group?
 - **The route:** Which waterfalls will you see, and how long will it take?
