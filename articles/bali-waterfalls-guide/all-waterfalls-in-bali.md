@@ -229,7 +229,7 @@ Most waterfalls have no lifeguard, so read [is it safe to swim in a waterfall in
 
 ## Final Thoughts
 
-You do not need to see all the waterfalls in Bali to enjoy them. Choose an area that fits your trip, pick two or three from the table, and leave early. If you have one day near Ubud, go to Tukad Cepung and Tibumana. If you can spend a night in the north, go to Sekumpul and Banyumala.
+You do not need to see all the waterfalls in Bali to enjoy them. Choose an area that fits your trip, pick two or three from the table, and leave early. If you have one day near Ubud, go to Tukad Cepung and Tibumana. If you can spend a night in the north, go to Sekumpul and Banyumala. Our [waterfall adventure guide](/a-complete-guide-to-having-an-enjoyable-waterfall-adventures-in-bali) puts them together in an easy three-day route.
 
 <p class="source-note">Sources and checks. The heights, prices, steps and drive times come from our own guides, where you can find the sources and the date of the last check for each waterfall. Many heights are estimates, because few of these waterfalls have been measured officially. The number of waterfalls in Bali comes from Virgin Australia (more than 75) and from several travel guides (more than 100), and we could not find an official count. Checked in January 2027. Photo credits are on our <a href="/photo-credits">photo credits page</a>.</p>
 

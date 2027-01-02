@@ -122,7 +122,7 @@ These three waterfalls are good places to start. Tap any photo to open it full s
 
 So yes, Bali has waterfalls, and you do not need to go far to see one. Start with an easy one near Ubud. If you enjoy it, give yourself a day in the north for the big ones.
 
-When you are ready to plan, our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) compares 29 of them by area, price and steps.
+When you are ready to plan, our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) compares 29 of them by area, price and steps. Our [waterfall adventure guide](/a-complete-guide-to-having-an-enjoyable-waterfall-adventures-in-bali) then takes you through the trip step by step.
 
 <p class="source-note">Sources and checks. The drive times, prices and walks come from our own guides, where you can find the sources and the date of the last check. The number of waterfalls comes from Virgin Australia (more than 75) and from several travel guides (more than 100), because there is no official count. Drive times change with the traffic, so check Google Maps on the day. Checked in January 2027. Photo credits are on our <a href="/photo-credits">photo credits page</a>.</p>
 
