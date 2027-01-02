@@ -143,7 +143,7 @@ Go to Kroya for the natural slide, to Tirta Buana for clear water, and to Jembon
 
 ## Waterfalls Around Sekumpul and the North-East
 
-The valleys here are deep and very green, and the drive from Ubud takes 2 to 2.5 hours. This is where you find some of the tallest waterfalls on the island.
+The valleys here are deep and very green, and the drive from Ubud takes 2 to 2.5 hours. This is where you find some of the biggest falls on the island, and you can compare their heights in our guide to the [tallest waterfall in Bali](/what-is-the-tallest-waterfall-in-bali).
 
 | Waterfall | Height | Ticket | Walk |
 |---|---|---|---|
