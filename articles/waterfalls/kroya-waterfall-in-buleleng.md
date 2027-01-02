@@ -276,6 +276,8 @@ Sambangan is a good place to start a day in the north. These are the best places
 
 {% include nearby.html %}
 
+If you want a quieter swim after the jumps, compare the other falls in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan keeps the slide for the quiet part of the morning and leaves the afternoon free for easier stops:

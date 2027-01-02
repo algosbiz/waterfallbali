@@ -262,6 +262,8 @@ Banyumala is in one of the best areas for a day trip in the north. Here are the 
 
 {% include nearby.html %}
 
+Still choosing between Banyumala and the other falls near Munduk? Compare them in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan starts with the falls while they are quiet, then follows the lakes back to Ubud:

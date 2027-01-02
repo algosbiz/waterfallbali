@@ -260,6 +260,8 @@ Nungnung is between Ubud and Bedugul, so you can add a temple, a view or a secon
 
 {% include nearby.html %}
 
+If 500 steps sounds like too many, look for an easier walk in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan does the hardest climb first, while the air is still cool:

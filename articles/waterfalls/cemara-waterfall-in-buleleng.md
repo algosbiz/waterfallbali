@@ -293,6 +293,8 @@ You will probably be tired after the trek, so choose one easy stop for the after
 
 {% include nearby.html %}
 
+If you would like a waterfall with an easier path, compare the walks in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This is a long day, so book your guide before you come. The plan looks like this:

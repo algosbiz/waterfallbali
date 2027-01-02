@@ -268,6 +268,8 @@ Pupuan is halfway between the south coast and Lovina, so the waterfall fits well
 
 {% include nearby.html %}
 
+For waterfalls in other parts of the island, see our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan keeps the walk in the cooler part of the day:

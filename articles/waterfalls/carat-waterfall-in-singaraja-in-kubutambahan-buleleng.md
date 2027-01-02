@@ -273,6 +273,8 @@ Carat is too short a stop for such a long drive, so visit it together with one o
 
 {% include nearby.html %}
 
+To see how Carat compares with Sekumpul and the others, open our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan uses Carat as a short stop and leaves more time for Sekumpul:

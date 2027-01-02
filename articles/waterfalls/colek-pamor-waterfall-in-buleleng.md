@@ -271,6 +271,8 @@ Gitgit is between the mountain lakes and the north coast, so there is plenty to 
 
 {% include nearby.html %}
 
+There are more falls around Gitgit and Sambangan, and you can compare them in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan includes two waterfalls and the lake temple, with time to swim:

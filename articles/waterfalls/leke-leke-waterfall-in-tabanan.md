@@ -269,6 +269,8 @@ Leke Leke is on the way to Bedugul, so it is easy to add a temple, rice fields o
 
 {% include nearby.html %}
 
+To add another waterfall on the road to Bedugul, compare them in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan starts with the falls while they are quiet, then goes up to the lake and back through the rice fields:

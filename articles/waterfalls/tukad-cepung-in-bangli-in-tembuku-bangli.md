@@ -242,6 +242,8 @@ Tukad Cepung is a good start to a day in Bangli and east Bali. Here are the best
 
 {% include nearby.html %}
 
+For a one-day route with Tukad Cepung and Tibumana, see our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Bangli Itinerary from Ubud
 
 This plan puts you in the canyon when the light is at its best:

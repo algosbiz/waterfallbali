@@ -282,6 +282,8 @@ Bangli has fewer visitors than Ubud, and there is a lot to see within a short dr
 
 {% include nearby.html %}
 
+For more waterfalls that are open and safe to reach, see our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan covers the best of Bangli and leaves out the broken stairs:

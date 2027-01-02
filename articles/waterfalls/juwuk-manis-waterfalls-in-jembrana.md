@@ -288,6 +288,8 @@ West Bali is much quieter than the south, and most of these places are on the wa
 
 {% include nearby.html %}
 
+If you are driving on to another part of the island, see our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ### Drive Through Bunut Bolong
 
 Do not miss this one, because it is only about 12 km from the waterfall. Bunut Bolong is a giant fig tree in Manggissari with a hole in its roots that is big enough for the road to go through. You can drive under it on the road between Pekutatan and Pupuan.

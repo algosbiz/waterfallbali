@@ -270,6 +270,8 @@ Antapan is close to the road between the south and Bedugul, so you can add more 
 
 {% include nearby.html %}
 
+You can find more falls on the way to Bedugul in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan includes two waterfalls, the lake temple and the rice terraces, without rushing:

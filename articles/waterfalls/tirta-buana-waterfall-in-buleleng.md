@@ -259,6 +259,8 @@ You will probably spend less than two hours at the waterfall, so there is time f
 
 {% include nearby.html %}
 
+Looking for more places to swim in the north? Start with our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan puts the lake temple first and leaves the swim for late morning:

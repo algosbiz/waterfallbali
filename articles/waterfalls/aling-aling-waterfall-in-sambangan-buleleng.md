@@ -272,6 +272,8 @@ Sambangan is close to Lovina and Singaraja, so it is easy to fill the rest of th
 
 {% include nearby.html %}
 
+If you want to compare the falls around Sambangan first, see our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan puts the jumps in the morning, when it is quiet, and an easier stop on the way back:

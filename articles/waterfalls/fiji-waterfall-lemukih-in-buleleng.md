@@ -265,6 +265,8 @@ You have come a long way, so make a full day of it. These are the best places ne
 
 {% include nearby.html %}
 
+Planning more than one day in the north? Our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) shows which falls are close together.
+
 ## One-Day Itinerary from Ubud
 
 This plan puts the long walk in the cool part of the day:

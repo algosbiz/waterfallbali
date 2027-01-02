@@ -318,6 +318,8 @@ You are close to the lakes, the other Munduk falls and the hills above Lovina. H
 
 {% include nearby.html %}
 
+Not sure about the steps? Compare the walk at every waterfall in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan puts the hard walk first and leaves easy stops for the afternoon:

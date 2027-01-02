@@ -266,6 +266,8 @@ You can also walk from here. A local group offers a trek from Jembong through th
 
 {% include nearby.html %}
 
+Travelling with children? Our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) shows how long the walk is at each one.
+
 ## One-Day Itinerary from Ubud
 
 This plan combines Jembong with Gitgit, and leaves the swim for the warm part of the day:

@@ -283,6 +283,8 @@ Wanagiri is between Bedugul and Munduk, so there is a lot to see within half an 
 
 {% include nearby.html %}
 
+You can compare Pucak Manik with the other falls around Munduk in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan starts with the steps while it is still cool, and the rest of the day is easier:

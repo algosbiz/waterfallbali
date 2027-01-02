@@ -253,6 +253,8 @@ Tegenungan sits between Ubud and the south coast, so there is plenty to combine 
 
 {% include nearby.html %}
 
+When you are ready for a quieter waterfall, compare your options in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Ubud Waterfall Itinerary
 
 If you are staying in Ubud, this plan covers Tegenungan and three more stops in a single day:

@@ -248,6 +248,8 @@ Tibumana is between Ubud, Gianyar and Bangli, so there is plenty to add to your 
 
 {% include nearby.html %}
 
+To plan a day with two or three falls near Ubud, see our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## Half-Day Itinerary from Ubud
 
 This plan gives you a quiet swim first, then a village and a temple in Bangli:

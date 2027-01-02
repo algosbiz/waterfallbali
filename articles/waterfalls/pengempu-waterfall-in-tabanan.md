@@ -282,6 +282,8 @@ Pengempu is a short stop, so it is easy to add one or two other places. Here are
 
 {% include nearby.html %}
 
+For bigger falls within an hour of Ubud, see our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan starts with the waterfall while it is cool and quiet:

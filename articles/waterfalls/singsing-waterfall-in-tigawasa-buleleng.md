@@ -271,6 +271,8 @@ Banjar and Lovina have enough to fill a full day. These are the best places near
 
 {% include nearby.html %}
 
+If Singsing is dry when you visit, find another one in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## Half-Day Itinerary from Lovina
 
 This plan puts the waterfall between the dolphins and the hot springs:

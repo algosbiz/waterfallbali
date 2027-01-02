@@ -242,6 +242,8 @@ Several of the best waterfalls near Ubud are close to Kanto Lampo, so it is easy
 
 {% include nearby.html %}
 
+For a full list of falls near Ubud, with prices and steps, see our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## Half-Day Waterfall Itinerary from Ubud
 
 This plan starts early, so you reach Kanto Lampo before the queue builds up:

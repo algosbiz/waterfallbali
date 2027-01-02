@@ -301,6 +301,8 @@ Two other waterfalls are about 3 km away or less, so plan at least one more stop
 
 {% include nearby.html %}
 
+You can compare all the falls near Ubud, with prices and steps, in our guide to [waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan starts with the busiest waterfall and leaves the longest swim for the middle of the morning:

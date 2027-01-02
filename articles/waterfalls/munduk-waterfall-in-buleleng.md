@@ -280,6 +280,8 @@ Munduk is close to the lakes and to some of the best waterfalls in the north. He
 
 {% include nearby.html %}
 
+You can compare the Munduk falls with the rest of the island in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan starts in Munduk and works back towards Ubud, with time for lunch in the village:

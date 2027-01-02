@@ -276,6 +276,8 @@ Les is known for its handmade sea salt and for its work to bring back the coral 
 
 {% include nearby.html %}
 
+For more falls in the north and the rest of the island, see our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan combines the mountains, the waterfall and the coast in one long day:

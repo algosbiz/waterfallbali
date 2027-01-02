@@ -274,6 +274,8 @@ Gitgit is between the mountain lakes and the north coast, so there is plenty to 
 
 {% include nearby.html %}
 
+To choose a second waterfall for the day, compare prices and steps in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali).
+
 ## One-Day Itinerary from Ubud
 
 This plan goes to the furthest stop first, then works back towards Ubud:

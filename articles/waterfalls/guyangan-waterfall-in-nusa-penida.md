@@ -283,6 +283,8 @@ Guyangan is far from the other famous places, so choose one or two stops and do 
 
 {% include nearby.html %}
 
+Guyangan is the only one on Nusa Penida in our guide to [all waterfalls in Bali](/all-waterfalls-in-bali), so look there for falls on the main island.
+
 ## One-Day Itinerary from Sanur
 
 This plan starts with the hard walk and keeps the easy views for later:

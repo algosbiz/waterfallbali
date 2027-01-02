@@ -255,6 +255,8 @@ Sekumpul sits in a part of Bali with more waterfalls than anywhere else on the i
 
 {% include nearby.html %}
 
+If you have more days to fill, our guide to [all waterfalls in Bali](/all-waterfalls-in-bali) compares 29 of them by area, price and steps.
+
 ## One-Day North Bali Itinerary
 
 If you are coming from Ubud or the south, this plan covers Sekumpul and two more stops in a single day:
