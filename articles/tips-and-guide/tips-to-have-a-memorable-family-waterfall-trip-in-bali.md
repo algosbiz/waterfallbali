@@ -151,7 +151,7 @@ In the north you can see two waterfalls without a long drive:
 
 ## Tips for the Drive
 
-Long drives are often harder for children than the walk. From Ubud it takes more than two hours to reach the north, on a road with many bends. If you want to see Jembong, stay in Lovina or Munduk for a night or two.
+Long drives are often harder for children than the walk. From Ubud it takes more than two hours to reach the north, on a road with many bends. If you want to see Jembong, stay in Lovina or Munduk for a night or two. Our tips on [choosing a comfortable place to stay](/how-can-i-find-a-comfortable-place-to-stay-nearby-waterfalls) can help.
 
 Ask for a child seat when you book your driver, because most cars do not have one. Give the age and weight of your child, and ask for a photo of the seat. A bag for car sickness is a good idea in the hills.
 

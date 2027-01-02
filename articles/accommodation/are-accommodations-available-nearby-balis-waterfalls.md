@@ -139,6 +139,8 @@ Names can be confusing, because a "villa" may be a small room with a garden. The
 - **Glamping or cabin:** A big tent or a wooden hut with a real bed, usually with a view.
 - **Resort:** A restaurant, a spa, a pool and staff who can arrange your trips.
 
+Not sure which one is right for you? Read [how to find a comfortable place to stay](/how-can-i-find-a-comfortable-place-to-stay-nearby-waterfalls) before you book.
+
 ## When Should You Book?
 
 For most of the year you can find a room a few days before. Book earlier for July, August, and the weeks around Christmas and New Year, when prices go up and the small places fill first.
